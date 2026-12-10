@@ -108,8 +108,8 @@ h1, h2, h3, strong { color: var(--ink); }
   letter-spacing: .08em;
 }
 .hero h1 {
-  font-size: clamp(37px, 5.1vw, 70px);
-  line-height: 1.02;
+  font-size: clamp(34px, 4.05vw, 60px);
+  line-height: 1.06;
   font-weight: 750;
   letter-spacing: -.061em;
 }
@@ -121,8 +121,8 @@ h1, h2, h3, strong { color: var(--ink); }
   line-height: 1.62;
 }
 .hero-affiliation { margin-top: 7px; color: var(--muted); font-size: 13px; line-height: 1.58; }
-.hero-bio a, .hero-affiliation a { text-decoration: underline; text-decoration-color: #bdc9eb; }
-.hero-bio a:hover, .hero-affiliation a:hover { text-decoration-color: currentColor; }
+.hero-affiliation a { text-decoration: underline; text-decoration-color: #bdc9eb; }
+.hero-affiliation a:hover { text-decoration-color: currentColor; }
 .hero-focus-links {
   display: flex;
   flex-wrap: wrap;
@@ -229,13 +229,11 @@ h1, h2, h3, strong { color: var(--ink); }
 .theme-efficiency { --track: #8d561e; --track-line: #e5c9a2; --track-bg: #fbf3e6; }
 .theme-related { --track: #53637c; --track-line: #d0d9e7; --track-bg: #eef2f7; }
 
-.theme-prediction { --track: #8d561e; --track-line: #e5c9a2; --track-bg: #fbf3e6; }
-
 .roadmap { --rail: #b5c5de; }
 .roadmap-stages {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: start;
   gap: 13px;
   margin: 0;
@@ -245,7 +243,7 @@ h1, h2, h3, strong { color: var(--ink); }
 .roadmap-stages::before {
   position: absolute;
   top: 16px;
-  right: calc(25% - 16px);
+  right: calc(33.333% - 15px);
   left: 6px;
   border-top: 1px solid var(--rail);
   content: "";
@@ -293,7 +291,7 @@ h1, h2, h3, strong { color: var(--ink); }
 .roadmap-stage-copy {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
   padding: 16px;
   border: 1px solid var(--line);
   border-top: 3px solid var(--track-line);
@@ -301,22 +299,26 @@ h1, h2, h3, strong { color: var(--ink); }
   background: var(--paper);
   box-shadow: var(--shadow);
 }
+.roadmap-stage-heading h3 {
+  font-size: clamp(23px, 2.5vw, 31px);
+  font-weight: 720;
+  line-height: 1.16;
+  letter-spacing: -.042em;
+}
+.roadmap-stage-heading p {
+  margin-top: 4px;
+  color: var(--track);
+  font-size: 13px;
+  font-weight: 690;
+}
 .roadmap-stage-copy .work-visual {
-  height: 108px;
-  margin-bottom: 2px;
+  height: clamp(125px, 13vw, 168px);
   border: 1px solid var(--line);
   border-radius: 7px;
   background: #f8faff;
 }
 .roadmap-stage-copy .work-visual img { padding: 4px; }
 .roadmap-stage-copy .work-visual.is-demo img { padding: 0; }
-.roadmap-stage-copy h3 {
-  min-block-size: 2.42em;
-  font-size: clamp(16px, 1.56vw, 21px);
-  font-weight: 710;
-  line-height: 1.21;
-  letter-spacing: -.032em;
-}
 .roadmap-stage-copy > p {
   color: var(--text);
   font-size: 13px;
@@ -374,7 +376,7 @@ h1, h2, h3, strong { color: var(--ink); }
 .roadmap-focus::before {
   position: absolute;
   bottom: 100%;
-  left: 87.5%;
+  left: 83.333%;
   height: 25px;
   border-left: 1px solid var(--rail);
   content: "";
@@ -382,7 +384,7 @@ h1, h2, h3, strong { color: var(--ink); }
 .roadmap-focus::after {
   position: absolute;
   top: -8px;
-  left: calc(87.5% - 3px);
+  left: calc(83.333% - 3px);
   width: 7px;
   height: 7px;
   transform: rotate(45deg);
@@ -685,7 +687,7 @@ body.image-viewer-open { overflow: hidden; }
   .site-nav { gap: 5px 15px; flex-wrap: wrap; margin-top: 3px; font-size: 12px; }
   .site-nav a { padding-block: 6px; }
   .hero { grid-template-columns: 1fr; gap: 22px; padding-block: 31px 32px; }
-  .hero h1 { font-size: clamp(34px, 9vw, 58px); }
+  .hero h1 { font-size: clamp(28px, 7.8vw, 52px); }
   .hero-bio { margin-top: 12px; font-size: 14px; }
   .hero-focus-links { margin-top: 13px; }
   .contact-links { margin-top: 11px; }
@@ -713,8 +715,7 @@ body.image-viewer-open { overflow: hidden; }
     left: -17px;
   }
   .roadmap-stage:not(:last-child) .roadmap-period::after { display: none; }
-  .roadmap-stage-copy h3 { min-block-size: unset; font-size: 19px; }
-  .roadmap-stage-copy .work-visual { height: 126px; }
+  .roadmap-stage-copy .work-visual { height: 145px; }
   .map-node { min-height: 32px; }
   .roadmap-focus { margin-top: 19px; padding: 12px; }
   .roadmap-focus::before { left: 5px; height: 19px; }

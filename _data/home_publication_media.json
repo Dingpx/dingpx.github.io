@@ -145,6 +145,21 @@
     "height": 406
   },
   {
+    "paper_id": "quar-vla-vision-language-action-model-for-quadruped-robots",
+    "slug": "quar-vla-real",
+    "alt": "A silver quadruped approaches a red ball in the QUAR-VLA navigation demo.",
+    "caption": "Go to the red ball, QUAR-VLA real-world navigation demo. External camera view at 00:03.5.",
+    "source_url": "https://quart-robot.github.io/",
+    "source_label": "Project demo",
+    "asset_source": "https://quart-robot.github.io/quart/video/goto_real.mp4",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/quar-vla-real.webp",
+    "thumbnail": "/images/publications/quar-vla-real.webp",
+    "width": 580,
+    "height": 400,
+    "position": "center 37%"
+  },
+  {
     "paper_id": "predictive-mind",
     "slug": "predictive-mind",
     "alt": "Predictive Mind diagram aligning forward visual prediction with actions.",

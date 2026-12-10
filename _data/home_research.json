@@ -1,47 +1,43 @@
 {
   "stages": [
     {
-      "id": "motion",
-      "years": "2021–24",
-      "title": "Model how bodies move",
-      "summary": "I started by forecasting how human joints move together, then extended this to the body and hands in 3D.",
-      "illustration": "expressive-forecasting-of-3d-whole-body-human-motions",
-      "works": [
-        "trajectorycnn",
-        "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
-        "expressive-forecasting-of-3d-whole-body-human-motions"
-      ]
-    },
-    {
-      "id": "spatial",
-      "years": "2024–25",
-      "title": "Turn perception into action",
-      "summary": "Humanoid-VLA aligned human motion with language, then used the robot’s onboard vision to generate actions in context.",
-      "illustration": "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
+      "id": "quadrupeds",
+      "theme": "spatial",
+      "start": 2023,
+      "title": "Quadrupeds",
+      "problem": "Ground instructions in action",
+      "summary": "QUAR-VLA turned vision and language into navigation and manipulation on four legs. QUART-Online tackled the latency of running these policies in real time.",
+      "illustration": "quar-vla-real",
       "works": [
         "quar-vla-vision-language-action-model-for-quadruped-robots",
-        "humanoid-vla-towards-universal-humanoid-control-with-visual-integration"
+        "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning"
       ]
     },
     {
-      "id": "prediction",
-      "years": "2025–26",
-      "title": "Understand space and predict change",
-      "summary": "SSR studies depth reasoning, and SAGE-3D grounds actions in geometry. Predictive Mind predicts what an action will change.",
-      "illustration": "sage-3d",
+      "id": "robot-arms",
+      "theme": "motion",
+      "start": 2024,
+      "title": "Robot arms",
+      "problem": "Generate actions and chain skills",
+      "summary": "CARP refines action sequences from coarse to fine. Long-VLA tackles multi-step tasks, while HiF-VLA and Predictive Mind use motion and visual prediction to look ahead.",
+      "illustration": "hif-vla",
       "works": [
-        "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning",
-        "sage-3d",
+        "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
+        "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
+        "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
         "predictive-mind"
       ]
     },
     {
-      "id": "embodiment",
-      "years": "2025–26",
-      "title": "Learn across robot bodies",
-      "summary": "TrajBooster retargets wheeled robot trajectories to train a biped. HuGe brings first-person human demonstrations into humanoid training.",
-      "illustration": "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
+      "id": "humanoids",
+      "theme": "embodiment",
+      "start": 2025,
+      "title": "Humanoids",
+      "problem": "Reuse experience across bodies",
+      "summary": "Humanoid-VLA learns language-conditioned movement from human motion. TrajBooster adapts arm trajectories from wheeled robots to bipeds, and HuGe learns from first-person human demonstrations.",
+      "illustration": "trajbooster",
       "works": [
+        "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
         "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
         "huge"
       ]
