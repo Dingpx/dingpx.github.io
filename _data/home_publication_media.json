@@ -77,7 +77,8 @@
     "image": "/images/publications/trajbooster.webp",
     "thumbnail": "/images/publications/trajbooster-thumb.webp",
     "width": 507,
-    "height": 900
+    "height": 900,
+    "position": "center 35%"
   },
   {
     "paper_id": "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
@@ -142,5 +143,89 @@
     "thumbnail": "/images/publications/quar-vla-thumb.webp",
     "width": 1215,
     "height": 406
+  },
+  {
+    "paper_id": "predictive-mind",
+    "slug": "predictive-mind",
+    "alt": "Predictive Mind diagram aligning forward visual prediction with actions.",
+    "caption": "Predictive Mind method figure from the authors’ NeurIPS poster.",
+    "source_url": "https://openreview.net/forum?id=61rEbqQcpq",
+    "source_label": "Paper",
+    "asset_source": "Authors’ NeurIPS 2026 poster",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/predictive-mind.webp",
+    "thumbnail": "/images/publications/predictive-mind-thumb.webp",
+    "width": 635,
+    "height": 640
+  },
+  {
+    "paper_id": "sage-3d",
+    "slug": "sage-3d",
+    "alt": "SAGE-3D architecture conditioning an action decoder on geometry and task language.",
+    "caption": "SAGE-3D architecture (Figure 4).",
+    "source_url": "https://arxiv.org/html/2611.36815v1#S3.F4",
+    "source_label": "Paper · Fig. 4",
+    "asset_source": "https://arxiv.org/html/2611.36815v1/framework.png",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/sage-3d.webp",
+    "thumbnail": "/images/publications/sage-3d-thumb.webp",
+    "width": 898,
+    "height": 489
+  },
+  {
+    "paper_id": "humano",
+    "slug": "humano",
+    "alt": "HUMANO overview with benchmark scenes, objects, tasks, and generalization settings.",
+    "caption": "Overview of the HUMANO benchmark (Figure 1).",
+    "source_url": "https://arxiv.org/html/2611.41337v1#S1.F1",
+    "source_label": "Paper · Fig. 1",
+    "asset_source": "https://arxiv.org/html/2611.41337v1/teaser.png",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/humano.webp",
+    "thumbnail": "/images/publications/humano-thumb.webp",
+    "width": 1680,
+    "height": 1052
+  },
+  {
+    "paper_id": "project-humano",
+    "slug": "humano-demo",
+    "alt": "Simulated HUMANO task with a humanoid standing behind a kitchen table.",
+    "caption": "A frame from a simulated HUMANO task.",
+    "source_url": "https://symbiosis-robotics.github.io/HUMANO/",
+    "source_label": "Project demo",
+    "asset_source": "https://symbiosis-robotics.github.io/HUMANO/assets/videos/tasks/B-1/episode-000000-front.mp4",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/humano-demo.webp",
+    "thumbnail": "/images/publications/humano-demo-thumb.webp",
+    "width": 640,
+    "height": 360
+  },
+  {
+    "paper_id": "project-openhelix",
+    "slug": "openhelix",
+    "alt": "Diagram of the asynchronous OpenHelix VLA architecture.",
+    "caption": "OpenHelix high and low frequency policy architecture.",
+    "source_url": "https://openhelix-robot.github.io/",
+    "source_label": "Project figure",
+    "asset_source": "https://openhelix-robot.github.io/assets/overview.png",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/openhelix.webp",
+    "thumbnail": "/images/publications/openhelix-thumb.webp",
+    "width": 1458,
+    "height": 598
+  },
+  {
+    "paper_id": "project-dpc",
+    "slug": "dpc",
+    "alt": "Symbiosis Robotics diagram showing the Direct Perception Control architecture.",
+    "caption": "Direct Perception Control model architecture, released by Symbiosis Robotics.",
+    "source_url": "https://symbiosis-robotics.com/research/dpc/en/#method",
+    "source_label": "Symbiosis research",
+    "asset_source": "https://n.sinaimg.cn/spider20260817/759/w1079h480/20260817/d62a-gif6fdaa2f8233dd2e234671308e2467713.gif",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/dpc.webp",
+    "thumbnail": "/images/publications/dpc-thumb.webp",
+    "width": 1079,
+    "height": 480
   }
 ]

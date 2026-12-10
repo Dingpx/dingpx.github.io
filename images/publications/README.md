@@ -15,6 +15,13 @@ Images accompany papers authored by Pengxiang Ding. Previews are locally hosted 
 | carp | [Original](https://carp-robot.github.io/static/img/intro.png) · [Context](https://carp-robot.github.io/) | Coarse-to-fine action generation · Comparison with autoregressive and diffusion policies. | Source authors retain rights |
 | quart-online | [Original](https://quart-online.github.io/static/images/teaser.jpg) · [Context](https://quart-online.github.io/) | QUART-Online · Action chunk discretization for quadruped control. | Source authors retain rights |
 | quar-vla | [Original](https://arxiv.org/pdf/2312.14457) · [Context](https://arxiv.org/pdf/2312.14457#page=3) | QUAR-VLA training and deployment · Figure 2, page 3. PDF rectangle in points: (134, 114, 481, 230). | Source authors retain rights |
+| predictive-mind | Authors’ NeurIPS 2026 poster · [Paper](https://openreview.net/forum?id=61rEbqQcpq) | Crop of the method diagram. | Source authors retain rights |
+| sage-3d | [Paper](https://arxiv.org/html/2611.36815v1) | Figure 4, the SAGE-3D architecture. | Source authors retain rights |
+| humano | [Paper](https://arxiv.org/html/2611.41337v1) | Figure 1, the benchmark overview. | Source authors retain rights |
+| humano-demo | [Project](https://symbiosis-robotics.github.io/HUMANO/) | Frame at 00:03 of the B-1 simulation demo, front view. | See [project asset notices](https://symbiosis-robotics.github.io/HUMANO/THIRD_PARTY_NOTICES.md) |
+| dpc | [Symbiosis Research](https://symbiosis-robotics.com/research/dpc/en/) | Frame of the released DPC architecture animation, as reproduced by [Synced](https://finance.sina.com.cn/roll/2026-08-17/doc-ininrqsp7719904.shtml). | Source authors retain rights |
+| openhelix | [Project](https://openhelix-robot.github.io/) | Overview figure. | Source authors retain rights |
+| trajbooster-hero | [Project demo](https://jiachengliu3.github.io/TrajBooster/TrajBooster_files/videos/accelerated_adapt/succeed.mp4) | Landscape crop of a frame at 00:05. | Source authors retain rights |
 
 ## Processing
 

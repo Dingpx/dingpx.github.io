@@ -1,0 +1,8 @@
+{% assign visual = include.visual %}
+<a class="work-visual{% if visual.source_label == 'Project demo' %} is-demo{% endif %}" href="{{ visual.image | relative_url }}"
+   data-publication-image data-title="{{ include.title | escape }}" data-caption="{{ visual.caption | escape }}"
+   data-source="{{ visual.source_url | escape }}" data-source-label="{{ visual.source_label | escape }}"
+   aria-label="Enlarge figure for {{ include.title | escape }}">
+  <img src="{{ visual.thumbnail | relative_url }}" alt="{{ visual.alt | escape }}" width="{{ visual.width }}" height="{{ visual.height }}" loading="lazy" decoding="async"{% if visual.position %} style="--image-position:{{ visual.position }}"{% endif %}>
+  <span class="visual-zoom" aria-hidden="true">⤢</span>
+</a>

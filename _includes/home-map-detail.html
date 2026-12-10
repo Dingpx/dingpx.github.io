@@ -1,0 +1,18 @@
+{% assign item = include.work %}
+{% assign visual = site.data.home_publication_media | where: 'paper_id', item.id | first %}
+<div class="atlas-reading theme-{{ item.theme }}">
+  {% if visual %}
+    {% include home-work-visual.html visual=visual title=item.title %}
+  {% endif %}
+  <div class="atlas-reading-copy">
+    <p class="work-meta"><span>{{ item.venue | escape }} {{ item.year }}</span>{% if item.role %}<span>{{ item.role | escape }}</span>{% endif %}</p>
+    <h3>{{ item.short_title | default: item.title | escape }}</h3>
+    <p>{{ item.summary | default: visual.summary | default: item.title | escape }}</p>
+  </div>
+  <div class="atlas-actions">
+    {% if item.links.size > 0 %}
+      <a class="visit-work" href="{{ item.links.first.url | escape }}">{% if item.type == 'project' %}Open project{% else %}Open paper{% endif %} <span aria-hidden="true">↗</span></a>
+    {% endif %}
+    <a class="visit-work" href="#{{ item.id }}">{% if item.type == 'project' %}Project details{% else %}Publication details{% endif %} <span aria-hidden="true">↓</span></a>
+  </div>
+</div>
