@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | escape }} · Robotics Research</title>
+  <title>{{ page.title | escape }} · Direct Perception Control</title>
   <meta name="description" content="{{ page.excerpt | escape }}">
   <meta name="theme-color" content="#f7f9fc">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -11,7 +11,7 @@
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.excerpt | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ '/images/pxding.jpg' | absolute_url }}">
+  <meta property="og:image" content="{{ site.data.home_research.hero.image | absolute_url }}">
   <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script src="{{ '/assets/js/home.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
@@ -25,7 +25,7 @@
         <span>Pengxiang Ding</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="#research">Research</a>
+        <a href="#research">Roadmap</a>
         <a href="#publications">Publications</a>
         <a href="#projects">Projects</a>
         <a href="#news">News</a>

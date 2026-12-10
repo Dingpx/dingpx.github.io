@@ -1,47 +1,71 @@
 {% assign research = site.data.home_research %}
-{% assign map_items = site.data.home_publications | concat: site.data.home_projects %}
-{% assign initial = map_items | where: 'id', research.initial | first %}
+{% assign papers = site.data.home_publications %}
 <section class="page-section research-section" id="research" aria-labelledby="research-title">
   <div class="section-heading">
-    <h2 id="research-title">Research map</h2>
-    <p>Explore how the questions behind my work have changed since 2021. Select a paper or project to see what it contributed.</p>
-  </div>
-  <div class="atlas" data-atlas>
-    <div class="atlas-axis" aria-hidden="true">
-      <span>Research theme</span>
-      {% for era in research.periods %}<span>{{ era.label }}</span>{% endfor %}
+    <div>
+      <h2 id="research-title">Research roadmap</h2>
+      <p>From modeling human movement to building and evaluating whole-body robot policies.</p>
     </div>
-    <div class="atlas-chart">
-      {% for theme in research.themes %}
-      <div class="atlas-track theme-{{ theme.id }}">
-        <div class="atlas-label">
-          <h3>{{ theme.title | escape }}</h3>
-          <p>{{ theme.question | escape }}</p>
-        </div>
-        {% for era in research.periods %}
-        <div class="atlas-period">
-          <span class="period-caption">{{ era.label }}</span>
-          <div class="atlas-nodes">
-            {% for key in theme.milestones %}
-              {% assign work = map_items | where: 'id', key | first %}
-              {% if work and work.year >= era.start and work.year <= era.end %}
-              <a class="map-node{% if work.type == 'project' %} is-project{% endif %}" data-map-node="{{ work.id }}" href="#{{ work.id }}"{% if work.id == initial.id %} aria-current="true"{% endif %}>
-                {{ work.short_title | default: work.title | escape }}
-              </a>
+    <a class="text-link" href="#all-publications">Browse all publications <span aria-hidden="true">↓</span></a>
+  </div>
+
+  <div class="roadmap" data-roadmap>
+    <ol class="roadmap-stages" aria-label="Research milestones">
+      {% for stage in research.stages %}
+      <li class="roadmap-stage theme-{{ stage.id }}">
+        <div class="roadmap-period"><span>{{ stage.years | escape }}</span></div>
+        <div class="roadmap-stage-copy">
+          {% assign illustration = site.data.home_publication_media | where: 'paper_id', stage.illustration | first %}
+          {% if illustration %}
+            {% assign illustrated_work = papers | where: 'id', stage.illustration | first %}
+            {% include home-work-visual.html visual=illustration title=illustrated_work.short_title %}
+          {% endif %}
+          <h3>{{ stage.title | escape }}</h3>
+          <p>{{ stage.summary | escape }}</p>
+          <ul class="roadmap-works" aria-label="Representative publications">
+            {% for key in stage.works %}
+              {% assign work = papers | where: 'id', key | first %}
+              {% if work %}
+              <li><a class="map-node" href="#{{ work.id }}" data-map-node="{{ work.id }}">{{ work.short_title | default: work.title | escape }}</a></li>
               {% endif %}
             {% endfor %}
-          </div>
+          </ul>
         </div>
+        <div class="roadmap-detail" id="roadmap-detail-{{ stage.id }}" aria-live="polite" hidden></div>
+      </li>
+      {% endfor %}
+    </ol>
+
+    <div class="roadmap-focus" aria-labelledby="roadmap-focus-title">
+      <div class="roadmap-focus-heading">
+        <h3 id="roadmap-focus-title">Whole-body control and generalization</h3>
+        <p>Can a humanoid act directly on what it sees, and how far do its skills generalize?</p>
+      </div>
+      <div class="roadmap-branches">
+        {% for branch in research.focus %}
+          {% assign project = site.data.home_projects | where: 'id', branch.project | first %}
+          {% assign visual = site.data.home_publication_media | where: 'paper_id', branch.project | first %}
+          {% if branch.project == 'project-humano' %}
+            {% assign visual = site.data.home_publication_media | where: 'paper_id', 'humano' | first %}
+          {% endif %}
+          <article class="roadmap-branch" id="{{ branch.id }}">
+            <div class="roadmap-branch-copy">
+              <p class="roadmap-branch-label">{{ branch.label | escape }}</p>
+              <h4>{{ branch.name | escape }} <span>{{ branch.title | escape }}</span></h4>
+              <p>{{ branch.summary | escape }}</p>
+              <a class="text-link" href="{{ project.links.first.url | escape }}">{{ branch.link_label | escape }} <span aria-hidden="true">↗</span></a>
+            </div>
+            {% if visual %}
+              {% include home-work-visual.html visual=visual title=project.title %}
+            {% endif %}
+          </article>
         {% endfor %}
       </div>
-      {% endfor %}
     </div>
-    <div class="atlas-detail" id="atlas-detail" aria-live="polite">
-      {% include home-map-detail.html work=initial %}
-    </div>
-    {% for theme in research.themes %}
-      {% for key in theme.milestones %}
-        {% assign work = map_items | where: 'id', key | first %}
+
+    {% for stage in research.stages %}
+      {% for key in stage.works %}
+        {% assign work = papers | where: 'id', key | first %}
         {% if work %}
         <template id="map-detail-{{ work.id }}">
           {% include home-map-detail.html work=work %}
@@ -50,5 +74,4 @@
       {% endfor %}
     {% endfor %}
   </div>
-  <p class="atlas-caption">Circles mark papers and diamonds mark projects. Dates follow publication or public release.</p>
 </section>

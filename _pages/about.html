@@ -2,7 +2,7 @@
 layout: home
 permalink: /
 title: "Pengxiang Ding 丁鹏翔"
-excerpt: "Pengxiang Ding, founder of Symbiosis Robotics and robotics researcher working on motion prediction, spatial perception, and whole-body robot learning."
+excerpt: "Pengxiang Ding, founder of Symbiosis Robotics. Research on Direct Perception Control (DPC), whole-body humanoid learning, and the HUMANO benchmark."
 redirect_from:
   - /about/
   - /about.html
@@ -10,12 +10,16 @@ redirect_from:
 
 <section class="hero" id="about" aria-labelledby="intro-title">
   <div class="hero-copy">
-    <p class="hero-field">Embodied AI &amp; robotics</p>
-    <h1 id="intro-title">Pengxiang Ding <span lang="zh">丁鹏翔</span></h1>
-    <p class="hero-thesis">From human motion prediction to whole-body robot learning.</p>
-    <p class="hero-bio">I’m the founder and CEO of <a href="https://symbiosis-robotics.com/">Symbiosis Robotics <span lang="zh">(共生知行)</span></a> and a Ph.D. student in a joint program at <a href="https://www.zju.edu.cn/">Zhejiang University</a> and <a href="https://www.westlake.edu.cn/">Westlake University</a>, advised by <a href="https://en.westlake.edu.cn/about/faculty/201912/t20191206_2513.shtml">Donglin Wang</a>.</p>
+    <p class="hero-identity">Pengxiang Ding <span lang="zh">丁鹏翔</span></p>
+    <h1 id="intro-title">Direct perception. <span>Whole-body action.</span></h1>
+    <p class="hero-bio">I’m the founder and CEO of <a href="https://symbiosis-robotics.com/">Symbiosis Robotics <span lang="zh">(共生知行)</span></a>. We develop <strong>Direct Perception Control (DPC)</strong>, a way for humanoids to turn vision, language, and live body feedback into joint commands.</p>
+    <p class="hero-affiliation">Joint Ph.D. student at <a href="https://www.zju.edu.cn/">Zhejiang University</a> and <a href="https://www.westlake.edu.cn/">Westlake University</a>, advised by <a href="https://en.westlake.edu.cn/about/faculty/201912/t20191206_2513.shtml">Donglin Wang</a>.</p>
+    <div class="hero-focus-links" aria-label="Current research">
+      <a class="hero-focus-primary" href="#roadmap-dpc">Explore DPC <span aria-hidden="true">↓</span></a>
+      <a href="#roadmap-humano">HUMANO benchmark <span aria-hidden="true">↓</span></a>
+    </div>
     <div class="contact-links" aria-label="Contact and profiles">
-      <a class="contact-primary" href="mailto:dingpx2015@gmail.com">Email <span aria-hidden="true">↗</span></a>
+      <a href="mailto:dingpx2015@gmail.com">Email <span aria-hidden="true">↗</span></a>
       <a href="https://scholar.google.com/citations?user=QyBSTzEAAAAJ">Scholar <span aria-hidden="true">↗</span></a>
       <a href="https://github.com/Dingpx">GitHub <span aria-hidden="true">↗</span></a>
       <a href="https://x.com/kkbllp">X <span aria-hidden="true">↗</span></a>
@@ -30,7 +34,7 @@ redirect_from:
     </a>
     <figcaption>
       <div><strong>{{ hero.title | escape }}</strong><span>{{ hero.caption | escape }}</span></div>
-      <a href="{{ hero.source | escape }}">Watch demo <span aria-hidden="true">↗</span></a>
+      <a href="{{ hero.source | escape }}">{{ hero.source_label | escape }} <span aria-hidden="true">↗</span></a>
     </figcaption>
   </figure>
 </section>

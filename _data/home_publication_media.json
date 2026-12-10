@@ -215,6 +215,34 @@
     "height": 598
   },
   {
+    "paper_id": "expressive-forecasting-of-3d-whole-body-human-motions",
+    "slug": "whole-body-motion",
+    "alt": "Human pose sequences comparing major-joint forecasting with joint forecasting of body motion and hand gestures.",
+    "caption": "Whole-body human motion forecasting, including hand gestures (Figure 1).",
+    "source_url": "https://arxiv.org/html/2312.11972v2#Sx1.F1",
+    "source_label": "Paper · Fig. 1",
+    "asset_source": "https://arxiv.org/html/2312.11972v2/Teaser.png",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/whole-body-motion.webp",
+    "thumbnail": "/images/publications/whole-body-motion-thumb.webp",
+    "width": 1440,
+    "height": 890
+  },
+  {
+    "paper_id": "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
+    "slug": "humanoid-vla",
+    "alt": "Comparison of motion imitation and Humanoid-VLA's use of onboard vision for object interaction.",
+    "caption": "Humanoid-VLA compares motion imitation with visually guided interaction (Figure 1).",
+    "source_url": "https://arxiv.org/html/2502.14795v1#S1.F1",
+    "source_label": "Paper · Fig. 1",
+    "asset_source": "https://arxiv.org/html/2502.14795v1/teaser.png",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/humanoid-vla.webp",
+    "thumbnail": "/images/publications/humanoid-vla-thumb.webp",
+    "width": 1440,
+    "height": 1122
+  },
+  {
     "paper_id": "project-dpc",
     "slug": "dpc",
     "alt": "Symbiosis Robotics diagram showing the Direct Perception Control architecture.",

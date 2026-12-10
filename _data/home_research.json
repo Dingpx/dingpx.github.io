@@ -1,96 +1,107 @@
 {
-  "initial": "humano",
-  "periods": [
+  "stages": [
     {
-      "label": "2021–24",
-      "start": 2021,
-      "end": 2024
+      "id": "motion",
+      "years": "2021–24",
+      "title": "Model how bodies move",
+      "summary": "I started by forecasting how human joints move together, then extended this to the body and hands in 3D.",
+      "illustration": "expressive-forecasting-of-3d-whole-body-human-motions",
+      "works": [
+        "trajectorycnn",
+        "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
+        "expressive-forecasting-of-3d-whole-body-human-motions"
+      ]
     },
     {
-      "label": "2025",
-      "start": 2025,
-      "end": 2025
+      "id": "spatial",
+      "years": "2024–25",
+      "title": "Turn perception into action",
+      "summary": "Humanoid-VLA aligned human motion with language, then used the robot’s onboard vision to generate actions in context.",
+      "illustration": "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
+      "works": [
+        "quar-vla-vision-language-action-model-for-quadruped-robots",
+        "humanoid-vla-towards-universal-humanoid-control-with-visual-integration"
+      ]
     },
     {
-      "label": "2026",
-      "start": 2026,
-      "end": 2026
+      "id": "prediction",
+      "years": "2025–26",
+      "title": "Understand space and predict change",
+      "summary": "SSR studies depth reasoning, and SAGE-3D grounds actions in geometry. Predictive Mind predicts what an action will change.",
+      "illustration": "sage-3d",
+      "works": [
+        "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning",
+        "sage-3d",
+        "predictive-mind"
+      ]
+    },
+    {
+      "id": "embodiment",
+      "years": "2025–26",
+      "title": "Learn across robot bodies",
+      "summary": "TrajBooster retargets wheeled robot trajectories to train a biped. HuGe brings first-person human demonstrations into humanoid training.",
+      "illustration": "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
+      "works": [
+        "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
+        "huge"
+      ]
+    }
+  ],
+  "focus": [
+    {
+      "id": "roadmap-dpc",
+      "project": "project-dpc",
+      "name": "DPC",
+      "label": "Control",
+      "title": "Act directly on the robot",
+      "summary": "Direct Perception Control uses vision, language, and feedback from the body to predict the next joint and hand targets.",
+      "link_label": "DPC research & demos"
+    },
+    {
+      "id": "roadmap-humano",
+      "project": "project-humano",
+      "name": "HUMANO",
+      "label": "Evaluation",
+      "title": "Measure what generalizes",
+      "summary": "HUMANO compares whole-body policies across 100 tasks and controlled changes in the scene, task, and robot setup.",
+      "link_label": "HUMANO benchmark"
     }
   ],
   "themes": [
     {
       "id": "motion",
-      "title": "Motion & foresight",
-      "question": "What happens next?",
-      "milestones": [
-        "trajectorycnn",
-        "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
-        "expressive-forecasting-of-3d-whole-body-human-motions",
-        "gevrm-goal-expressive-video-generation-model-for-robust-visual-manipulation",
-        "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
-        "predictive-mind",
-        "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
-        "unified-diffusion-vla-vision-language-action-model-via-joint-discrete-denoising-diffusion-process"
-      ]
+      "title": "Motion & foresight"
     },
     {
       "id": "spatial",
-      "title": "Spatial grounding",
-      "question": "What matters in the scene?",
-      "milestones": [
-        "pite-pixel-temporal-alignment-for-large-video-language-model",
-        "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning",
-        "sage-3d",
-        "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver",
-        "spatial-forcing-implicit-spatial-representation-alignment-for-vision-language-action-model"
-      ]
+      "title": "Spatial grounding"
     },
     {
       "id": "embodiment",
-      "title": "Across robot bodies",
-      "question": "How do skills transfer across robots?",
-      "milestones": [
-        "quar-vla-vision-language-action-model-for-quadruped-robots",
-        "dblp-lyulzzdw24",
-        "germ",
-        "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
-        "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
-        "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
-        "humano",
-        "project-dpc"
-      ]
+      "title": "Across robot bodies"
     },
     {
       "id": "efficiency",
-      "title": "Efficient policies",
-      "question": "How can robots react faster?",
-      "milestones": [
-        "score-distribution-matching",
-        "cobra",
-        "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding",
-        "openhelix",
-        "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
-        "efficient-decoding",
-        "fast-dvla"
-      ]
+      "title": "Efficient policies"
     }
   ],
   "featured": [
+    "humano",
     "predictive-mind",
     "sage-3d",
-    "humano",
     "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
     "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
     "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models"
   ],
   "hero": {
-    "id": "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
-    "image": "/images/publications/trajbooster-hero.webp",
-    "title": "TrajBooster",
-    "caption": "A bipedal humanoid putting a toy into a bin",
-    "alt": "A Unitree G1 humanoid behind a table, moving a toy toward a storage bin.",
-    "source": "https://jiachengliu3.github.io/TrajBooster/",
-    "width": 1080,
-    "height": 750
+    "id": "roadmap-dpc",
+    "image": "/images/publications/dpc-kart-hero.webp",
+    "title": "DPC on the track",
+    "caption": "A humanoid coordinating hands, eyes, and feet to steer a go-kart.",
+    "alt": "A humanoid robot at the wheel of a go-kart in the Symbiosis Robotics DPC demonstration.",
+    "source": "https://symbiosis-robotics.com/research/dpc/en/#performance",
+    "source_label": "Watch demo",
+    "width": 1057,
+    "height": 594
   }
 }
