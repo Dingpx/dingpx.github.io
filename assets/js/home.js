@@ -57,27 +57,31 @@
   revealLinkedItem();
   window.addEventListener('hashchange', revealLinkedItem);
 
-  const atlas = document.querySelector('[data-atlas]');
-  const mapNodes = [...atlas.querySelectorAll('[data-map-node]')];
-  const mapDetail = atlas.querySelector('.atlas-detail');
+  const roadmap = document.querySelector('[data-roadmap]');
 
-  for (const node of mapNodes) {
-    const template = document.getElementById('map-detail-' + node.dataset.mapNode);
-    if (!template) continue;
-    node.setAttribute('aria-controls', mapDetail.id);
+  for (const stage of roadmap.querySelectorAll('.roadmap-stage')) {
+    const detail = stage.querySelector('.roadmap-detail');
+    const links = [...stage.querySelectorAll('[data-map-node]')];
 
-    node.addEventListener('click', event => {
-      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
+    for (const link of links) {
+      const template = document.getElementById('map-detail-' + link.dataset.mapNode);
+      if (!template) continue;
+      link.setAttribute('aria-controls', detail.id);
+      link.setAttribute('aria-expanded', 'false');
 
-      for (const other of mapNodes) other.removeAttribute('aria-current');
-      node.setAttribute('aria-current', 'true');
-      mapDetail.replaceChildren(template.content.cloneNode(true));
+      link.addEventListener('click', event => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
 
-      if (mapDetail.getBoundingClientRect().bottom > window.innerHeight) {
-        mapDetail.scrollIntoView({ block: 'nearest' });
-      }
-    });
+        const open = link.getAttribute('aria-expanded') !== 'true';
+        for (const other of links) other.setAttribute('aria-expanded', String(other === link && open));
+        detail.hidden = !open;
+        detail.replaceChildren(...(open ? [template.content.cloneNode(true)] : []));
+        if (open && detail.getBoundingClientRect().bottom > window.innerHeight) {
+          detail.scrollIntoView({ block: 'nearest' });
+        }
+      });
+    }
   }
 
   const navLinks = [...document.querySelectorAll('.site-nav a')];
