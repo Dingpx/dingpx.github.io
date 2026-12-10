@@ -1,0 +1,64 @@
+[
+  {
+    "id": "project-dpc",
+    "type": "project",
+    "venue": "Symbiosis Robotics",
+    "year": 2026,
+    "title": "Direct Perception Control",
+    "short_title": "Direct Perception Control",
+    "theme": "embodiment",
+    "summary": "Company research on generating whole-body commands directly from visual context and the robot’s current state.",
+    "links": [
+      {
+        "label": "research & demos",
+        "url": "https://symbiosis-robotics.com/research/dpc/en/"
+      }
+    ]
+  },
+  {
+    "id": "project-humano",
+    "type": "project",
+    "venue": "Open benchmark",
+    "year": 2026,
+    "title": "HUMANO benchmark",
+    "theme": "embodiment",
+    "summary": "Browse the task videos, datasets, and leaderboard for generalist humanoid loco-manipulation.",
+    "links": [
+      {
+        "label": "project",
+        "url": "https://symbiosis-robotics.github.io/HUMANO/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Symbiosis-Robotics/HUMANO"
+      },
+      {
+        "label": "leaderboard",
+        "url": "https://symbiosis-robotics.github.io/HUMANO/benchmark.html"
+      }
+    ]
+  },
+  {
+    "id": "project-openhelix",
+    "type": "project",
+    "venue": "Open research",
+    "year": 2025,
+    "title": "OpenHelix",
+    "theme": "efficiency",
+    "summary": "Open research on dual-system VLA architectures, with code and a shared reference model for manipulation.",
+    "links": [
+      {
+        "label": "project",
+        "url": "https://openhelix-robot.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/OpenHelix"
+      },
+      {
+        "label": "lab",
+        "url": "https://github.com/OpenHelix-Team"
+      }
+    ]
+  }
+]

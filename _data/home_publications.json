@@ -15,7 +15,11 @@
         "label": "conference",
         "url": "https://neurips.cc/virtual/2026/poster/155390"
       }
-    ]
+    ],
+    "theme": "motion",
+    "short_title": "Predictive Mind",
+    "summary": "Learns to predict visual features that follow from proposed actions, giving VLA policies a model of how their actions change the scene.",
+    "role": "First author"
   },
   {
     "id": "sage-3d",
@@ -24,7 +28,16 @@
     "title": "SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models",
     "authors_html": "<u>Pengxiang Ding</u>, Xuanxuan An, Kexian Yu, Haoying Wang, Minghui Lin, Xuhao Wan, Wenxuan Song, Han Zhao, Yihao Wang, Donglin Wang, Ning Ding",
     "selected": true,
-    "links": []
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2611.36815"
+      }
+    ],
+    "theme": "spatial",
+    "short_title": "SAGE-3D",
+    "summary": "Combines scene geometry with instruction-relevant semantics so a robot can reason about where and how to interact.",
+    "role": "Co-first author"
   },
   {
     "id": "efficient-decoding",
@@ -45,8 +58,16 @@
       {
         "label": "project",
         "url": "https://irpn-eai.github.io/CEED-VLA/"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2506.13725"
       }
-    ]
+    ],
+    "theme": "efficiency",
+    "short_title": "CEED-VLA",
+    "summary": "Speeds up autoregressive VLA inference with consistency training and early exit.",
+    "role": "Project lead"
   },
   {
     "id": "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
@@ -67,8 +88,16 @@
       {
         "label": "code",
         "url": "https://github.com/OpenHelix-Team/HiF-VLA"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2512.09928"
       }
-    ]
+    ],
+    "theme": "motion",
+    "short_title": "HiF-VLA",
+    "summary": "Uses past and anticipated motion to help policies carry out multi-step manipulation.",
+    "role": "Project lead"
   },
   {
     "id": "cubic-coordinated-unified-bimanual-perception-and-control-framework",
@@ -86,7 +115,11 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.13452"
       }
-    ]
+    ],
+    "theme": "embodiment",
+    "short_title": "CUBic",
+    "summary": "Uses a shared visual representation for two arms to act in coordination.",
+    "role": "Co-first author"
   },
   {
     "id": "unified-diffusion-vla-vision-language-action-model-via-joint-discrete-denoising-diffusion-process",
@@ -107,8 +140,20 @@
       {
         "label": "code",
         "url": "https://github.com/OpenHelix-Team/Unified-Diffusion-VLA"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2511.01718"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/iclr/ChenSDZZTWL26"
       }
-    ]
+    ],
+    "theme": "motion",
+    "short_title": "Unified Diffusion VLA",
+    "summary": "Predicts visual observations and robot actions together with discrete diffusion.",
+    "role": "Project lead"
   },
   {
     "id": "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
@@ -129,8 +174,20 @@
       {
         "label": "code",
         "url": "https://github.com/OpenHelix-Team/OpenTrajBooster"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.11839"
+      },
+      {
+        "label": "Teleoperation toolkit",
+        "url": "https://github.com/jiachengliu3/OpenWBC"
       }
-    ]
+    ],
+    "theme": "embodiment",
+    "short_title": "TrajBooster",
+    "summary": "Retargets arm trajectories collected on wheeled robots so they can help train a bipedal humanoid.",
+    "role": "Co-first author"
   },
   {
     "id": "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
@@ -151,8 +208,391 @@
       {
         "label": "code",
         "url": "https://github.com/OpenHelix-Team/VLA-Adapter"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.09372"
       }
-    ]
+    ],
+    "theme": "efficiency",
+    "short_title": "VLA-Adapter",
+    "summary": "Connects a compact vision-language backbone to an action policy through Bridge Attention.",
+    "role": "Co-first author"
+  },
+  {
+    "id": "fast-dvla",
+    "venue": "ECCV",
+    "year": 2026,
+    "title": "Fast-dVLA: Accelerating Discrete Diffusion VLA to Real-Time Performance",
+    "authors_html": "Wenxuan Song, Jiayi Chen, Shuai Chen, Jingbo Wang, <u>Pengxiang Ding</u>, Han Zhao, Yikai Qin, Xinhu Zheng, Yan Wang, Donglin Wang, Haoang Li",
+    "selected": false,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6807.pdf"
+      },
+      {
+        "label": "conference",
+        "url": "https://eccv.ecva.net/virtual/2026/poster/4640"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.25661"
+      }
+    ],
+    "theme": "efficiency",
+    "short_title": "Fast-dVLA",
+    "summary": "Reduces the decoding cost of discrete diffusion VLA policies."
+  },
+  {
+    "id": "dyn-vpp",
+    "venue": "ICML",
+    "year": 2026,
+    "title": "Dyn-VPP: Video Prediction Policy Optimization for Improved Visual Dynamics",
+    "authors_html": "Zirui Ge, <u>Pengxiang Ding</u>, Baohua Yin, Yemin Wang, Qishen Wang, Zhiyong Xie, Hengtao Li, Runze Suo, Wenxuan Song, Han Zhao, Shangke Lyu, Haoang Li, Ran Cheng, Cheng Chi, Hui-Bin Ge, Yaozhi Luo, Donglin Wang",
+    "selected": false,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://proceedings.mlr.press/v306/ge26a.html"
+      },
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=35LVVvPRaE"
+      }
+    ],
+    "theme": "motion",
+    "short_title": "Dyn-VPP",
+    "summary": "Optimizes video prediction policies for more accurate visual dynamics."
+  },
+  {
+    "id": "rethinking-the-practicality-of-vision-language-action-model-a-comprehensive-benchmark-and-an-improved-baseline",
+    "venue": "ICRA",
+    "year": 2026,
+    "title": "Rethinking the Practicality of Vision-Language-Action Model: A Comprehensive Benchmark and an Improved Baseline",
+    "authors_html": "Wenxuan Song, Jiayi Chen, Xiaoquan Sun, Huashuo Lei, Yikai Qin, Wei Zhao, <u>Pengxiang Ding</u>, Han Zhao, Tongxin Wang, Pengxu Hou, Zhide Zhong, Haodong Yan, Donglin Wang, Jun Ma, Haoang Li",
+    "selected": false,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://openreview.net/forum?id=aRHldjYIct"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2602.22663"
+      }
+    ],
+    "theme": "efficiency",
+    "short_title": "CEBench / LLaVA-VLA",
+    "summary": "Examines how to make VLA models practical across different robot platforms."
+  },
+  {
+    "id": "robust-online-residual-refinement-via-koopman-guided-dynamics-modeling",
+    "venue": "ICRA",
+    "year": 2026,
+    "title": "Robust Online Residual Refinement via Koopman-Guided Dynamics Modeling",
+    "authors_html": "Zhefei Gong, Shangke Lyu, <u>Pengxiang Ding</u>, Wei Xiao, Donglin Wang",
+    "selected": false,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://openreview.net/forum?id=bvSlVqQ3yx"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.12562"
+      }
+    ],
+    "theme": "motion",
+    "short_title": "Koopman Residual Refinement",
+    "summary": "Uses a learned dynamics model to improve control online with residual corrections."
+  },
+  {
+    "id": "spatial-forcing-implicit-spatial-representation-alignment-for-vision-language-action-model",
+    "venue": "ICLR",
+    "year": 2026,
+    "title": "Spatial Forcing: Implicit Spatial Representation Alignment for Vision-language-action Model",
+    "authors_html": "Fuhao Li, Wenxuan Song, Han Zhao, Jingbo Wang, <u>Pengxiang Ding</u>, Donglin Wang, Long Zeng, Haoang Li",
+    "selected": false,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://openreview.net/forum?id=euMVC1DO4k"
+      },
+      {
+        "label": "webpage",
+        "url": "https://spatial-forcing.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/Spatial-Forcing"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.12276"
+      }
+    ],
+    "theme": "spatial",
+    "short_title": "Spatial Forcing",
+    "summary": "Aligns internal VLA features with 3D spatial representations."
+  },
+  {
+    "id": "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver",
+    "venue": "AAAI",
+    "year": 2026,
+    "title": "ReconVLA: Reconstructive Vision-Language-Action Model as Effective Robot Perceiver",
+    "authors_html": "Wenxuan Song, Ziyang Zhou, Han Zhao, Jiayi Chen, <u>Pengxiang Ding</u>, Haodong Yan, Yuxin Huang, Feilong Tang, Donglin Wang, Haoang Li",
+    "selected": false,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38921"
+      },
+      {
+        "label": "interview (中文)",
+        "url": "https://finance.sina.com.cn/stock/t/2026-02-15/doc-inhmwwmk1072665.shtml"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2508.10333"
+      }
+    ],
+    "theme": "spatial",
+    "short_title": "ReconVLA",
+    "summary": "Uses image reconstruction to encourage the policy to focus on regions relevant to the task.",
+    "role": "Co-author"
+  },
+  {
+    "id": "filter-correlate-compress-training-free-token-reduction-for-mllm-acceleration",
+    "venue": "AAAI",
+    "year": 2026,
+    "title": "Filter, Correlate, Compress: Training-Free Token Reduction for MLLM Acceleration",
+    "authors_html": "Yuhang Han, Xuyang Liu, Zihan Zhang, <u>Pengxiang Ding</u>, Junjie Chen, Honggang Chen, Donglin Wang, Qingsen Yan, Siteng Huang",
+    "selected": false,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/42460"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2411.17686"
+      }
+    ],
+    "theme": "efficiency",
+    "short_title": "Filter, Correlate, Compress",
+    "summary": "Reduces the visual token sequence without additional training."
+  },
+  {
+    "id": "rethinking-target-label-conditioning-in-adversarial-attacks-a-2d-tensor-guided-generative-approach",
+    "venue": "AAAI",
+    "year": 2026,
+    "title": "Rethinking Target Label Conditioning in Adversarial Attacks: A 2D Tensor-Guided Generative Approach",
+    "authors_html": "Hangyu Liu, Bo Peng, <u>Pengxiang Ding</u>, Donglin Wang",
+    "selected": false,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37651"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2504.14137"
+      }
+    ],
+    "theme": "related",
+    "short_title": "Target Label Conditioning"
+  },
+  {
+    "id": "continuous-action",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "Dynamics-Supervised Continuous Action Learning",
+    "authors_html": "Qishen Wang, Jisong Cai, Yitian Liu, Zanxin Chen, Hengtao Li, <u>Pengxiang Ding</u>, Dahua Lin, Weinan Zhang, Feng Zhao, Yao Mu",
+    "selected": false,
+    "theme": "motion",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2612.14443"
+      }
+    ],
+    "short_title": "Continuous Action Learning"
+  },
+  {
+    "id": "humano",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation",
+    "authors_html": "Jiajun Fu, Shuanghao Bai, Youyi Kou, Changjing He, Baohua Yin, Hengtao Li, Jiacheng Liu, Peiyang Li, Yulong Wu, Zijian Yang, Qishen Wang, Mingyang Sun, Junyu Wu, Yao Mu, Badong Chen, <u>Pengxiang Ding</u>",
+    "selected": false,
+    "theme": "embodiment",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.41337"
+      },
+      {
+        "label": "project",
+        "url": "https://symbiosis-robotics.github.io/HUMANO/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Symbiosis-Robotics/HUMANO"
+      }
+    ],
+    "short_title": "HUMANO",
+    "summary": "A 100-task benchmark for evaluating how humanoid policies walk, manipulate, and generalize under controlled distribution shifts.",
+    "role": "Co-author"
+  },
+  {
+    "id": "odeaction",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "ODEAction: From Predicting Chunks to Evolving Actions",
+    "authors_html": "Qishen Wang, <u>Pengxiang Ding</u>, Shifeng Bao, Mingyang Sun, Hengtao Li, Yi Gao, Baohua Yin, Yang Liu, Jiajun Fu, Jiacheng Liu, Changjing He, Peiyang Li, Runze Suo, Yan Wang, Xiaobo Wang, Yonghao Dang, Cheng Chi",
+    "selected": false,
+    "theme": "motion",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.09672"
+      }
+    ],
+    "short_title": "ODEAction"
+  },
+  {
+    "id": "huge",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience",
+    "authors_html": "Yang Liu, Jiacheng Liu, Hengtao Li, Yuheng Huang, Zijian Yang, Ji Dai, Maoxin Wang, Yi Gao, Qishen Wang, Baohua Yin, Peiyang Li, Shuanghao Bai, Mingyang Sun, <u>Pengxiang Ding</u>, Jianqin Yin, Lixin Yang, Donglin Wang",
+    "selected": false,
+    "theme": "embodiment",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.34186"
+      }
+    ],
+    "short_title": "HuGe",
+    "summary": "Explores how egocentric human and robot experience can support pretraining for humanoid manipulation."
+  },
+  {
+    "id": "embodiedsmith",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation",
+    "authors_html": "Yikai Qin, Yifei Deng, Mingjian Liang, Wenxuan Song, Zepeng Lin, Zhiyi Jiang, Jiajun Fu, Qiao Sun, Huashuo Lei, Xicheng Gong, Jiayi Chen, Han Zhao, Shuanghao Bai, <u>Pengxiang Ding</u>, Pengwei Wang, Haoang Li",
+    "selected": false,
+    "theme": "embodiment",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.07969"
+      }
+    ],
+    "short_title": "EmbodiedSmith"
+  },
+  {
+    "id": "xpolicylab",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment",
+    "authors_html": "XPolicyLab Community, Tianxing Chen, Yue Chen, Tian Nian, Zijian Cai, Guangyu Chen, Wenwei Lin, Qiwei Liang, Zanxin Chen, Peicheng Xiang, Kailun Su, Zixuan Li, Junyuan Tang, Yan Qin, Qiangyu Chen, Shaolong Zhu, Tengyue Jiang, Yiqing Wang, Xiang Li, Jiahao Zhang, Weijie Wan, Baijun Chen, Honghao Su, Kehe Ye, Shujia Liu, Kaixuan Wang, Haotian Liang, Yunze Liu, Mingleyang Li, Yuran Wang, Boyu Chen, Hongzhe Bi, Shuhe Huang, Hengkai Tan, Jisong Cai, Yao Mu, Jun Guo, Xiaofeng Wang, Zheng Zhu, Weijie Ke, Hengtao Li, Yuhang Tang, Xiaofan Li, Ganlin Yang, Zhangzheng Tu, Shuai Yang, Wenxuan Song, <u>Pengxiang Ding</u>, Kaidong Zhang, Yu Sun, Junliang Guo, Tong Zhang, Yixing Chen, Rongxu Cui, Zongzheng Zhang, Haoxiang Ma, Junhao Cai, Haoyu Zhang, Senqiao Yang, Jinhui Ye, Pengguang Chen, Shu Liu, Xiu Su, Wenhan Fang, Wenhao Li, Yichao Cao, Chengyao Wang, Qiang Chen, Ping Luo, Wenbo Ding",
+    "selected": false,
+    "theme": "embodiment",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2608.09892"
+      }
+    ],
+    "short_title": "XPolicyLab"
+  },
+  {
+    "id": "embodied-cot",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation",
+    "authors_html": "Nan Sun, Yuan Zhang, Yongkun Yang, Wentao Zhao, Peiyan Li, Jun Guo, Wenxuan Song, <u>Pengxiang Ding</u>, Runze Suo, Yifei Su, Xin Xiao, Xinghang Li, Huaping Liu",
+    "selected": false,
+    "theme": "spatial",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2606.03784"
+      }
+    ],
+    "short_title": "Revisiting Embodied Chain-of-Thought"
+  },
+  {
+    "id": "robomemarena",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark",
+    "authors_html": "Huashuo Lei, Wenxuan Song, Huarui Zhang, Jieyuan Pei, Jiayi Chen, Haodong Yan, Han Zhao, <u>Pengxiang Ding</u>, Zhipeng Zhang, Lida Huang, Donglin Wang, Yan Wang, Haoang Li",
+    "selected": false,
+    "theme": "motion",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2605.10921"
+      }
+    ],
+    "short_title": "RoboMemArena"
+  },
+  {
+    "id": "capvector",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "CapVector: Learning Transferable Capability Vectors in Parametric Space for Vision-Language-Action Models",
+    "authors_html": "Wenxuan Song, Han Zhao, Fuhao Li, Ziyang Zhou, Xi Wang, Jing Lyu, <u>Pengxiang Ding</u>, Yan Wang, Donglin Wang, Haoang Li",
+    "selected": false,
+    "theme": "efficiency",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2605.10903"
+      }
+    ],
+    "short_title": "CapVector"
+  },
+  {
+    "id": "mmada-vla",
+    "venue": "ACM MM",
+    "year": 2026,
+    "title": "MMaDA-VLA: Large Diffusion Vision-Language-Action Model with Unified Multi-Modal Instruction and Generation",
+    "authors_html": "Yang Liu, <u>Pengxiang Ding</u>, Tengyue Jiang, Xudong Wang, Wenxuan Song, Minghui Lin, Han Zhao, Hongyin Zhang, Zifeng Zhuang, Wei Zhao, Siteng Huang, Jinkui Shi, Donglin Wang",
+    "selected": false,
+    "theme": "motion",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.25406"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1145/3767308.3836069"
+      }
+    ],
+    "short_title": "MMaDA-VLA"
+  },
+  {
+    "id": "vampo",
+    "venue": "arXiv",
+    "year": 2026,
+    "title": "VAMPO: Policy Optimization for Improving Visual Dynamics in Video Action Models",
+    "authors_html": "Zirui Ge, <u>Pengxiang Ding</u>, Baohua Yin, Qishen Wang, Zhiyong Xie, Yemin Wang, Jinbo Wang, Hengtao Li, Runze Suo, Wenxuan Song, Han Zhao, Shangke Lyu, Zhaoxin Fan, Haoang Li, Ran Cheng, Cheng Chi, Huibin Ge, Yaozhi Luo, Donglin Wang",
+    "selected": false,
+    "theme": "motion",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.19370"
+      }
+    ],
+    "short_title": "VAMPO"
   },
   {
     "id": "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
@@ -161,7 +601,16 @@
     "title": "Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation",
     "authors_html": "Yiguo Fan†, <u>Pengxiang Ding†</u>,Shuanghao Bai†, Xinyang Tong†, Yuyang Zhu, Hongchao Lu, Fengqi Dai, Wei Zhao, Yang Liu, Siteng Huang, Zhaoxin Fan, Badong Chen, Donglin Wang",
     "selected": true,
-    "links": []
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2508.19958"
+      }
+    ],
+    "theme": "motion",
+    "short_title": "Long-VLA",
+    "summary": "Studies the short-horizon bias in imitation learning and builds a VLA policy for longer manipulation tasks.",
+    "role": "Project lead"
   },
   {
     "id": "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
@@ -187,7 +636,11 @@
         "label": "article (中文)",
         "url": "https://mp.weixin.qq.com/s/X1ixcL0ByooM1nV-FZ5vUQ"
       }
-    ]
+    ],
+    "theme": "motion",
+    "short_title": "CARP",
+    "summary": "Generates visual motor actions from coarse to fine with an autoregressive policy.",
+    "role": "Project lead"
   },
   {
     "id": "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning",
@@ -209,7 +662,11 @@
         "label": "code",
         "url": "https://github.com/yliu-cs/SSR"
       }
-    ]
+    ],
+    "theme": "spatial",
+    "short_title": "SSR",
+    "summary": "Uses spatial reasoning supervision to improve depth understanding in vision-language models.",
+    "role": "Project lead"
   },
   {
     "id": "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
@@ -223,7 +680,11 @@
         "label": "paper",
         "url": "https://arxiv.org/pdf/2502.14795?"
       }
-    ]
+    ],
+    "theme": "embodiment",
+    "short_title": "Humanoid-VLA",
+    "summary": "Integrates vision, language, and body state to control a humanoid across tasks.",
+    "role": "First author"
   },
   {
     "id": "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding",
@@ -236,14 +697,22 @@
       {
         "label": "paper",
         "url": "https://openreview.net/forum?id=KJXrWMOZNI"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2503.02310"
       }
-    ]
+    ],
+    "theme": "efficiency",
+    "short_title": "PD-VLA",
+    "summary": "Decodes multiple actions in parallel to speed up autoregressive action chunking.",
+    "role": "Project lead"
   },
   {
     "id": "rethinking-latent-representations-in-behavior-cloning-an-information-bottleneck-approach-for-robot-manipulation",
     "venue": "ICML",
     "year": 2025,
-    "title": "Rethinking Latent Representations in Behavior Cloning:An Information Bottleneck Approach for Robot Manipulation",
+    "title": "Rethinking Latent Redundancy in Behavior Cloning: An Information Bottleneck Approach for Robot Manipulation",
     "authors_html": "Shuanghao Bai*, Wanqi Zhou*, <u>Pengxiang Ding†</u>, Wei Zhao, Donglin Wang, Badong Chen",
     "selected": true,
     "links": [
@@ -259,7 +728,11 @@
         "label": "code",
         "url": "https://github.com/BaiShuanghao/BC-IB"
       }
-    ]
+    ],
+    "theme": "efficiency",
+    "short_title": "Latent Redundancy in Behavior Cloning",
+    "summary": "Studies which parts of a visual representation are redundant for behavior cloning.",
+    "role": "Project lead"
   },
   {
     "id": "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
@@ -276,8 +749,16 @@
       {
         "label": "webpage",
         "url": "https://quart-online.github.io/"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/icra/TongDFWZCSZZDHL25"
       }
-    ]
+    ],
+    "theme": "embodiment",
+    "short_title": "QUART-Online",
+    "summary": "Uses discretized action chunks to deploy language-guided quadruped policies with lower latency.",
+    "role": "Project lead"
   },
   {
     "id": "gevrm-goal-expressive-video-generation-model-for-robust-visual-manipulation",
@@ -290,8 +771,16 @@
       {
         "label": "paper",
         "url": "https://openreview.net/pdf?id=hPWWXpCaJ7"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.09268"
       }
-    ]
+    ],
+    "theme": "motion",
+    "short_title": "GEVRM",
+    "summary": "Generates goal-directed videos as guidance for robot manipulation.",
+    "role": "Project lead"
   },
   {
     "id": "vlas-vision-language-action-model-with-speech-instructions-for-customized-robot-manipulation",
@@ -304,6 +793,282 @@
       {
         "label": "paper",
         "url": "https://openreview.net/pdf?id=K4FAFNRpko"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.13508"
+      }
+    ],
+    "theme": "spatial",
+    "short_title": "VLAS",
+    "summary": "Grounds spoken language instructions in robot manipulation actions.",
+    "role": "Project lead"
+  },
+  {
+    "id": "foundation-model-manipulation-survey",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "Embodied Robot Manipulation in the Era of Foundation Models: Planning and Learning Perspectives",
+    "authors_html": "Shuanghao Bai, Wenxuan Song, Jiayi Chen, Yuheng Ji, Zhide Zhong, Jin Yang, Han Zhao, Wanqi Zhou, Zhe Li, <u>Pengxiang Ding</u>, Cheng Chi, Chang Xu, Xiaolong Zheng, Donglin Wang, Haoang Li, Shanghang Zhang, Badong Chen",
+    "selected": false,
+    "theme": "related",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2512.22983"
+      }
+    ],
+    "short_title": "Foundation Models for Manipulation"
+  },
+  {
+    "id": "flow-policy-refinement",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "Iterative Refinement of Flow Policies in Probability Space for Online Reinforcement Learning",
+    "authors_html": "Mingyang Sun, <u>Pengxiang Ding</u>, Weinan Zhang, Donglin Wang",
+    "selected": false,
+    "theme": "efficiency",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.15388"
+      }
+    ],
+    "short_title": "Flow Policy Refinement"
+  },
+  {
+    "id": "vla-2",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "VLA^2: Empowering Vision-Language-Action Models with an Agentic Framework for Unseen Concept Manipulation",
+    "authors_html": "Han Zhao, Jiaxuan Zhang, Wenxuan Song, <u>Pengxiang Ding</u>, Donglin Wang",
+    "selected": false,
+    "theme": "spatial",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.14902"
+      }
+    ],
+    "short_title": "VLA²"
+  },
+  {
+    "id": "robot-manipulation-survey",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "Towards a Unified Understanding of Robot Manipulation: A Comprehensive Survey",
+    "authors_html": "Shuanghao Bai, Wenxuan Song, Jiayi Chen, Yuheng Ji, Zhide Zhong, Jin Yang, Han Zhao, Wanqi Zhou, Wei Zhao, Zhe Li, <u>Pengxiang Ding</u>, Cheng Chi, Haoang Li, Chang Xu, Xiaolong Zheng, Donglin Wang, Shanghang Zhang, Badong Chen",
+    "selected": false,
+    "theme": "related",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.10903"
+      }
+    ],
+    "short_title": "Robot Manipulation Survey"
+  },
+  {
+    "id": "vcot-grasp",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "VCoT-Grasp: Grasp Foundation Models with Visual Chain-of-Thought Reasoning for Language-driven Grasp Generation",
+    "authors_html": "Haoran Zhang, Shuanghao Bai, Wanqi Zhou, Yuedi Zhang, Qi Zhang, <u>Pengxiang Ding</u>, Cheng Chi, Donglin Wang, Badong Chen",
+    "selected": false,
+    "theme": "spatial",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.05827"
+      }
+    ],
+    "short_title": "VCoT-Grasp"
+  },
+  {
+    "id": "vla-rft",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "VLA-RFT: Vision-Language-Action Reinforcement Fine-tuning with Verified Rewards in World Simulators",
+    "authors_html": "Hengtao Li, <u>Pengxiang Ding</u>, Runze Suo, Yihao Wang, Zirui Ge, Dongyuan Zang, Kexian Yu, Mingyang Sun, Hongyin Zhang, Donglin Wang, Weihua Su",
+    "selected": false,
+    "theme": "motion",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.00406"
+      }
+    ],
+    "short_title": "VLA-RFT"
+  },
+  {
+    "id": "open-ended-vla-instructions",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "Unveiling the Potential of Vision-Language-Action Models with Open-Ended Multimodal Instructions",
+    "authors_html": "Wei Zhao, Gongsheng Li, Zhefei Gong, <u>Pengxiang Ding</u>, Han Zhao, Donglin Wang",
+    "selected": false,
+    "theme": "spatial",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2505.11214"
+      }
+    ],
+    "short_title": "Open-Ended VLA Instructions"
+  },
+  {
+    "id": "reinbot",
+    "venue": "ICML",
+    "year": 2025,
+    "title": "ReinboT: Amplifying Robot Visual-Language Manipulation with Reinforcement Learning",
+    "authors_html": "Hongyin Zhang, Zifeng Zhuang, Han Zhao, <u>Pengxiang Ding</u>, Hongchao Lu, Donglin Wang",
+    "selected": false,
+    "theme": "embodiment",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2505.07395"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/icml/ZhangZ0DLW25"
+      }
+    ],
+    "short_title": "ReinboT"
+  },
+  {
+    "id": "openhelix",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "OpenHelix: A Short Survey, Empirical Analysis, and Open-Source Dual-System VLA Model for Robotic Manipulation",
+    "authors_html": "Can Cui, <u>Pengxiang Ding</u>, Wenxuan Song, Shuanghao Bai, Xinyang Tong, Zirui Ge, Runze Suo, Wanqi Zhou, Yang Liu, Bofang Jia, Han Zhao, Siteng Huang, Donglin Wang",
+    "selected": false,
+    "theme": "efficiency",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2505.03912"
+      },
+      {
+        "label": "project",
+        "url": "https://openhelix-robot.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/OpenHelix"
+      }
+    ],
+    "short_title": "OpenHelix",
+    "summary": "An open dual-system VLA with an analysis of how semantic reasoning and motor policies can work together.",
+    "role": "Co-author"
+  },
+  {
+    "id": "physics-cognition-survey",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "Exploring the Evolution of Physics Cognition in Video Generation: A Survey",
+    "authors_html": "Minghui Lin, Xiang Wang, Yishan Wang, Shu Wang, Fengqi Dai, <u>Pengxiang Ding</u>, Cunxiang Wang, Zhengrong Zuo, Nong Sang, Siteng Huang, Donglin Wang",
+    "selected": false,
+    "theme": "related",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2503.21765"
+      }
+    ],
+    "short_title": "Physics in Video Generation"
+  },
+  {
+    "id": "more",
+    "venue": "ICRA",
+    "year": 2025,
+    "title": "MoRE: Unlocking Scalability in Reinforcement Learning for Quadruped Vision-Language-Action Models",
+    "authors_html": "Han Zhao, Wenxuan Song, Donglin Wang, Xinyang Tong, <u>Pengxiang Ding</u>, Xuelian Cheng, Zongyuan Ge",
+    "selected": false,
+    "theme": "embodiment",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2503.08007"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/icra/ZhaoSWTDCG25"
+      }
+    ],
+    "short_title": "MoRE"
+  },
+  {
+    "id": "diffusion-policy-optimal-transport",
+    "venue": "ICML",
+    "year": 2025,
+    "title": "Score-Based Diffusion Policy Compatible with Reinforcement Learning via Optimal Transport",
+    "authors_html": "Mingyang Sun, <u>Pengxiang Ding</u>, Weinan Zhang, Donglin Wang",
+    "selected": false,
+    "theme": "efficiency",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.12631"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/icml/SunD0W25"
+      }
+    ],
+    "short_title": "Diffusion Policy via Optimal Transport"
+  },
+  {
+    "id": "component-wise-transformation",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "Enhancing Adversarial Transferability via Component-Wise Transformation",
+    "authors_html": "Hangyu Liu, Bo Peng, Can Cui, <u>Pengxiang Ding</u>, Donglin Wang",
+    "selected": false,
+    "theme": "related",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2501.11901"
+      }
+    ],
+    "short_title": "Component-Wise Transformation"
+  },
+  {
+    "id": "cobra",
+    "venue": "AAAI",
+    "year": 2025,
+    "title": "Cobra: Extending Mamba to Multi-Modal Large Language Model for Efficient Inference",
+    "authors_html": "Han Zhao, Min Zhang, Wei Zhao, <u>Pengxiang Ding</u>, Siteng Huang, Donglin Wang",
+    "selected": false,
+    "theme": "efficiency",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2403.14520"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/cobra"
+      }
+    ],
+    "short_title": "Cobra",
+    "summary": "Uses a Mamba architecture for efficient multimodal inference."
+  },
+  {
+    "id": "rational-vla",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "RationalVLA: A Rational Vision-Language-Action Model with Dual System",
+    "short_title": "RationalVLA",
+    "authors_html": "Wenxuan Song, Jiayi Chen, Wenxue Li, Xu He, Han Zhao, Can Cui, <u>Pengxiang Ding</u>, Shiyan Su, Feilong Tang, Xuelian Cheng, Donglin Wang, Zongyuan Ge, Xinhu Zheng, Zhe Liu, Hesheng Wang, Haoang Li",
+    "selected": false,
+    "theme": "spatial",
+    "summary": "Studies how robot policies can recognize infeasible instructions and carry out valid ones.",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/html/2506.10826v2"
       }
     ]
   },
@@ -323,7 +1088,11 @@
         "label": "Project",
         "url": "https://sites.google.com/view/quar-vla/quar-vla-eccv24"
       }
-    ]
+    ],
+    "theme": "embodiment",
+    "short_title": "QUAR-VLA",
+    "summary": "Trains a four-legged robot to respond to visual scenes and language commands.",
+    "role": "First author"
   },
   {
     "id": "pite-pixel-temporal-alignment-for-large-video-language-model",
@@ -341,7 +1110,11 @@
         "label": "code",
         "url": "https://github.com/yliu-cs/pite"
       }
-    ]
+    ],
+    "theme": "spatial",
+    "short_title": "PiTe",
+    "summary": "Aligns language with the locations and times of events in video.",
+    "role": "Project lead"
   },
   {
     "id": "expressive-forecasting-of-3d-whole-body-human-motions",
@@ -359,7 +1132,130 @@
         "label": "code",
         "url": "https://github.com/Dingpx/EAI"
       }
-    ]
+    ],
+    "theme": "motion",
+    "short_title": "3D Motion Forecasting",
+    "summary": "Forecasts coordinated motions of the human body, hands, and face.",
+    "role": "First author"
+  },
+  {
+    "id": "score-distribution-matching",
+    "venue": "arXiv",
+    "year": 2024,
+    "title": "Score and Distribution Matching Policy: Advanced Accelerated Visuomotor Policies via Matched Distillation",
+    "authors_html": "Bofang Jia, <u>Pengxiang Ding</u>, Can Cui, Mingyang Sun, Pengfang Qian, Siteng Huang, Zhaoxin Fan, Donglin Wang",
+    "selected": false,
+    "theme": "efficiency",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2412.09265"
+      }
+    ],
+    "short_title": "Matched Distillation",
+    "summary": "Distills a diffusion policy for faster action generation while matching its score and output distribution."
+  },
+  {
+    "id": "profd",
+    "venue": "ACM MM",
+    "year": 2024,
+    "title": "ProFD: Prompt-Guided Feature Disentangling for Occluded Person Re-Identification",
+    "authors_html": "Can Cui, Siteng Huang, Wenxuan Song, <u>Pengxiang Ding</u>, Min Zhang, Donglin Wang",
+    "selected": false,
+    "theme": "related",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2409.20081"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1145/3664647.3680958"
+      }
+    ],
+    "short_title": "ProFD"
+  },
+  {
+    "id": "dhrnet",
+    "venue": "Knowl. Based Syst. 300",
+    "year": 2024,
+    "title": "DHRNet: A Dual-Path Hierarchical Relation Network for Multi-Person Pose Estimation",
+    "authors_html": "Yonghao Dang, Jianqin Yin, Liyuan Liu, <u>Pengxiang Ding</u>, Yuan Sun, Yanzhu Hu",
+    "selected": false,
+    "theme": "related",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2404.14025"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/journals/kbs/DangYLDSH24"
+      }
+    ],
+    "short_title": "DHRNet"
+  },
+  {
+    "id": "germ",
+    "venue": "IROS",
+    "year": 2024,
+    "title": "GeRM: A Generalist Robotic Model with Mixture-of-experts for Quadruped Robot",
+    "authors_html": "Wenxuan Song, Han Zhao, <u>Pengxiang Ding</u>, Can Cui, Shangke Lyu, Yaning Fan, Donglin Wang",
+    "selected": false,
+    "theme": "embodiment",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2403.13358"
+      },
+      {
+        "label": "project",
+        "url": "https://songwxuan.github.io/GeRM/"
+      }
+    ],
+    "short_title": "GeRM",
+    "summary": "Applies a mixture of experts to a generalist model for quadruped tasks."
+  },
+  {
+    "id": "incremental-scene-graph",
+    "venue": "TCSVT",
+    "year": 2024,
+    "title": "Instance-incremental Scene Graph Generation from Real-world Point Clouds via Normalizing Flows",
+    "authors_html": "Chao Qi, Jianqin Yin, Jinghang Xu, <u>Pengxiang Ding</u>",
+    "selected": false,
+    "theme": "spatial",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2302.10425"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/TCSVT.2023.3289885"
+      }
+    ],
+    "short_title": "Incremental Scene Graphs"
+  },
+  {
+    "id": "dblp-lyulzzdw24",
+    "venue": "RSS",
+    "year": 2024,
+    "title": "RL2AC: Reinforcement Learning-based Rapid Online Adaptive Control for Legged Robot Robust Locomotion",
+    "authors_html": "Shangke Lyu, Xin Lang, Han Zhao, Hongyin Zhang, <u>Pengxiang Ding</u>, Donglin Wang",
+    "selected": false,
+    "theme": "related",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://roboticsproceedings.org/rss20/p060.html"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/rss/LyuLZZDW24"
+      }
+    ],
+    "short_title": "RL2AC",
+    "summary": "Combines reinforcement learning with online adaptive control to help legged robots keep moving under disturbances."
   },
   {
     "id": "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
@@ -377,138 +1273,86 @@
         "label": "code",
         "url": "https://github.com/Dingpx/Motion-Coordination"
       }
+    ],
+    "theme": "motion",
+    "short_title": "Motion Coordination",
+    "summary": "Models how body joints move together to forecast more realistic human motion.",
+    "role": "First author"
+  },
+  {
+    "id": "dblp-wanglyd22",
+    "venue": "BSPC",
+    "year": 2022,
+    "title": "DC-net: Dual-Consistency semi-supervised learning for 3D left atrium segmentation from MRI",
+    "authors_html": "Junying Wang, Xiaoli Liu, Jianqin Yin, <u>Pengxiang Ding</u>",
+    "selected": false,
+    "theme": "related",
+    "links": [
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/journals/bspc/WangLYD22"
+      }
     ]
   },
   {
-    "id": "fast-dvla",
-    "venue": "ECCV",
-    "year": 2026,
-    "title": "Fast-dVLA: Accelerating Discrete Diffusion VLA to Real-Time Performance",
-    "authors_html": "Wenxuan Song, Jiayi Chen, Shuai Chen, Jingbo Wang, <u>Pengxiang Ding</u>, Han Zhao, Yikai Qin, Xinhu Zheng, Yan Wang, Donglin Wang, Haoang Li",
+    "id": "uncertainty-human-motion",
+    "venue": "arXiv",
+    "year": 2021,
+    "title": "Uncertainty-aware Human Motion Prediction",
+    "authors_html": "<u>Pengxiang Ding</u>, Jianqin Yin",
     "selected": false,
+    "theme": "motion",
     "links": [
       {
-        "label": "paper",
-        "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6807.pdf"
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2107.03575"
+      }
+    ],
+    "short_title": "Uncertainty-Aware Motion",
+    "summary": "Estimates uncertainty in the future poses of different joints.",
+    "role": "First author"
+  },
+  {
+    "id": "attractor-guided",
+    "venue": "arXiv",
+    "year": 2021,
+    "title": "An Attractor-Guided Neural Networks for Skeleton-Based Human Motion Prediction",
+    "authors_html": "<u>Pengxiang Ding</u>, Junying Wang, Jianqin Yin",
+    "selected": false,
+    "theme": "motion",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2105.09711"
+      }
+    ],
+    "short_title": "Attractor-Guided Motion",
+    "summary": "Studies skeleton motion prediction through learned motion attractors.",
+    "role": "First author"
+  },
+  {
+    "id": "trajectorycnn",
+    "venue": "TCSVT",
+    "year": 2021,
+    "title": "TrajectoryCNN: A New Spatio-Temporal Feature Learning Network for Human Motion Prediction",
+    "authors_html": "Xiaoli Liu, Jianqin Yin, Jin Liu, <u>Pengxiang Ding</u>, Jun Liu, Huaping Liu",
+    "selected": false,
+    "theme": "motion",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1910.06583"
       },
       {
-        "label": "conference",
-        "url": "https://eccv.ecva.net/virtual/2026/poster/4640"
-      }
-    ]
-  },
-  {
-    "id": "dyn-vpp",
-    "venue": "ICML",
-    "year": 2026,
-    "title": "Dyn-VPP: Video Prediction Policy Optimization for Improved Visual Dynamics",
-    "authors_html": "Zirui Ge, <u>Pengxiang Ding</u>, Baohua Yin, Yemin Wang, Qishen Wang, Zhiyong Xie, Hengtao Li, Runze Suo, Wenxuan Song, Han Zhao, Shangke Lyu, Haoang Li, Ran Cheng, Cheng Chi, Hui-Bin Ge, Yaozhi Luo, Donglin Wang",
-    "selected": false,
-    "links": [
-      {
         "label": "paper",
-        "url": "https://proceedings.mlr.press/v306/ge26a.html"
+        "url": "https://airlab.hku.hk/PaperPublications/35.pdf"
       },
       {
-        "label": "OpenReview",
-        "url": "https://openreview.net/forum?id=35LVVvPRaE"
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/journals/tcsv/LiuYLDLL21"
       }
-    ]
-  },
-  {
-    "id": "rethinking-the-practicality-of-vision-language-action-model-a-comprehensive-benchmark-and-an-improved-baseline",
-    "venue": "ICRA",
-    "year": 2026,
-    "title": "Rethinking the Practicality of Vision-Language-Action Model: A Comprehensive Benchmark and an Improved Baseline",
-    "authors_html": "Wenxuan Song, Jiayi Chen, Xiaoquan Sun, Huashuo Lei, Yikai Qin, Wei Zhao, <u>Pengxiang Ding</u>, Han Zhao, Tongxin Wang, Pengxu Hou, Zhide Zhong, Haodong Yan, Donglin Wang, Jun Ma, Haoang Li",
-    "selected": false,
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://openreview.net/forum?id=aRHldjYIct"
-      }
-    ]
-  },
-  {
-    "id": "robust-online-residual-refinement-via-koopman-guided-dynamics-modeling",
-    "venue": "ICRA",
-    "year": 2026,
-    "title": "Robust Online Residual Refinement via Koopman-Guided Dynamics Modeling",
-    "authors_html": "Zhefei Gong, Shangke Lyu, <u>Pengxiang Ding</u>, Wei Xiao, Donglin Wang",
-    "selected": false,
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://openreview.net/forum?id=bvSlVqQ3yx"
-      }
-    ]
-  },
-  {
-    "id": "spatial-forcing-implicit-spatial-representation-alignment-for-vision-language-action-model",
-    "venue": "ICLR",
-    "year": 2026,
-    "title": "Spatial Forcing: Implicit Spatial Representation Alignment for Vision-language-action Model",
-    "authors_html": "Fuhao Li, Wenxuan Song, Han Zhao, Jingbo Wang, <u>Pengxiang Ding</u>, Donglin Wang, Long Zeng, Haoang Li",
-    "selected": false,
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://openreview.net/forum?id=euMVC1DO4k"
-      },
-      {
-        "label": "webpage",
-        "url": "https://spatial-forcing.github.io/"
-      },
-      {
-        "label": "code",
-        "url": "https://github.com/OpenHelix-Team/Spatial-Forcing"
-      }
-    ]
-  },
-  {
-    "id": "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver",
-    "venue": "AAAI",
-    "year": 2026,
-    "title": "ReconVLA: Reconstructive Vision-Language-Action Model as Effective Robot Perceiver",
-    "authors_html": "Wenxuan Song, Ziyang Zhou, Han Zhao, Jiayi Chen, <u>Pengxiang Ding</u>, Haodong Yan, Yuxin Huang, Feilong Tang, Donglin Wang, Haoang Li",
-    "selected": false,
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38921"
-      },
-      {
-        "label": "interview (中文)",
-        "url": "https://finance.sina.com.cn/stock/t/2026-02-15/doc-inhmwwmk1072665.shtml"
-      }
-    ]
-  },
-  {
-    "id": "filter-correlate-compress-training-free-token-reduction-for-mllm-acceleration",
-    "venue": "AAAI",
-    "year": 2026,
-    "title": "Filter, Correlate, Compress: Training-Free Token Reduction for MLLM Acceleration",
-    "authors_html": "Yuhang Han, Xuyang Liu, Zihan Zhang, <u>Pengxiang Ding</u>, Junjie Chen, Honggang Chen, Donglin Wang, Qingsen Yan, Siteng Huang",
-    "selected": false,
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/42460"
-      }
-    ]
-  },
-  {
-    "id": "rethinking-target-label-conditioning-in-adversarial-attacks-a-2d-tensor-guided-generative-approach",
-    "venue": "AAAI",
-    "year": 2026,
-    "title": "Rethinking Target Label Conditioning in Adversarial Attacks: A 2D Tensor-Guided Generative Approach",
-    "authors_html": "Hangyu Liu, Bo Peng, <u>Pengxiang Ding</u>, Donglin Wang",
-    "selected": false,
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37651"
-      }
-    ]
+    ],
+    "short_title": "TrajectoryCNN",
+    "summary": "Learns how joint trajectories evolve in space and time to predict future human poses."
   }
 ]

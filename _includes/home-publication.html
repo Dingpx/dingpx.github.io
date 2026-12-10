@@ -1,20 +1,29 @@
-{% assign visuals = site.data.home_publication_media | where: "paper_id", include.paper.id %}
-<article class="publication{% if visuals.size > 0 %} publication-illustrated{% endif %}" id="{{ include.paper.id }}">
-  <div class="publication-detail">
-    <div class="publication-venue"><span>{{ include.paper.venue }}</span><time>{{ include.paper.year }}</time></div>
-    <h3>{{ include.paper.title | escape }}</h3>
-    {% if visuals.size > 0 %}{% assign visual = visuals.first %}<p class="publication-summary">{{ visual.summary | escape }}</p>{% endif %}
-    <p class="publication-authors">{{ include.paper.authors_html }}</p>
-    {% if include.paper.links.size > 0 %}
-    <div class="publication-links" aria-label="Links for {{ include.paper.title | escape }}">
-      {% for link in include.paper.links %}<a href="{{ link.url | escape }}">{% if link.label == 'arXiv' %}arXiv{% else %}{{ link.label | capitalize }}{% endif %} <span aria-hidden="true">↗</span></a>{% endfor %}
-    </div>
-    {% endif %}
+{% assign paper = include.paper %}
+{% assign visual = site.data.home_publication_media | where: 'paper_id', paper.id | first %}
+{% assign summary = paper.summary | default: visual.summary %}
+{% if include.variant == 'feature' %}
+<article class="feature-card theme-{{ paper.theme }}" aria-labelledby="featured-{{ paper.id }}">
+  {% if visual %}
+    {% include home-work-visual.html visual=visual title=paper.title %}
+  {% endif %}
+  <div class="feature-copy">
+    <p class="work-meta"><span>{{ paper.venue | escape }} {{ paper.year }}</span>{% if paper.role %}<span>{{ paper.role | escape }}</span>{% endif %}</p>
+    <h3 id="featured-{{ paper.id }}"><a href="#{{ paper.id }}">{{ paper.short_title | default: paper.title | escape }}</a></h3>
+    {% if summary %}<p class="feature-summary">{{ summary | escape }}</p>{% endif %}
+    {% include home-work-links.html work=paper %}
   </div>
-  {% if visuals.size > 0 %}
-  <a class="publication-preview{% if visual.source_label == 'Project demo' %} publication-demo{% endif %}" href="{{ visual.image | relative_url }}" data-publication-image data-title="{{ include.paper.title | escape }}" data-caption="{{ visual.caption | escape }}" data-source="{{ visual.source_url | escape }}" data-source-label="{{ visual.source_label | escape }}" aria-label="View image: {{ include.paper.title | escape }}">
-    <span class="publication-image-frame"><img src="{{ visual.thumbnail | relative_url }}" alt="{{ visual.alt | escape }}" width="{{ visual.width }}" height="{{ visual.height }}" loading="lazy" decoding="async"></span>
-    <span class="publication-image-label">{% if visual.source_label == 'Project demo' %}Demo screenshot{% else %}Method overview{% endif %}<span aria-hidden="true">⤢</span></span>
-  </a>
+</article>
+{% else %}
+<article class="publication archive-paper theme-{{ paper.theme }}" id="{{ paper.id }}" data-paper data-theme="{{ paper.theme }}" data-search="{{ paper.short_title | escape }} {{ paper.title | escape }} {{ paper.authors_html | strip_html | escape }} {{ paper.venue | escape }} {{ paper.year }}">
+  <div class="archive-venue"><strong>{{ paper.venue | escape }}</strong><time datetime="{{ paper.year }}">{{ paper.year }}</time></div>
+  <div class="archive-paper-copy">
+    <h3>{{ paper.title | escape }}</h3>
+    {% if paper.authors_html %}<p class="publication-authors">{{ paper.authors_html }}</p>{% endif %}
+    {% if summary %}<p class="publication-summary">{{ summary | escape }}</p>{% endif %}
+    {% include home-work-links.html work=paper %}
+  </div>
+  {% if visual %}
+    {% include home-work-visual.html visual=visual title=paper.title %}
   {% endif %}
 </article>
+{% endif %}

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | escape }} · Research &amp; Robotics</title>
+  <title>{{ page.title | escape }} · Robotics Research</title>
   <meta name="description" content="{{ page.excerpt | escape }}">
-  <meta name="theme-color" content="#f9faf7">
+  <meta name="theme-color" content="#f7f9fc">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ page.title | escape }}">
@@ -13,32 +13,37 @@
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ '/images/pxding.jpg' | absolute_url }}">
   <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
-  <script src="{{ '/assets/js/home.js' | relative_url }}" defer></script>
+  <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script src="{{ '/assets/js/home.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="wordmark" href="#top" aria-label="Pengxiang Ding, back to top">Pengxiang Ding<span class="wordmark-dot" aria-hidden="true">.</span></a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#news">News</a>
-      <a href="#publications">Publications</a>
-      <a href="#experience">Experience</a>
-      <a href="#talks">Talks</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Pengxiang Ding, back to top">
+        <img src="{{ '/images/pxding.jpg' | relative_url }}" alt="" width="34" height="34">
+        <span>Pengxiang Ding</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#news">News</a>
+        <a href="#experience">Experience</a>
+        <a href="#talks">Talks</a>
+      </nav>
+    </div>
   </header>
   <main id="main" class="wrap">{{ content }}</main>
   <dialog class="publication-lightbox" aria-labelledby="lightbox-title" aria-describedby="lightbox-caption">
-    <form method="dialog"><button class="lightbox-close" aria-label="Close image">Close <span aria-hidden="true">×</span></button></form>
+    <form method="dialog"><button class="lightbox-close">Close <span aria-hidden="true">×</span></button></form>
     <h2 id="lightbox-title"></h2>
     <div class="lightbox-image-wrap"><img class="lightbox-image" alt=""></div>
     <p id="lightbox-caption"></p>
     <a class="lightbox-source" href="#publications">View source <span aria-hidden="true">↗</span></a>
   </dialog>
-  <footer class="site-footer wrap">
-    <div><span class="footer-name">Pengxiang Ding · 丁鹏翔</span><span class="footer-note">Research, robotics, and everything in between.</span></div>
+  <footer class="wrap site-footer">
+    <div><strong>Pengxiang Ding <span lang="zh">丁鹏翔</span></strong><span class="footer-note">Hangzhou, China</span></div>
     <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
 </body>

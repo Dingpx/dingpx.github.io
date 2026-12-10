@@ -1,0 +1,96 @@
+{
+  "initial": "humano",
+  "periods": [
+    {
+      "label": "2021–24",
+      "start": 2021,
+      "end": 2024
+    },
+    {
+      "label": "2025",
+      "start": 2025,
+      "end": 2025
+    },
+    {
+      "label": "2026",
+      "start": 2026,
+      "end": 2026
+    }
+  ],
+  "themes": [
+    {
+      "id": "motion",
+      "title": "Motion & foresight",
+      "question": "What happens next?",
+      "milestones": [
+        "trajectorycnn",
+        "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
+        "expressive-forecasting-of-3d-whole-body-human-motions",
+        "gevrm-goal-expressive-video-generation-model-for-robust-visual-manipulation",
+        "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
+        "predictive-mind",
+        "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
+        "unified-diffusion-vla-vision-language-action-model-via-joint-discrete-denoising-diffusion-process"
+      ]
+    },
+    {
+      "id": "spatial",
+      "title": "Spatial grounding",
+      "question": "What matters in the scene?",
+      "milestones": [
+        "pite-pixel-temporal-alignment-for-large-video-language-model",
+        "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning",
+        "sage-3d",
+        "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver",
+        "spatial-forcing-implicit-spatial-representation-alignment-for-vision-language-action-model"
+      ]
+    },
+    {
+      "id": "embodiment",
+      "title": "Across robot bodies",
+      "question": "How do skills transfer across robots?",
+      "milestones": [
+        "quar-vla-vision-language-action-model-for-quadruped-robots",
+        "dblp-lyulzzdw24",
+        "germ",
+        "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
+        "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
+        "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
+        "humano",
+        "project-dpc"
+      ]
+    },
+    {
+      "id": "efficiency",
+      "title": "Efficient policies",
+      "question": "How can robots react faster?",
+      "milestones": [
+        "score-distribution-matching",
+        "cobra",
+        "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding",
+        "openhelix",
+        "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
+        "efficient-decoding",
+        "fast-dvla"
+      ]
+    }
+  ],
+  "featured": [
+    "predictive-mind",
+    "sage-3d",
+    "humano",
+    "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
+    "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
+    "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models"
+  ],
+  "hero": {
+    "id": "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
+    "image": "/images/publications/trajbooster-hero.webp",
+    "title": "TrajBooster",
+    "caption": "A bipedal humanoid putting a toy into a bin",
+    "alt": "A Unitree G1 humanoid behind a table, moving a toy toward a storage bin.",
+    "source": "https://jiachengliu3.github.io/TrajBooster/",
+    "width": 1080,
+    "height": 750
+  }
+}

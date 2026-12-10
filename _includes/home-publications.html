@@ -1,0 +1,37 @@
+{% assign papers = site.data.home_publications %}
+<section class="page-section publications-section" id="publications" aria-labelledby="publications-title">
+  <div class="section-heading">
+    <h2 id="publications-title">Selected publications</h2>
+    <a class="text-link" href="https://scholar.google.com/citations?user=QyBSTzEAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="feature-grid">
+    {% for id in site.data.home_research.featured %}
+      {% assign featured_paper = papers | where: 'id', id | first %}
+      {% if featured_paper %}{% include home-publication.html paper=featured_paper variant='feature' %}{% endif %}
+    {% endfor %}
+  </div>
+  <details class="publication-archive" id="all-publications">
+    <summary><strong>Publication archive</strong><span>{{ papers.size }} papers</span><span class="disclosure" aria-hidden="true"></span></summary>
+    <div class="archive-content">
+      <div class="archive-search" data-archive-filters hidden>
+        <label>Search publications <input type="search" name="q" data-paper-query placeholder="Title, author, or venue" autocomplete="off"></label>
+        <label>Theme
+          <select name="theme" data-paper-theme>
+            <option value="">All themes</option>
+            {% for theme in site.data.home_research.themes %}<option value="{{ theme.id }}">{{ theme.title | escape }}</option>{% endfor %}
+            <option value="related">Related research</option>
+          </select>
+        </label>
+        <p class="archive-count" data-paper-count role="status">{{ papers.size }} papers</p>
+      </div>
+      <p class="archive-note">* Equal contribution · † Project leader (where marked). Publication year follows the venue where available.</p>
+      <div class="publication-list">
+        {% for archive_paper in papers %}
+          {% include home-publication.html paper=archive_paper variant='archive' %}
+        {% endfor %}
+      </div>
+      <p class="archive-empty" data-paper-empty hidden>No papers match. Try another keyword or theme.</p>
+      <p class="archive-indexes">Public records on <a href="https://scholar.google.com/citations?user=QyBSTzEAAAAJ">Google Scholar ↗</a>, <a href="https://dblp.org/pid/293/7538.html">DBLP ↗</a>, and <a href="https://orcid.org/0000-0002-4049-7467">ORCID ↗</a>.</p>
+    </div>
+  </details>
+</section>

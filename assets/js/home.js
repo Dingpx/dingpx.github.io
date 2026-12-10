@@ -1,94 +1,164 @@
 (() => {
-  // Preserve links to individual papers, including papers inside closed archives.
-  function revealLinkedPaper() {
+  const archive = document.querySelector('.publication-archive');
+  const papers = [...archive.querySelectorAll('[data-paper]')];
+  const filters = archive.querySelector('[data-archive-filters]');
+  const query = filters.querySelector('[data-paper-query]');
+  const theme = filters.querySelector('[data-paper-theme]');
+  const resultCount = filters.querySelector('[data-paper-count]');
+  const emptyResult = archive.querySelector('[data-paper-empty]');
+
+  function filterPapers() {
+    const terms = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let visible = 0;
+    for (const paper of papers) {
+      const matchesTheme = !theme.value || theme.value === paper.dataset.theme;
+      const titleAndAuthors = paper.dataset.search.toLowerCase();
+      const matchesQuery = terms.every(term => titleAndAuthors.includes(term));
+      paper.hidden = !matchesTheme || !matchesQuery;
+      if (!paper.hidden) visible += 1;
+    }
+    resultCount.textContent = visible === 1 ? '1 paper' : visible + ' papers';
+    emptyResult.hidden = visible > 0;
+  }
+
+  filters.hidden = false;
+  query.addEventListener('input', filterPapers);
+  theme.addEventListener('change', filterPapers);
+
+  function revealLinkedItem() {
     let id;
-    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { return; }
-    if (!id) return;
+    try {
+      id = decodeURIComponent(window.location.hash.slice(1));
+    } catch {
+      return;
+    }
     const target = document.getElementById(id);
     if (!target) return;
-    let ancestor = target.parentElement;
-    let revealed = false;
-    while (ancestor) {
-      if (ancestor instanceof HTMLDetailsElement && !ancestor.open) {
-        ancestor.open = true;
-        revealed = true;
-      }
-      ancestor = ancestor.parentElement;
+
+    let needsScroll = false;
+    if (target.matches('[data-paper]') && target.hidden) {
+      query.value = '';
+      theme.value = '';
+      filterPapers();
+      needsScroll = true;
     }
-    if (revealed) requestAnimationFrame(() => target.scrollIntoView({block: 'start', behavior: 'instant'}));
+
+    const parentArchive = target.closest('details');
+    if (parentArchive && !parentArchive.open) {
+      parentArchive.open = true;
+      needsScroll = true;
+    }
+
+    if (needsScroll) {
+      requestAnimationFrame(() => target.scrollIntoView({ block: 'start', behavior: 'instant' }));
+    }
   }
-  revealLinkedPaper();
-  window.addEventListener('hashchange', revealLinkedPaper);
-  document.addEventListener('click', event => {
-    const link = event.target.closest('a[href^="#"]');
-    if (link && link.hash === window.location.hash) revealLinkedPaper();
-  });
+
+  revealLinkedItem();
+  window.addEventListener('hashchange', revealLinkedItem);
+
+  const atlas = document.querySelector('[data-atlas]');
+  const mapNodes = [...atlas.querySelectorAll('[data-map-node]')];
+  const mapDetail = atlas.querySelector('.atlas-detail');
+
+  for (const node of mapNodes) {
+    const template = document.getElementById('map-detail-' + node.dataset.mapNode);
+    if (!template) continue;
+    node.setAttribute('aria-controls', mapDetail.id);
+
+    node.addEventListener('click', event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+
+      for (const other of mapNodes) other.removeAttribute('aria-current');
+      node.setAttribute('aria-current', 'true');
+      mapDetail.replaceChildren(template.content.cloneNode(true));
+
+      if (mapDetail.getBoundingClientRect().bottom > window.innerHeight) {
+        mapDetail.scrollIntoView({ block: 'nearest' });
+      }
+    });
+  }
 
   const navLinks = [...document.querySelectorAll('.site-nav a')];
-  const sections = navLinks.map(link => document.querySelector(link.hash));
-  let pending = false;
+  const navSections = navLinks.map(link => document.getElementById(link.hash.slice(1)));
+  const header = document.querySelector('.site-header');
+  let framePending = false;
+
   function updateNavigation() {
-    const offset = document.querySelector('.site-header').getBoundingClientRect().bottom + 40;
-    let current = 0;
-    sections.forEach((section, index) => {
-      if (section.getBoundingClientRect().top <= offset) current = index;
+    const offset = header.getBoundingClientRect().bottom + 24;
+    let current = -1;
+    navSections.forEach((section, index) => {
+      if (section && section.getBoundingClientRect().top <= offset) current = index;
     });
     navLinks.forEach((link, index) => {
       if (index === current) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     });
-    pending = false;
+    framePending = false;
   }
+
   function scheduleNavigation() {
-    if (!pending) { pending = true; requestAnimationFrame(updateNavigation); }
+    if (framePending) return;
+    framePending = true;
+    requestAnimationFrame(updateNavigation);
   }
-  window.addEventListener('scroll', scheduleNavigation, {passive: true});
-  window.addEventListener('resize', scheduleNavigation, {passive: true});
+
+  window.addEventListener('scroll', scheduleNavigation, { passive: true });
+  window.addEventListener('resize', scheduleNavigation, { passive: true });
   document.addEventListener('toggle', scheduleNavigation, true);
   updateNavigation();
 
-  const imageDialog = document.querySelector('.publication-lightbox');
-  if (imageDialog && typeof imageDialog.showModal === 'function') {
-    let imageTrigger = null;
-    document.querySelectorAll('[data-publication-image]').forEach(link => {
-      link.setAttribute('aria-haspopup', 'dialog');
-      link.addEventListener('click', event => {
-        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        imageTrigger = link;
-        const image = imageDialog.querySelector('.lightbox-image');
-        const thumbnail = link.querySelector('img');
-        image.alt = thumbnail.alt;
-        image.width = Number(thumbnail.getAttribute('width'));
-        image.height = Number(thumbnail.getAttribute('height'));
-        image.src = link.href;
-        imageDialog.querySelector('#lightbox-title').textContent = link.dataset.title;
-        imageDialog.querySelector('#lightbox-caption').textContent = link.dataset.caption;
-        const source = imageDialog.querySelector('.lightbox-source');
-        source.href = link.dataset.source;
-        source.textContent = link.dataset.sourceLabel + ' ↗';
-        imageDialog.showModal();
-        document.body.classList.add('image-viewer-open');
-      });
-    });
-    imageDialog.addEventListener('click', event => {
-      const bounds = imageDialog.getBoundingClientRect();
-      if (event.target === imageDialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) imageDialog.close();
-    });
-    imageDialog.addEventListener('close', () => {
-      document.body.classList.remove('image-viewer-open');
-      if (imageTrigger) imageTrigger.focus({preventScroll: true});
-    });
-  }
+  const dialog = document.querySelector('.publication-lightbox');
+  const dialogImage = dialog.querySelector('.lightbox-image');
+  const dialogTitle = dialog.querySelector('#lightbox-title');
+  const dialogCaption = dialog.querySelector('#lightbox-caption');
+  const source = dialog.querySelector('.lightbox-source');
+  let imageTrigger;
 
-  // Print the full publication record; restore the reader's choices afterwards.
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (!link) return;
+    if (link.getAttribute('href')?.startsWith('#') && link.hash === window.location.hash) {
+      revealLinkedItem();
+    }
+    if (!link.matches('[data-publication-image]') || typeof dialog.showModal !== 'function') return;
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+    event.preventDefault();
+    imageTrigger = link;
+    const thumb = link.querySelector('img');
+    dialogImage.alt = thumb.alt;
+    dialogImage.src = link.href;
+    dialogTitle.textContent = link.dataset.title;
+    dialogCaption.textContent = link.dataset.caption;
+    source.href = link.dataset.source;
+    source.textContent = link.dataset.sourceLabel + ' ↗';
+    dialog.showModal();
+    document.body.classList.add('image-viewer-open');
+  });
+
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    document.body.classList.remove('image-viewer-open');
+    if (imageTrigger) imageTrigger.focus({ preventScroll: true });
+  });
+
   let printState = [];
   window.addEventListener('beforeprint', () => {
-    printState = [...document.querySelectorAll('.publication-archive')].map(details => [details, details.open]);
-    printState.forEach(([details]) => { details.open = true; });
+    const collapsible = [archive, ...document.querySelectorAll('.news-archive')];
+    printState = collapsible.map(details => [details, details.open]);
+    for (const [details] of printState) details.open = true;
+    for (const paper of papers) paper.hidden = false;
   });
   window.addEventListener('afterprint', () => {
-    printState.forEach(([details, open]) => { details.open = open; });
+    for (const [details, open] of printState) details.open = open;
     printState = [];
+    filterPapers();
   });
 })();
