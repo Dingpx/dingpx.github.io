@@ -4,7 +4,7 @@
   <div class="section-heading">
     <div>
       <h2 id="research-title">Research roadmap</h2>
-      <p>From modeling human movement to building and evaluating whole-body robot policies.</p>
+      <p>I went from grounding instructions on one robot to asking what a policy can carry over to a different body.</p>
     </div>
     <a class="text-link" href="#all-publications">Browse all publications <span aria-hidden="true">↓</span></a>
   </div>
@@ -12,15 +12,18 @@
   <div class="roadmap" data-roadmap>
     <ol class="roadmap-stages" aria-label="Research milestones">
       {% for stage in research.stages %}
-      <li class="roadmap-stage theme-{{ stage.id }}">
-        <div class="roadmap-period"><span>{{ stage.years | escape }}</span></div>
+      <li class="roadmap-stage theme-{{ stage.theme }}" id="roadmap-{{ stage.id }}">
+        <div class="roadmap-period"><span>From <time datetime="{{ stage.start }}">{{ stage.start }}</time></span></div>
         <div class="roadmap-stage-copy">
-          {% assign illustration = site.data.home_publication_media | where: 'paper_id', stage.illustration | first %}
+          <header class="roadmap-stage-heading">
+            <h3>{{ stage.title | escape }}</h3>
+            <p>{{ stage.problem | escape }}</p>
+          </header>
+          {% assign illustration = site.data.home_publication_media | where: 'slug', stage.illustration | first %}
           {% if illustration %}
-            {% assign illustrated_work = papers | where: 'id', stage.illustration | first %}
+            {% assign illustrated_work = papers | where: 'id', illustration.paper_id | first %}
             {% include home-work-visual.html visual=illustration title=illustrated_work.short_title %}
           {% endif %}
-          <h3>{{ stage.title | escape }}</h3>
           <p>{{ stage.summary | escape }}</p>
           <ul class="roadmap-works" aria-label="Representative publications">
             {% for key in stage.works %}
@@ -36,10 +39,10 @@
       {% endfor %}
     </ol>
 
-    <div class="roadmap-focus" aria-labelledby="roadmap-focus-title">
+    <div class="roadmap-focus" id="roadmap-focus" aria-labelledby="roadmap-focus-title">
       <div class="roadmap-focus-heading">
-        <h3 id="roadmap-focus-title">Whole-body control and generalization</h3>
-        <p>Can a humanoid act directly on what it sees, and how far do its skills generalize?</p>
+        <h3 id="roadmap-focus-title">Current work on humanoids</h3>
+        <p>How do we run whole-body policies on hardware and measure what generalizes?</p>
       </div>
       <div class="roadmap-branches">
         {% for branch in research.focus %}

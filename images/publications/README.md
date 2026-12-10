@@ -15,6 +15,7 @@ Images accompany papers authored by Pengxiang Ding. Previews are locally hosted 
 | carp | [Original](https://carp-robot.github.io/static/img/intro.png) · [Context](https://carp-robot.github.io/) | Coarse-to-fine action generation · Comparison with autoregressive and diffusion policies. | Source authors retain rights |
 | quart-online | [Original](https://quart-online.github.io/static/images/teaser.jpg) · [Context](https://quart-online.github.io/) | QUART-Online · Action chunk discretization for quadruped control. | Source authors retain rights |
 | quar-vla | [Original](https://arxiv.org/pdf/2312.14457) · [Context](https://arxiv.org/pdf/2312.14457#page=3) | QUAR-VLA training and deployment · Figure 2, page 3. PDF rectangle in points: (134, 114, 481, 230). | Source authors retain rights |
+| quar-vla-real | [Video](https://quart-robot.github.io/quart/video/goto_real.mp4) · [Project](https://quart-robot.github.io/) | External camera panel at 00:03.5 in the real-world navigation demo. | Source authors retain rights |
 | whole-body-motion | [Paper](https://arxiv.org/html/2312.11972v2#Sx1.F1) | Figure 1, body and hand motion forecasts. | Source authors retain rights |
 | humanoid-vla | [Paper](https://arxiv.org/html/2502.14795v1#S1.F1) | Figure 1, motion imitation and visually guided interaction. | Source authors retain rights |
 | predictive-mind | Authors’ NeurIPS 2026 poster · [Paper](https://openreview.net/forum?id=61rEbqQcpq) | Crop of the method diagram. | Source authors retain rights |
