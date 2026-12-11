@@ -25,6 +25,7 @@ Images accompany papers authored by Pengxiang Ding. Previews are locally hosted 
 | dpc | [Symbiosis Research](https://symbiosis-robotics.com/research/dpc/en/) | Frame of the released DPC architecture animation, as reproduced by [Synced](https://finance.sina.com.cn/roll/2026-08-17/doc-ininrqsp7719904.shtml). | Source authors retain rights |
 | openhelix | [Project](https://openhelix-robot.github.io/) | Overview figure. | Source authors retain rights |
 | trajbooster-hero | [Project demo](https://jiachengliu3.github.io/TrajBooster/TrajBooster_files/videos/accelerated_adapt/succeed.mp4) | Landscape crop of a frame at 00:05. | Source authors retain rights |
+| trajbooster-wheeled, trajbooster-retarget, trajbooster-biped | [Method figure](https://jiachengliu3.github.io/TrajBooster/TrajBooster_files/imgs/long_teaser_00.png) · [Project](https://jiachengliu3.github.io/TrajBooster/) | Crops of the wheeled source robot in panel (a), the simulated retargeting view in panel (b), and the top deployment frame on the right. | Source authors retain rights |
 | dpc-kart-hero | [Symbiosis demo](https://weibo.com/7948906229/RdPj7uCn6) · [DPC research](https://symbiosis-robotics.com/research/dpc/en/#performance) | Official demo cover as reproduced by [IT Home](https://www.ithome.com/0/991/055.htm). | Symbiosis Robotics |
 
 ## Processing

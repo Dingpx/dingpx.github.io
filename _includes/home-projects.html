@@ -1,19 +1,27 @@
 <section class="page-section" id="projects" aria-labelledby="projects-title">
   <div class="section-heading">
-    <div><h2 id="projects-title">Projects &amp; demos</h2><p>Open code, benchmarks, and systems built with collaborators.</p></div>
+    <h2 id="projects-title">Projects &amp; demos</h2>
+    <div class="section-links">
+      {% for branch in site.data.home_research.focus %}
+        <a class="text-link" id="{{ branch.project }}" href="#{{ branch.id }}">{{ branch.name | escape }} <span aria-hidden="true">↑</span></a>
+      {% endfor %}
+    </div>
   </div>
   <div class="project-grid">
     {% for project in site.data.home_projects %}
-      {% assign photo = site.data.home_publication_media | where: 'paper_id', project.id | first %}
-      <article class="project-card theme-{{ project.theme }}" id="{{ project.id }}">
-        {% if photo %}{% include home-work-visual.html visual=photo title=project.title %}{% endif %}
-        <div class="project-copy">
-          <p class="work-meta"><span>{{ project.venue | escape }}{% if project.year %} · {{ project.year }}{% endif %}</span></p>
-          <h3>{{ project.short_title | default: project.title | escape }}</h3>
-          <p>{{ project.summary | escape }}</p>
-          {% include home-work-links.html work=project %}
-        </div>
-      </article>
+      {% assign current_focus = site.data.home_research.focus | where: 'project', project.id | first %}
+      {% unless current_focus %}
+        {% assign photo = site.data.home_publication_media | where: 'paper_id', project.id | first %}
+        <article class="project-card theme-{{ project.theme }}" id="{{ project.id }}">
+          {% if photo %}{% include home-work-visual.html visual=photo title=project.title %}{% endif %}
+          <div class="project-copy">
+            <p class="work-meta"><span>{{ project.venue | escape }}{% if project.year %} · {{ project.year }}{% endif %}</span></p>
+            <h3>{{ project.short_title | default: project.title | escape }}</h3>
+            <p>{{ project.summary | escape }}</p>
+            {% include home-work-links.html work=project %}
+          </div>
+        </article>
+      {% endunless %}
     {% endfor %}
   </div>
 </section>

@@ -5,8 +5,8 @@
       "theme": "spatial",
       "start": 2023,
       "title": "Quadrupeds",
-      "problem": "Ground instructions in action",
-      "summary": "QUAR-VLA turned vision and language into navigation and manipulation on four legs. QUART-Online tackled the latency of running these policies in real time.",
+      "problem": "Turn instructions into actions",
+      "summary": "QUAR-VLA used vision and language to guide navigation and manipulation on four legs. QUART-Online tackled the delay between observing the scene and acting.",
       "illustration": "quar-vla-real",
       "works": [
         "quar-vla-vision-language-action-model-for-quadruped-robots",
@@ -18,8 +18,8 @@
       "theme": "motion",
       "start": 2024,
       "title": "Robot arms",
-      "problem": "Generate actions and chain skills",
-      "summary": "CARP refines action sequences from coarse to fine. Long-VLA tackles multi-step tasks, while HiF-VLA and Predictive Mind use motion and visual prediction to look ahead.",
+      "problem": "Chain actions into skills",
+      "summary": "CARP refines action sequences from coarse to fine. Long-VLA tackles multi-step manipulation, while HiF-VLA and Predictive Mind use motion and visual prediction to help policies look ahead.",
       "illustration": "hif-vla",
       "works": [
         "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
@@ -33,9 +33,9 @@
       "theme": "embodiment",
       "start": 2025,
       "title": "Humanoids",
-      "problem": "Reuse experience across bodies",
-      "summary": "Humanoid-VLA learns language-conditioned movement from human motion. TrajBooster adapts arm trajectories from wheeled robots to bipeds, and HuGe learns from first-person human demonstrations.",
-      "illustration": "trajbooster",
+      "problem": "Transfer experience across bodies",
+      "summary": "A new body has a different action space. Humanoid-VLA learns from human motion, TrajBooster retargets wheeled-robot trajectories to bipeds, and HuGe brings first-person human demonstrations into training.",
+      "illustration": "trajbooster-wide",
       "works": [
         "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
         "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
@@ -50,8 +50,7 @@
       "name": "DPC",
       "label": "Control",
       "title": "Act directly on the robot",
-      "summary": "Direct Perception Control uses vision, language, and feedback from the body to predict the next joint and hand targets.",
-      "link_label": "DPC research & demos"
+      "illustration": "dpc-kart"
     },
     {
       "id": "roadmap-humano",
@@ -59,8 +58,7 @@
       "name": "HUMANO",
       "label": "Evaluation",
       "title": "Measure what generalizes",
-      "summary": "HUMANO compares whole-body policies across 100 tasks and controlled changes in the scene, task, and robot setup.",
-      "link_label": "HUMANO benchmark"
+      "illustration": "humano"
     }
   ],
   "themes": [
@@ -82,22 +80,11 @@
     }
   ],
   "featured": [
-    "humano",
     "predictive-mind",
     "sage-3d",
     "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
     "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
-    "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models"
-  ],
-  "hero": {
-    "id": "roadmap-dpc",
-    "image": "/images/publications/dpc-kart-hero.webp",
-    "title": "DPC on the track",
-    "caption": "A humanoid coordinating hands, eyes, and feet to steer a go-kart.",
-    "alt": "A humanoid robot at the wheel of a go-kart in the Symbiosis Robotics DPC demonstration.",
-    "source": "https://symbiosis-robotics.com/research/dpc/en/#performance",
-    "source_label": "Watch demo",
-    "width": 1057,
-    "height": 594
-  }
+    "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
+    "quar-vla-vision-language-action-model-for-quadruped-robots"
+  ]
 }
