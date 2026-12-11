@@ -1,29 +1,30 @@
 (() => {
   const archive = document.querySelector('.publication-archive');
   const papers = [...archive.querySelectorAll('[data-paper]')];
-  const filters = archive.querySelector('[data-archive-filters]');
-  const query = filters.querySelector('[data-paper-query]');
-  const theme = filters.querySelector('[data-paper-theme]');
-  const resultCount = filters.querySelector('[data-paper-count]');
+  const years = [...archive.querySelectorAll('[data-work-year]')];
+  const query = archive.querySelector('[data-paper-query]');
+  const resultCount = archive.querySelector('[data-paper-count]');
   const emptyResult = archive.querySelector('[data-paper-empty]');
+  const searchText = papers.map(paper => (
+    paper.dataset.shortTitle + ' ' + paper.textContent
+  ).toLowerCase());
 
   function filterPapers() {
     const terms = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     let visible = 0;
-    for (const paper of papers) {
-      const matchesTheme = !theme.value || theme.value === paper.dataset.theme;
-      const titleAndAuthors = paper.dataset.search.toLowerCase();
-      const matchesQuery = terms.every(term => titleAndAuthors.includes(term));
-      paper.hidden = !matchesTheme || !matchesQuery;
+    papers.forEach((paper, index) => {
+      paper.hidden = !terms.every(term => searchText[index].includes(term));
       if (!paper.hidden) visible += 1;
+    });
+    for (const year of years) {
+      year.hidden = !year.querySelector('[data-paper]:not([hidden])');
     }
-    resultCount.textContent = visible === 1 ? '1 paper' : visible + ' papers';
+    resultCount.textContent = visible === 1 ? '1 work' : visible + ' works';
     emptyResult.hidden = visible > 0;
   }
 
-  filters.hidden = false;
+  query.closest('label').hidden = false;
   query.addEventListener('input', filterPapers);
-  theme.addEventListener('change', filterPapers);
 
   function revealLinkedItem() {
     let id;
@@ -36,9 +37,8 @@
     if (!target) return;
 
     let needsScroll = false;
-    if (target.matches('[data-paper]') && target.hidden) {
+    if (query.value && (target.matches('[data-work-year]') || (target.matches('[data-paper]') && target.hidden))) {
       query.value = '';
-      theme.value = '';
       filterPapers();
       needsScroll = true;
     }
@@ -155,10 +155,11 @@
 
   let printState = [];
   window.addEventListener('beforeprint', () => {
-    const collapsible = [archive, ...document.querySelectorAll('.news-archive')];
+    const collapsible = [...document.querySelectorAll('.news-archive')];
     printState = collapsible.map(details => [details, details.open]);
     for (const [details] of printState) details.open = true;
     for (const paper of papers) paper.hidden = false;
+    for (const year of years) year.hidden = false;
   });
   window.addEventListener('afterprint', () => {
     for (const [details, open] of printState) details.open = open;

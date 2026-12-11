@@ -14,12 +14,19 @@
   </div>
 </article>
 {% else %}
-<article class="publication archive-paper theme-{{ paper.theme }}" id="{{ paper.id }}" data-paper data-theme="{{ paper.theme }}" data-search="{{ paper.short_title | escape }} {{ paper.title | escape }} {{ paper.authors_html | strip_html | escape }} {{ paper.venue | escape }} {{ paper.year }}">
-  <div class="archive-venue"><strong>{{ paper.venue | escape }}</strong><time datetime="{{ paper.year }}">{{ paper.year }}</time></div>
+{% assign item_id = paper.catalog_id | default: paper.id %}
+{% assign date_label = paper.timeline_date %}
+{% if date_label.size == 7 %}{% assign date_label = date_label | append: '-01' | date: '%b %Y' %}{% endif %}
+<article class="publication archive-paper" id="{{ item_id }}" data-paper data-short-title="{{ paper.short_title | escape }}">
+  <div class="archive-venue">
+    <strong>{% if paper.venue == 'arXiv' %}arXiv preprint{% else %}{{ paper.venue | escape }}{% endif %}</strong>
+    <time datetime="{{ paper.timeline_date }}">{{ date_label }}</time>
+    {% if paper.catalog_note %}<span>{{ paper.catalog_note | escape }}</span>{% endif %}
+  </div>
   <div class="archive-paper-copy">
-    <h3>{{ paper.title | escape }}</h3>
-    {% if paper.authors_html %}<p class="publication-authors">{{ paper.authors_html }}</p>{% endif %}
+    <h4>{{ paper.title | escape }}</h4>
     {% if summary %}<p class="publication-summary">{{ summary | escape }}</p>{% endif %}
+    {% if paper.authors_html %}<p class="publication-authors">{{ paper.authors_html }}</p>{% endif %}
     {% include home-work-links.html work=paper %}
   </div>
   {% if visual %}

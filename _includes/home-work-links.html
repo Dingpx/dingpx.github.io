@@ -1,7 +1,7 @@
 {% if include.work.links.size > 0 %}
 <div class="work-links" aria-label="Links for {{ include.work.short_title | default: include.work.title | escape }}">
   {% for link in include.work.links %}
-  <a href="{{ link.url | escape }}">{% if link.label == "arXiv" or link.label == "DOI" or link.label == "DBLP" %}{{ link.label }}{% else %}{{ link.label | capitalize }}{% endif %} <span aria-hidden="true">↗</span></a>
+  <a href="{{ link.url | escape }}">{% if link.label == "arXiv" or link.label == "arXiv v1" or link.label == "DOI" or link.label == "DBLP" or link.label == "OpenReview" %}{{ link.label }}{% else %}{{ link.label | capitalize }}{% endif %} <span aria-hidden="true">↗</span></a>
   {% endfor %}
 </div>
 {% endif %}

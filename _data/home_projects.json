@@ -5,7 +5,7 @@
     "venue": "Symbiosis Robotics",
     "year": 2026,
     "title": "Direct Perception Control",
-    "short_title": "Direct Perception Control",
+    "short_title": "DPC",
     "theme": "embodiment",
     "summary": "Direct Perception Control uses vision, language, and feedback from the body to predict whole-body joint and hand commands. The go-kart demo shows the robot coordinating steering and pedals on hardware.",
     "links": [
@@ -17,7 +17,10 @@
         "label": "watch demos",
         "url": "https://symbiosis-robotics.com/research/dpc/en/#performance"
       }
-    ]
+    ],
+    "timeline_date": "2026-08",
+    "catalog_id": "work-dpc",
+    "catalog_note": "Research project"
   },
   {
     "id": "project-humano",
