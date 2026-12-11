@@ -7,11 +7,15 @@
     "title": "Direct Perception Control",
     "short_title": "Direct Perception Control",
     "theme": "embodiment",
-    "summary": "Company research on generating whole-body commands directly from visual context and the robot’s current state.",
+    "summary": "Direct Perception Control uses vision, language, and feedback from the body to predict whole-body joint and hand commands. The go-kart demo shows the robot coordinating steering and pedals on hardware.",
     "links": [
       {
-        "label": "research & demos",
+        "label": "research",
         "url": "https://symbiosis-robotics.com/research/dpc/en/"
+      },
+      {
+        "label": "watch demos",
+        "url": "https://symbiosis-robotics.com/research/dpc/en/#performance"
       }
     ]
   },
@@ -22,11 +26,15 @@
     "year": 2026,
     "title": "HUMANO benchmark",
     "theme": "embodiment",
-    "summary": "Browse the task videos, datasets, and leaderboard for generalist humanoid loco-manipulation.",
+    "summary": "HUMANO evaluates whole-body policies across 100 tasks with controlled changes in the scene, task, and robot setup. The benchmark includes task videos, datasets, and a leaderboard.",
     "links": [
       {
-        "label": "project",
+        "label": "benchmark",
         "url": "https://symbiosis-robotics.github.io/HUMANO/"
+      },
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2611.41337"
       },
       {
         "label": "code",

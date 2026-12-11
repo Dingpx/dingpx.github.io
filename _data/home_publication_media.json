@@ -270,5 +270,33 @@
     "thumbnail": "/images/publications/dpc-thumb.webp",
     "width": 1079,
     "height": 480
+  },
+  {
+    "paper_id": "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
+    "slug": "trajbooster-wide",
+    "alt": "A Unitree G1 humanoid handles a toy next to a basket in a TrajBooster deployment demo.",
+    "caption": "Unitree G1 deployment demo, landscape crop at 00:05.",
+    "source_url": "https://jiachengliu3.github.io/TrajBooster/",
+    "source_label": "Project demo",
+    "asset_source": "https://jiachengliu3.github.io/TrajBooster/TrajBooster_files/videos/accelerated_adapt/succeed.mp4",
+    "license": "Source authors retain rights",
+    "image": "/images/publications/trajbooster-hero.webp",
+    "thumbnail": "/images/publications/trajbooster-hero.webp",
+    "width": 1080,
+    "height": 750
+  },
+  {
+    "paper_id": "project-dpc",
+    "slug": "dpc-kart",
+    "alt": "A humanoid robot at the wheel of a go-kart in the Symbiosis Robotics DPC demonstration.",
+    "caption": "DPC on the track. A humanoid coordinates visual feedback, steering, and pedals.",
+    "source_url": "https://symbiosis-robotics.com/research/dpc/en/#performance",
+    "source_label": "Project demo",
+    "asset_source": "https://www.ithome.com/0/991/055.htm",
+    "license": "Symbiosis Robotics",
+    "image": "/images/publications/dpc-kart-hero.webp",
+    "thumbnail": "/images/publications/dpc-kart-hero.webp",
+    "width": 1057,
+    "height": 594
   }
 ]

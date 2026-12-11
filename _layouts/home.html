@@ -11,7 +11,8 @@
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.excerpt | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ site.data.home_research.hero.image | absolute_url }}">
+  {% assign social_visual = site.data.home_publication_media | where: 'slug', 'dpc-kart' | first %}
+  <meta property="og:image" content="{{ social_visual.image | absolute_url }}">
   <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script src="{{ '/assets/js/home.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

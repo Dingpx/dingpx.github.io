@@ -1,0 +1,30 @@
+<figure class="roadmap-transfer" id="trajbooster-transfer" aria-labelledby="transfer-title">
+  <figcaption class="transfer-heading">
+    <div>
+      <p class="work-meta">ICRA 2026 · Co-first author</p>
+      <h3 id="transfer-title">What transfers in TrajBooster?</h3>
+      <p>Dual-arm end-effector trajectories carry across the two bodies. The biped gets new whole-body actions that follow those trajectories.</p>
+    </div>
+    <div class="section-links">
+      <a class="text-link" href="https://arxiv.org/abs/2509.11839">Paper <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="https://jiachengliu3.github.io/TrajBooster/">Project demos <span aria-hidden="true">↗</span></a>
+    </div>
+  </figcaption>
+  <ol class="transfer-steps" aria-label="Trajectory transfer in TrajBooster">
+    <li>
+      <img src="{{ '/images/publications/trajbooster-wheeled.webp' | relative_url }}" alt="A white dual-arm humanoid on a wheeled base." width="409" height="560" loading="lazy" decoding="async">
+      <h4>Wheeled humanoid data</h4>
+      <p>Extract the 6D end-effector trajectory of each arm from demonstrations.</p>
+    </li>
+    <li>
+      <img src="{{ '/images/publications/trajbooster-retarget.webp' | relative_url }}" alt="Simulated Unitree G1 with reference trajectories at its wrists." width="680" height="449" loading="lazy" decoding="async">
+      <h4>Retarget in simulation</h4>
+      <p>A whole-body controller tracks both trajectories and generates actions for the Unitree G1.</p>
+    </li>
+    <li>
+      <img src="{{ '/images/publications/trajbooster-biped.webp' | relative_url }}" alt="The real Unitree G1 bends to reach a toy on a sofa." width="436" height="560" loading="lazy" decoding="async">
+      <h4>Train the biped policy</h4>
+      <p>Pair the new actions with the source vision and language, then fine-tune with G1 demonstrations.</p>
+    </li>
+  </ol>
+</figure>
