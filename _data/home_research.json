@@ -3,23 +3,24 @@
     {
       "id": "quadrupeds",
       "theme": "spatial",
-      "start": 2023,
+      "start": "2023-12",
       "title": "Quadrupeds",
       "problem": "Turn instructions into actions",
-      "summary": "QUAR-VLA used vision and language to guide navigation and manipulation on four legs. QUART-Online tackled the delay between observing the scene and acting.",
+      "summary": "QUAR-VLA defined a multi-task quadruped learning problem with images, instructions, and commands for speed, posture, and gait. GeRM learned from mixed-quality trajectories, and QUART-Online brought action prediction into the controller’s timing.",
       "illustration": "quar-vla-real",
       "works": [
         "quar-vla-vision-language-action-model-for-quadruped-robots",
+        "germ",
         "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning"
       ]
     },
     {
       "id": "robot-arms",
       "theme": "motion",
-      "start": 2024,
+      "start": "2024-12",
       "title": "Robot arms",
-      "problem": "Chain actions into skills",
-      "summary": "CARP refines action sequences from coarse to fine. Long-VLA tackles multi-step manipulation, while HiF-VLA and Predictive Mind use motion and visual prediction to help policies look ahead.",
+      "problem": "Learn skills that unfold over time",
+      "summary": "CARP generates a complete trajectory from coarse to fine. Long-VLA models when to move and when to interact. HiF-VLA and PredMind use motion and predicted visual consequences to help a policy choose its next action.",
       "illustration": "hif-vla",
       "works": [
         "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
@@ -31,10 +32,10 @@
     {
       "id": "humanoids",
       "theme": "embodiment",
-      "start": 2025,
+      "start": "2025-02",
       "title": "Humanoids",
-      "problem": "Transfer experience across bodies",
-      "summary": "A new body has a different action space. Humanoid-VLA learns from human motion, TrajBooster retargets wheeled-robot trajectories to bipeds, and HuGe brings first-person human demonstrations into training.",
+      "problem": "Reuse a skill on a different body",
+      "summary": "Humanoid-VLA trained from human motion and validated visually guided behavior on the G1. TrajBooster turned wheeled humanoid demonstrations into biped training data, and HuGe scaled learning from egocentric experience.",
       "illustration": "trajbooster-wide",
       "works": [
         "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",

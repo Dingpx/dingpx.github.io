@@ -1,0 +1,28 @@
+{% assign projects = site.data.home_projects | where: 'id', 'project-dpc' %}
+{% assign thread_works = site.data.home_publications | concat: projects %}
+<section class="roadmap-threads" id="research-threads" aria-labelledby="research-threads-title">
+  <div class="roadmap-threads-heading">
+    <h3 id="research-threads-title">Research threads</h3>
+    <a class="text-link" href="#all-publications">All work by publication date <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="roadmap-thread-grid">
+    {% for thread in site.data.home_research_threads %}
+      <details class="roadmap-thread">
+        <summary>
+          <span><strong>{{ thread.title | escape }}</strong><span>{{ thread.question | escape }}</span></span>
+          <span class="disclosure" aria-hidden="true"></span>
+        </summary>
+        <ul>
+          {% for key in thread.works %}
+            {% assign work = thread_works | where: 'id', key | first %}
+            {% assign release = site.data.home_releases[key] %}
+            <li>
+              <a href="#{{ work.catalog_id | default: work.id }}">{{ work.short_title | default: work.title | escape }}</a>
+              <time datetime="{{ release.date }}">{{ release.date | slice: 0, 4 }}</time>
+            </li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endfor %}
+  </div>
+</section>

@@ -461,7 +461,7 @@
       }
     ],
     "short_title": "HUMANO",
-    "summary": "HUMANO benchmarks generalist humanoid policies across 100 locomotion and manipulation tasks. It tests whether policies maintain performance under changes in objects, scenery, sensors, and robot initialization.",
+    "summary": "HUMANO tests generalist humanoid policies on 100 simulated locomotion and manipulation tasks with a shared whole-body execution interface. HUMANO-Plus measures robustness under seven controlled distribution shifts.",
     "role": "Co-author",
     "timeline_date": "2026-11"
   },

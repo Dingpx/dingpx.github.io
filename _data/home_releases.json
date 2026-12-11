@@ -1,0 +1,278 @@
+{
+  "predictive-mind": {
+    "date": "2026-12",
+    "url": "https://neurips.cc/virtual/2026/poster/155390"
+  },
+  "sage-3d": {
+    "date": "2026-11-27",
+    "url": "https://arxiv.org/abs/2611.36815v1"
+  },
+  "efficient-decoding": {
+    "date": "2025-06-16",
+    "url": "https://arxiv.org/abs/2506.13725v1"
+  },
+  "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models": {
+    "date": "2025-12-10",
+    "url": "https://arxiv.org/abs/2512.09928v1"
+  },
+  "cubic-coordinated-unified-bimanual-perception-and-control-framework": {
+    "date": "2026-05-13",
+    "url": "https://arxiv.org/abs/2605.13452v1"
+  },
+  "unified-diffusion-vla-vision-language-action-model-via-joint-discrete-denoising-diffusion-process": {
+    "date": "2025-11-03",
+    "url": "https://arxiv.org/abs/2511.01718v1"
+  },
+  "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning": {
+    "date": "2025-09-15",
+    "url": "https://arxiv.org/abs/2509.11839v1"
+  },
+  "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model": {
+    "date": "2025-09-11",
+    "url": "https://arxiv.org/abs/2509.09372v1"
+  },
+  "fast-dvla": {
+    "date": "2026-03-26",
+    "url": "https://arxiv.org/abs/2603.25661v1"
+  },
+  "dyn-vpp": {
+    "date": "2026-07",
+    "url": "https://proceedings.mlr.press/v306/ge26a.html"
+  },
+  "rethinking-the-practicality-of-vision-language-action-model-a-comprehensive-benchmark-and-an-improved-baseline": {
+    "date": "2026-02-26",
+    "url": "https://arxiv.org/abs/2602.22663v1"
+  },
+  "robust-online-residual-refinement-via-koopman-guided-dynamics-modeling": {
+    "date": "2025-09-16",
+    "url": "https://arxiv.org/abs/2509.12562v1"
+  },
+  "spatial-forcing-implicit-spatial-representation-alignment-for-vision-language-action-model": {
+    "date": "2025-10-14",
+    "url": "https://arxiv.org/abs/2510.12276v1"
+  },
+  "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver": {
+    "date": "2025-08-14",
+    "url": "https://arxiv.org/abs/2508.10333v1"
+  },
+  "filter-correlate-compress-training-free-token-reduction-for-mllm-acceleration": {
+    "date": "2024-11-26",
+    "url": "https://arxiv.org/abs/2411.17686v1"
+  },
+  "rethinking-target-label-conditioning-in-adversarial-attacks-a-2d-tensor-guided-generative-approach": {
+    "date": "2025-04-19",
+    "url": "https://arxiv.org/abs/2504.14137v1"
+  },
+  "continuous-action": {
+    "date": "2026-12-09",
+    "url": "https://arxiv.org/abs/2612.14443v1"
+  },
+  "humano": {
+    "date": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.41337v1"
+  },
+  "odeaction": {
+    "date": "2026-11-06",
+    "url": "https://arxiv.org/abs/2611.09672v1"
+  },
+  "huge": {
+    "date": "2026-10-25",
+    "url": "https://arxiv.org/abs/2610.34186v1"
+  },
+  "embodiedsmith": {
+    "date": "2026-10-06",
+    "url": "https://arxiv.org/abs/2610.07969v1"
+  },
+  "xpolicylab": {
+    "date": "2026-08-10",
+    "url": "https://arxiv.org/abs/2608.09892v1"
+  },
+  "embodied-cot": {
+    "date": "2026-06-02",
+    "url": "https://arxiv.org/abs/2606.03784v1"
+  },
+  "robomemarena": {
+    "date": "2026-05-11",
+    "url": "https://arxiv.org/abs/2605.10921v1"
+  },
+  "capvector": {
+    "date": "2026-05-11",
+    "url": "https://arxiv.org/abs/2605.10903v1"
+  },
+  "mmada-vla": {
+    "date": "2026-03-26",
+    "url": "https://arxiv.org/abs/2603.25406v1"
+  },
+  "vampo": {
+    "date": "2026-03-19",
+    "url": "https://arxiv.org/abs/2603.19370v1"
+  },
+  "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation": {
+    "date": "2025-08-27",
+    "url": "https://arxiv.org/abs/2508.19958v1"
+  },
+  "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction": {
+    "date": "2024-12-09",
+    "url": "https://arxiv.org/abs/2412.06782v1"
+  },
+  "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning": {
+    "date": "2025-05-18",
+    "url": "https://arxiv.org/abs/2505.12448v1"
+  },
+  "humanoid-vla-towards-universal-humanoid-control-with-visual-integration": {
+    "date": "2025-02-20",
+    "url": "https://arxiv.org/abs/2502.14795v1"
+  },
+  "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding": {
+    "date": "2025-03-04",
+    "url": "https://arxiv.org/abs/2503.02310v1"
+  },
+  "rethinking-latent-representations-in-behavior-cloning-an-information-bottleneck-approach-for-robot-manipulation": {
+    "date": "2025-02-05",
+    "url": "https://arxiv.org/abs/2502.02853v1"
+  },
+  "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning": {
+    "date": "2024-12-20",
+    "url": "https://arxiv.org/abs/2412.15576v1"
+  },
+  "gevrm-goal-expressive-video-generation-model-for-robust-visual-manipulation": {
+    "date": "2025-02-13",
+    "url": "https://arxiv.org/abs/2502.09268v1"
+  },
+  "vlas-vision-language-action-model-with-speech-instructions-for-customized-robot-manipulation": {
+    "date": "2025-02-19",
+    "url": "https://arxiv.org/abs/2502.13508v1"
+  },
+  "foundation-model-manipulation-survey": {
+    "date": "2025-12-28",
+    "url": "https://arxiv.org/abs/2512.22983v1"
+  },
+  "flow-policy-refinement": {
+    "date": "2025-10-17",
+    "url": "https://arxiv.org/abs/2510.15388v1"
+  },
+  "vla-2": {
+    "date": "2025-10-16",
+    "url": "https://arxiv.org/abs/2510.14902v1"
+  },
+  "robot-manipulation-survey": {
+    "date": "2025-10-13",
+    "url": "https://arxiv.org/abs/2510.10903v1"
+  },
+  "vcot-grasp": {
+    "date": "2025-10-07",
+    "url": "https://arxiv.org/abs/2510.05827v1"
+  },
+  "vla-rft": {
+    "date": "2025-10-01",
+    "url": "https://arxiv.org/abs/2510.00406v1"
+  },
+  "open-ended-vla-instructions": {
+    "date": "2025-05-16",
+    "url": "https://arxiv.org/abs/2505.11214v1"
+  },
+  "reinbot": {
+    "date": "2025-05-12",
+    "url": "https://arxiv.org/abs/2505.07395v1"
+  },
+  "openhelix": {
+    "date": "2025-05-06",
+    "url": "https://arxiv.org/abs/2505.03912v1"
+  },
+  "physics-cognition-survey": {
+    "date": "2025-03-27",
+    "url": "https://arxiv.org/abs/2503.21765v1"
+  },
+  "more": {
+    "date": "2025-03-11",
+    "url": "https://arxiv.org/abs/2503.08007v1"
+  },
+  "diffusion-policy-optimal-transport": {
+    "date": "2025-02-18",
+    "url": "https://arxiv.org/abs/2502.12631v1"
+  },
+  "component-wise-transformation": {
+    "date": "2025-01-21",
+    "url": "https://arxiv.org/abs/2501.11901v1"
+  },
+  "cobra": {
+    "date": "2024-03-21",
+    "url": "https://arxiv.org/abs/2403.14520v1"
+  },
+  "rational-vla": {
+    "date": "2025-06-12",
+    "url": "https://arxiv.org/abs/2506.10826v1"
+  },
+  "quar-vla-vision-language-action-model-for-quadruped-robots": {
+    "date": "2023-12-22",
+    "url": "https://arxiv.org/abs/2312.14457v1"
+  },
+  "pite-pixel-temporal-alignment-for-large-video-language-model": {
+    "date": "2024-09-11",
+    "url": "https://arxiv.org/abs/2409.07239v1"
+  },
+  "expressive-forecasting-of-3d-whole-body-human-motions": {
+    "date": "2023-12-19",
+    "url": "https://arxiv.org/abs/2312.11972v1"
+  },
+  "score-distribution-matching": {
+    "date": "2024-12-12",
+    "url": "https://arxiv.org/abs/2412.09265v1"
+  },
+  "profd": {
+    "date": "2024-09-30",
+    "url": "https://arxiv.org/abs/2409.20081v1"
+  },
+  "dhrnet": {
+    "date": "2024-04-22",
+    "url": "https://arxiv.org/abs/2404.14025v1"
+  },
+  "germ": {
+    "date": "2024-03-20",
+    "url": "https://arxiv.org/abs/2403.13358v1"
+  },
+  "incremental-scene-graph": {
+    "date": "2023-02-21",
+    "url": "https://arxiv.org/abs/2302.10425v1"
+  },
+  "dblp-lyulzzdw24": {
+    "date": "2024-07",
+    "url": "https://roboticsproceedings.org/rss20/p060.html"
+  },
+  "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination": {
+    "date": "2022-09",
+    "url": "https://doi.org/10.1109/TCSVT.2022.3163782"
+  },
+  "dblp-wanglyd22": {
+    "date": "2022-09",
+    "url": "https://doi.org/10.1016/j.bspc.2022.103870"
+  },
+  "uncertainty-human-motion": {
+    "date": "2021-07-08",
+    "url": "https://arxiv.org/abs/2107.03575v1"
+  },
+  "attractor-guided": {
+    "date": "2021-05-20",
+    "url": "https://arxiv.org/abs/2105.09711v1"
+  },
+  "trajectorycnn": {
+    "date": "2019-10-15",
+    "url": "https://arxiv.org/abs/1910.06583v1"
+  },
+  "wam-step": {
+    "date": "2026-11",
+    "url": "https://openreview.net/forum?id=1u6oriJJcU"
+  },
+  "physically-grounded-reward-evolution": {
+    "date": "2026",
+    "url": "https://doi.org/10.1109/TEVC.2026.3714198"
+  },
+  "unicorn": {
+    "date": "2025-03-28",
+    "url": "https://arxiv.org/abs/2503.22655v1"
+  },
+  "project-dpc": {
+    "date": "2026-08",
+    "url": "https://symbiosis-robotics.com/research/dpc/en/"
+  }
+}

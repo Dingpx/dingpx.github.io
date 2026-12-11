@@ -7,7 +7,7 @@
     "title": "Direct Perception Control",
     "short_title": "DPC",
     "theme": "embodiment",
-    "summary": "Direct Perception Control uses vision, language, and feedback from the body to predict whole-body joint and hand commands. The go-kart demo shows the robot coordinating steering and pedals on hardware.",
+    "summary": "Direct Perception Control aligns 15,010 hours of human and robot data to executable G1 joint targets. On hardware, the model combines perception and body feedback to coordinate joints and hands, including steering and pedal control.",
     "links": [
       {
         "label": "research",
@@ -29,7 +29,7 @@
     "year": 2026,
     "title": "HUMANO benchmark",
     "theme": "embodiment",
-    "summary": "HUMANO evaluates whole-body policies across 100 tasks with controlled changes in the scene, task, and robot setup. The benchmark includes task videos, datasets, and a leaderboard.",
+    "summary": "HUMANO evaluates policies across 100 simulated humanoid locomotion and manipulation tasks using a shared whole-body execution interface. HUMANO-Plus tests robustness under seven controlled distribution shifts.",
     "links": [
       {
         "label": "benchmark",

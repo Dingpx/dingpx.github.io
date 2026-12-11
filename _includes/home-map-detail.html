@@ -1,5 +1,6 @@
 {% assign item = include.work %}
 {% assign visual = site.data.home_publication_media | where: 'paper_id', item.id | first %}
+{% assign release = site.data.home_releases[item.id] %}
 <div class="roadmap-reading theme-{{ item.theme }}">
   {% if visual %}
     {% include home-work-visual.html visual=visual title=item.title %}
@@ -10,6 +11,9 @@
     <p>{{ item.summary | default: visual.summary | default: item.title | escape }}</p>
   </div>
   <div class="roadmap-actions">
+    {% if release %}
+      <a class="visit-work" href="{{ release.url | escape }}">Public record <time datetime="{{ release.date }}">{{ release.date }}</time> <span aria-hidden="true">↗</span></a>
+    {% endif %}
     {% if item.links.size > 0 %}
       <a class="visit-work" href="{{ item.links.first.url | escape }}">{% if item.type == 'project' %}Open project{% else %}Open paper{% endif %} <span aria-hidden="true">↗</span></a>
     {% endif %}
