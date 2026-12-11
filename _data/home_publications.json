@@ -18,8 +18,9 @@
     ],
     "theme": "motion",
     "short_title": "Predictive Mind",
-    "summary": "Learns to predict visual features that follow from proposed actions, giving VLA policies a model of how their actions change the scene.",
-    "role": "First author"
+    "summary": "PredMind trains a VLA backbone to predict future visual features conditioned on the robot’s actions. The prediction loss gives the backbone a way to represent how actions change the scene.",
+    "role": "First author",
+    "timeline_date": "2026-12"
   },
   {
     "id": "sage-3d",
@@ -36,8 +37,9 @@
     ],
     "theme": "spatial",
     "short_title": "SAGE-3D",
-    "summary": "Combines scene geometry with instruction-relevant semantics so a robot can reason about where and how to interact.",
-    "role": "Co-first author"
+    "summary": "SAGE-3D combines RGB semantics, depth, and the instruction to build task-specific 3D tokens. The tokens guide the action decoder on manipulation tasks that depend on geometry and spatial relations.",
+    "role": "Co-first author",
+    "timeline_date": "2026-11"
   },
   {
     "id": "efficient-decoding",
@@ -66,8 +68,9 @@
     ],
     "theme": "efficiency",
     "short_title": "CEED-VLA",
-    "summary": "Speeds up autoregressive VLA inference with consistency training and early exit.",
-    "role": "Project lead"
+    "summary": "CEED-VLA distills an autoregressive policy to predict multiple action tokens per iteration. An early-exit rule reduces decoding latency during robot control.",
+    "role": "Project lead",
+    "timeline_date": "2026-09"
   },
   {
     "id": "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
@@ -96,8 +99,9 @@
     ],
     "theme": "motion",
     "short_title": "HiF-VLA",
-    "summary": "Uses past and anticipated motion to help policies carry out multi-step manipulation.",
-    "role": "Project lead"
+    "summary": "HiF-VLA encodes past scene motion and predicts future motion during action generation. The policy uses both signals to keep multi-step manipulation on track.",
+    "role": "Project lead",
+    "timeline_date": "2026-06"
   },
   {
     "id": "cubic-coordinated-unified-bimanual-perception-and-control-framework",
@@ -118,8 +122,9 @@
     ],
     "theme": "embodiment",
     "short_title": "CUBic",
-    "summary": "Uses a shared visual representation for two arms to act in coordination.",
-    "role": "Co-first author"
+    "summary": "CUBic gives a two-arm diffusion policy a shared representation of both arms and their observations. It learns independent and coordinated behaviors and evaluates them on the RoboTwin benchmark.",
+    "role": "Co-first author",
+    "timeline_date": "2026-06"
   },
   {
     "id": "unified-diffusion-vla-vision-language-action-model-via-joint-discrete-denoising-diffusion-process",
@@ -152,8 +157,9 @@
     ],
     "theme": "motion",
     "short_title": "Unified Diffusion VLA",
-    "summary": "Predicts visual observations and robot actions together with discrete diffusion.",
-    "role": "Project lead"
+    "summary": "Unified Diffusion VLA generates future observations and actions in one discrete denoising process. Both predictions are refined together in a shared token space.",
+    "role": "Project lead",
+    "timeline_date": "2026-04"
   },
   {
     "id": "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
@@ -186,8 +192,9 @@
     ],
     "theme": "embodiment",
     "short_title": "TrajBooster",
-    "summary": "Retargets arm trajectories collected on wheeled robots so they can help train a bipedal humanoid.",
-    "role": "Co-first author"
+    "summary": "TrajBooster retargets end-effector trajectories from wheeled humanoids into feasible whole-body actions for a bipedal Unitree G1. It uses the retargeted demonstrations to train tasks that require squatting and reaching at different heights.",
+    "role": "Co-first author",
+    "timeline_date": "2026-06"
   },
   {
     "id": "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
@@ -216,8 +223,9 @@
     ],
     "theme": "efficiency",
     "short_title": "VLA-Adapter",
-    "summary": "Connects a compact vision-language backbone to an action policy through Bridge Attention.",
-    "role": "Co-first author"
+    "summary": "VLA-Adapter uses Bridge Attention to select features from a compact vision-language backbone for an action policy. A 0.5B-parameter backbone can be adapted to robot control without first pretraining on robot data.",
+    "role": "Co-first author",
+    "timeline_date": "2026-01"
   },
   {
     "id": "fast-dvla",
@@ -242,7 +250,8 @@
     ],
     "theme": "efficiency",
     "short_title": "Fast-dVLA",
-    "summary": "Reduces the decoding cost of discrete diffusion VLA policies."
+    "summary": "Fast-dVLA accelerates discrete diffusion policies with blockwise decoding. Reusing cached attention states and denoising across blocks in parallel enables real-time control.",
+    "timeline_date": "2026-09"
   },
   {
     "id": "dyn-vpp",
@@ -263,7 +272,8 @@
     ],
     "theme": "motion",
     "short_title": "Dyn-VPP",
-    "summary": "Optimizes video prediction policies for more accurate visual dynamics."
+    "summary": "Dyn-VPP trains diffusion video predictors with a reward that measures how well predicted future states match demonstrated visual dynamics. It evaluates how more accurate predictions affect downstream manipulation.",
+    "timeline_date": "2026-07"
   },
   {
     "id": "rethinking-the-practicality-of-vision-language-action-model-a-comprehensive-benchmark-and-an-improved-baseline",
@@ -284,7 +294,8 @@
     ],
     "theme": "efficiency",
     "short_title": "CEBench / LLaVA-VLA",
-    "summary": "Examines how to make VLA models practical across different robot platforms."
+    "summary": "CEBench measures practical VLA deployment across simulated and real robot embodiments. Its lightweight LLaVA-VLA baseline combines multi-view perception, body state, and an action space for navigation and manipulation.",
+    "timeline_date": "2026-06"
   },
   {
     "id": "robust-online-residual-refinement-via-koopman-guided-dynamics-modeling",
@@ -305,7 +316,8 @@
     ],
     "theme": "motion",
     "short_title": "Koopman Residual Refinement",
-    "summary": "Uses a learned dynamics model to improve control online with residual corrections."
+    "summary": "KORR uses a Koopman dynamics model to predict how the robot state evolves and conditions a residual controller on those predictions. Experiments test online corrections in long-horizon furniture assembly.",
+    "timeline_date": "2026-06"
   },
   {
     "id": "spatial-forcing-implicit-spatial-representation-alignment-for-vision-language-action-model",
@@ -334,7 +346,8 @@
     ],
     "theme": "spatial",
     "short_title": "Spatial Forcing",
-    "summary": "Aligns internal VLA features with 3D spatial representations."
+    "summary": "Spatial Forcing aligns intermediate VLA features with the geometric representations of a pretrained 3D model. The resulting policy can use the learned spatial cues from RGB observations at deployment.",
+    "timeline_date": "2026-04"
   },
   {
     "id": "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver",
@@ -359,8 +372,9 @@
     ],
     "theme": "spatial",
     "short_title": "ReconVLA",
-    "summary": "Uses image reconstruction to encourage the policy to focus on regions relevant to the task.",
-    "role": "Co-author"
+    "summary": "ReconVLA learns to reconstruct the image region containing the object to be manipulated. The reconstruction objective encourages its visual representation to retain task-relevant details.",
+    "role": "Co-author",
+    "timeline_date": "2026-01"
   },
   {
     "id": "filter-correlate-compress-training-free-token-reduction-for-mllm-acceleration",
@@ -381,7 +395,8 @@
     ],
     "theme": "efficiency",
     "short_title": "Filter, Correlate, Compress",
-    "summary": "Reduces the visual token sequence without additional training."
+    "summary": "FiCoCo shortens multimodal prompts by identifying redundant image tokens and merging their information into retained tokens. The compression applies to existing models without additional training.",
+    "timeline_date": "2026-01"
   },
   {
     "id": "rethinking-target-label-conditioning-in-adversarial-attacks-a-2d-tensor-guided-generative-approach",
@@ -401,7 +416,9 @@
       }
     ],
     "theme": "related",
-    "short_title": "Target Label Conditioning"
+    "short_title": "Target Label Conditioning",
+    "summary": "This study examines how the representation of target classes affects the transfer of adversarial examples between image classifiers.",
+    "timeline_date": "2026-01"
   },
   {
     "id": "continuous-action",
@@ -417,7 +434,9 @@
         "url": "https://arxiv.org/abs/2612.14443"
       }
     ],
-    "short_title": "Continuous Action Learning"
+    "short_title": "Continuous Action Learning",
+    "summary": "DSAL uses analytic solutions of action dynamics to supervise a policy at arbitrary time points. The learned policy can generate continuous robot trajectories in parallel.",
+    "timeline_date": "2026-12"
   },
   {
     "id": "humano",
@@ -442,8 +461,9 @@
       }
     ],
     "short_title": "HUMANO",
-    "summary": "A 100-task benchmark for evaluating how humanoid policies walk, manipulate, and generalize under controlled distribution shifts.",
-    "role": "Co-author"
+    "summary": "HUMANO benchmarks generalist humanoid policies across 100 locomotion and manipulation tasks. It tests whether policies maintain performance under changes in objects, scenery, sensors, and robot initialization.",
+    "role": "Co-author",
+    "timeline_date": "2026-11"
   },
   {
     "id": "odeaction",
@@ -459,7 +479,9 @@
         "url": "https://arxiv.org/abs/2611.09672"
       }
     ],
-    "short_title": "ODEAction"
+    "short_title": "ODEAction",
+    "summary": "ODEAction learns how commands change over time and integrates the learned dynamics from the current action. This yields continuous motion across the boundaries where chunked policies typically replan.",
+    "timeline_date": "2026-11"
   },
   {
     "id": "huge",
@@ -476,7 +498,8 @@
       }
     ],
     "short_title": "HuGe",
-    "summary": "Explores how egocentric human and robot experience can support pretraining for humanoid manipulation."
+    "summary": "HuGe pretrains a family of humanoid policies on egocentric human and robot demonstrations. The pipeline predicts motion commands for a whole-body controller and adapts the visual and proprioceptive inputs for the target robot.",
+    "timeline_date": "2026-10"
   },
   {
     "id": "embodiedsmith",
@@ -492,7 +515,9 @@
         "url": "https://arxiv.org/abs/2610.07969"
       }
     ],
-    "short_title": "EmbodiedSmith"
+    "short_title": "EmbodiedSmith",
+    "summary": "EmbodiedSmith generates simulation assets, scenes, and tasks together. An iterative loop revises the scene around task requirements and adapts tasks to the available objects and robot.",
+    "timeline_date": "2026-10"
   },
   {
     "id": "xpolicylab",
@@ -506,13 +531,20 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2608.09892"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/XPolicyLab/XPolicyLab"
       }
     ],
-    "short_title": "XPolicyLab"
+    "short_title": "XPolicyLab",
+    "summary": "XPolicyLab defines shared observation, action, and trajectory formats for robot policy evaluation. A policy adapter can serve multiple simulators and physical robots while keeping model and environment dependencies separate.",
+    "catalog_note": "IROS workshop Best Tool Paper",
+    "timeline_date": "2026-08"
   },
   {
     "id": "embodied-cot",
-    "venue": "arXiv",
+    "venue": "NeurIPS",
     "year": 2026,
     "title": "Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation",
     "authors_html": "Nan Sun, Yuan Zhang, Yongkun Yang, Wentao Zhao, Peiyan Li, Jun Guo, Wenxuan Song, <u>Pengxiang Ding</u>, Runze Suo, Yifei Su, Xin Xiao, Xinghang Li, Huaping Liu",
@@ -522,9 +554,16 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2606.03784"
+      },
+      {
+        "label": "slides",
+        "url": "https://neurips.cc/media/neurips-2026/Slides/156114.pdf"
       }
     ],
-    "short_title": "Revisiting Embodied Chain-of-Thought"
+    "short_title": "Revisiting Embodied Chain-of-Thought",
+    "summary": "ERVLA studies whether motion and action reasoning during training improves manipulation generalization. The trained policy predicts controls directly at deployment.",
+    "catalog_note": "Spotlight",
+    "timeline_date": "2026-12"
   },
   {
     "id": "robomemarena",
@@ -540,7 +579,9 @@
         "url": "https://arxiv.org/abs/2605.10921"
       }
     ],
-    "short_title": "RoboMemArena"
+    "short_title": "RoboMemArena",
+    "summary": "RoboMemArena tests robot memory across 26 long-horizon tasks with keyframe annotations and paired real-world tasks. Its PrediMem baseline maintains a memory of recent observations and relevant past events for planning.",
+    "timeline_date": "2026-05"
   },
   {
     "id": "capvector",
@@ -556,7 +597,9 @@
         "url": "https://arxiv.org/abs/2605.10903"
       }
     ],
-    "short_title": "CapVector"
+    "short_title": "CapVector",
+    "summary": "CapVector extracts parameter changes associated with auxiliary training objectives and transfers them to a pretrained VLA. The resulting model can be adapted with standard supervised fine-tuning.",
+    "timeline_date": "2026-05"
   },
   {
     "id": "mmada-vla",
@@ -576,7 +619,9 @@
         "url": "https://doi.org/10.1145/3767308.3836069"
       }
     ],
-    "short_title": "MMaDA-VLA"
+    "short_title": "MMaDA-VLA",
+    "summary": "MMaDA-VLA encodes future goal images and robot commands as discrete tokens. A shared diffusion model denoises the two streams together to produce an action chunk conditioned on the task.",
+    "timeline_date": "2026-11"
   },
   {
     "id": "vampo",
@@ -592,7 +637,9 @@
         "url": "https://arxiv.org/abs/2603.19370"
       }
     ],
-    "short_title": "VAMPO"
+    "short_title": "VAMPO",
+    "summary": "VAMPO applies policy optimization to video-model denoising, rewarding predicted dynamics that match demonstrations. It tests whether sharper object motion and contact predictions improve robot actions.",
+    "timeline_date": "2026-03"
   },
   {
     "id": "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
@@ -609,8 +656,9 @@
     ],
     "theme": "motion",
     "short_title": "Long-VLA",
-    "summary": "Studies the short-horizon bias in imitation learning and builds a VLA policy for longer manipulation tasks.",
-    "role": "Project lead"
+    "summary": "Long-VLA separates moving and interacting phases so the policy can attend to different cues within each subtask. L-CALVIN measures how well it chains skills into longer manipulation tasks.",
+    "role": "Project lead",
+    "timeline_date": "2025-09"
   },
   {
     "id": "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
@@ -639,8 +687,9 @@
     ],
     "theme": "motion",
     "short_title": "CARP",
-    "summary": "Generates visual motor actions from coarse to fine with an autoregressive policy.",
-    "role": "Project lead"
+    "summary": "CARP represents a full robot action trajectory at several resolutions. An autoregressive policy predicts the coarse trajectory first and progressively refines it.",
+    "role": "Project lead",
+    "timeline_date": "2025-10"
   },
   {
     "id": "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning",
@@ -665,8 +714,9 @@
     ],
     "theme": "spatial",
     "short_title": "SSR",
-    "summary": "Uses spatial reasoning supervision to improve depth understanding in vision-language models.",
-    "role": "Project lead"
+    "summary": "SSR converts depth data into reasoning traces about object locations and relationships, then distills those traces into embeddings a vision-language model can use. SSRBench tests the resulting spatial reasoning.",
+    "role": "Project lead",
+    "timeline_date": "2025-12"
   },
   {
     "id": "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
@@ -677,14 +727,15 @@
     "selected": true,
     "links": [
       {
-        "label": "paper",
-        "url": "https://arxiv.org/pdf/2502.14795?"
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.14795"
       }
     ],
     "theme": "embodiment",
     "short_title": "Humanoid-VLA",
-    "summary": "Integrates vision, language, and body state to control a humanoid across tasks.",
-    "role": "First author"
+    "summary": "Humanoid-VLA first aligns language with human motion, then adds egocentric video to condition whole-body humanoid control. The work tests environment exploration and object interaction.",
+    "role": "First author",
+    "timeline_date": "2025-02"
   },
   {
     "id": "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding",
@@ -705,8 +756,9 @@
     ],
     "theme": "efficiency",
     "short_title": "PD-VLA",
-    "summary": "Decodes multiple actions in parallel to speed up autoregressive action chunking.",
-    "role": "Project lead"
+    "summary": "PD-VLA speeds up action chunking by using parallel fixed-point iterations to decode a sequence of commands. The method applies to existing autoregressive policies without retraining.",
+    "role": "Project lead",
+    "timeline_date": "2025-10"
   },
   {
     "id": "rethinking-latent-representations-in-behavior-cloning-an-information-bottleneck-approach-for-robot-manipulation",
@@ -731,8 +783,9 @@
     ],
     "theme": "efficiency",
     "short_title": "Latent Redundancy in Behavior Cloning",
-    "summary": "Studies which parts of a visual representation are redundant for behavior cloning.",
-    "role": "Project lead"
+    "summary": "This study measures redundant information in the visual features used for behavior cloning. An information bottleneck compresses those features while preserving cues needed for manipulation.",
+    "role": "Project lead",
+    "timeline_date": "2025-07"
   },
   {
     "id": "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
@@ -757,8 +810,9 @@
     ],
     "theme": "embodiment",
     "short_title": "QUART-Online",
-    "summary": "Uses discretized action chunks to deploy language-guided quadruped policies with lower latency.",
-    "role": "Project lead"
+    "summary": "QUART-Online compresses sequences of continuous quadruped actions into discrete codes. The resulting policy predicts action chunks fast enough to synchronize with the robot controller.",
+    "role": "Project lead",
+    "timeline_date": "2025-05"
   },
   {
     "id": "gevrm-goal-expressive-video-generation-model-for-robust-visual-manipulation",
@@ -779,8 +833,9 @@
     ],
     "theme": "motion",
     "short_title": "GEVRM",
-    "summary": "Generates goal-directed videos as guidance for robot manipulation.",
-    "role": "Project lead"
+    "summary": "GEVRM uses language-guided video predictions to supply visual goals for robot manipulation. A closed-loop policy uses those goals to recover from disturbances during execution.",
+    "role": "Project lead",
+    "timeline_date": "2025-04"
   },
   {
     "id": "vlas-vision-language-action-model-with-speech-instructions-for-customized-robot-manipulation",
@@ -801,13 +856,14 @@
     ],
     "theme": "spatial",
     "short_title": "VLAS",
-    "summary": "Grounds spoken language instructions in robot manipulation actions.",
-    "role": "Project lead"
+    "summary": "VLAS aligns spoken and written instructions inside a robot policy to turn speech and visual observations into manipulation commands. It introduces datasets for spoken instructions and personalized requests.",
+    "role": "Project lead",
+    "timeline_date": "2025-04"
   },
   {
     "id": "foundation-model-manipulation-survey",
-    "venue": "arXiv",
-    "year": 2025,
+    "venue": "T-RO",
+    "year": 2026,
     "title": "Embodied Robot Manipulation in the Era of Foundation Models: Planning and Learning Perspectives",
     "authors_html": "Shuanghao Bai, Wenxuan Song, Jiayi Chen, Yuheng Ji, Zhide Zhong, Jin Yang, Han Zhao, Wanqi Zhou, Zhe Li, <u>Pengxiang Ding</u>, Cheng Chi, Chang Xu, Xiaolong Zheng, Donglin Wang, Haoang Li, Shanghang Zhang, Badong Chen",
     "selected": false,
@@ -816,9 +872,16 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2512.22983"
+      },
+      {
+        "label": "survey repository",
+        "url": "https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation"
       }
     ],
-    "short_title": "Foundation Models for Manipulation"
+    "short_title": "Foundation Models for Manipulation",
+    "summary": "This survey organizes the use of foundation models in robot manipulation around planning and learned control. It reviews the roles of data, model architecture, policy adaptation, and evaluation.",
+    "catalog_note": "Accepted",
+    "timeline_date": "2026-08"
   },
   {
     "id": "flow-policy-refinement",
@@ -834,7 +897,9 @@
         "url": "https://arxiv.org/abs/2510.15388"
       }
     ],
-    "short_title": "Flow Policy Refinement"
+    "short_title": "Flow Policy Refinement",
+    "summary": "Stepwise Flow Policy splits policy adaptation into small optimal-transport updates. The decomposition supports online reinforcement learning of pretrained flow-based robot policies.",
+    "timeline_date": "2025-10"
   },
   {
     "id": "vla-2",
@@ -850,7 +915,9 @@
         "url": "https://arxiv.org/abs/2510.14902"
       }
     ],
-    "short_title": "VLA²"
+    "short_title": "VLA²",
+    "summary": "VLA² retrieves visual and textual evidence about unfamiliar objects and grounds it with object detection for OpenVLA. A LIBERO-based benchmark tests novel objects and descriptions at three difficulty levels.",
+    "timeline_date": "2025-10"
   },
   {
     "id": "robot-manipulation-survey",
@@ -866,12 +933,15 @@
         "url": "https://arxiv.org/abs/2510.10903"
       }
     ],
-    "short_title": "Robot Manipulation Survey"
+    "short_title": "Robot Manipulation Survey",
+    "summary": "This extended survey connects task and motion planning with learning-based manipulation. It compares robot data, policy representations, evaluation benchmarks, and approaches to generalization.",
+    "catalog_note": "Extended survey",
+    "timeline_date": "2025-10"
   },
   {
     "id": "vcot-grasp",
-    "venue": "arXiv",
-    "year": 2025,
+    "venue": "IROS",
+    "year": 2026,
     "title": "VCoT-Grasp: Grasp Foundation Models with Visual Chain-of-Thought Reasoning for Language-driven Grasp Generation",
     "authors_html": "Haoran Zhang, Shuanghao Bai, Wanqi Zhou, Yuedi Zhang, Qi Zhang, <u>Pengxiang Ding</u>, Cheng Chi, Donglin Wang, Badong Chen",
     "selected": false,
@@ -882,7 +952,9 @@
         "url": "https://arxiv.org/abs/2510.05827"
       }
     ],
-    "short_title": "VCoT-Grasp"
+    "short_title": "VCoT-Grasp",
+    "summary": "VCoT-Grasp generates a visual reasoning trace about the requested object and its surroundings before proposing a grasp. A dataset of synthetic and real examples supports evaluation of language-guided grasping in clutter.",
+    "timeline_date": "2026-09"
   },
   {
     "id": "vla-rft",
@@ -898,7 +970,9 @@
         "url": "https://arxiv.org/abs/2510.00406"
       }
     ],
-    "short_title": "VLA-RFT"
+    "short_title": "VLA-RFT",
+    "summary": "VLA-RFT fine-tunes manipulation policies in a learned simulator that predicts visual outcomes conditioned on actions. It scores rollouts against goal-achieving reference trajectories to guide reinforcement learning.",
+    "timeline_date": "2025-10"
   },
   {
     "id": "open-ended-vla-instructions",
@@ -914,7 +988,9 @@
         "url": "https://arxiv.org/abs/2505.11214"
       }
     ],
-    "short_title": "Open-Ended VLA Instructions"
+    "short_title": "Open-Ended VLA Instructions",
+    "summary": "OE-VLA follows requests expressed through text, reference images, text in the scene, and example videos. The evaluation tests how each form of instruction changes the robot’s manipulation task.",
+    "timeline_date": "2025-05"
   },
   {
     "id": "reinbot",
@@ -934,7 +1010,9 @@
         "url": "https://dblp.org/rec/conf/icml/ZhangZ0DLW25"
       }
     ],
-    "short_title": "ReinboT"
+    "short_title": "ReinboT",
+    "summary": "ReinboT learns from manipulation demonstrations of mixed quality with offline reinforcement learning. Predicting dense future returns helps the policy choose actions that support completion of the task.",
+    "timeline_date": "2025-07"
   },
   {
     "id": "openhelix",
@@ -959,8 +1037,9 @@
       }
     ],
     "short_title": "OpenHelix",
-    "summary": "An open dual-system VLA with an analysis of how semantic reasoning and motor policies can work together.",
-    "role": "Co-author"
+    "summary": "OpenHelix compares how dual-system VLA models divide semantic reasoning and motor control. The project releases a reference model to test these design choices in manipulation.",
+    "role": "Co-author",
+    "timeline_date": "2025-05"
   },
   {
     "id": "physics-cognition-survey",
@@ -976,7 +1055,9 @@
         "url": "https://arxiv.org/abs/2503.21765"
       }
     ],
-    "short_title": "Physics in Video Generation"
+    "short_title": "Physics in Video Generation",
+    "summary": "This survey traces how video generators incorporate physical knowledge, from basic motion cues to physical world simulation. It reviews evaluation benchmarks for physical plausibility.",
+    "timeline_date": "2025-03"
   },
   {
     "id": "more",
@@ -996,7 +1077,9 @@
         "url": "https://dblp.org/rec/conf/icra/ZhaoSWTDCG25"
       }
     ],
-    "short_title": "MoRE"
+    "short_title": "MoRE",
+    "summary": "MoRE combines sparsely activated low-rank experts with reinforcement fine-tuning of a quadruped VLA. It uses mixed-quality data to learn and generalize across six quadruped skills.",
+    "timeline_date": "2025-05"
   },
   {
     "id": "diffusion-policy-optimal-transport",
@@ -1016,7 +1099,9 @@
         "url": "https://dblp.org/rec/conf/icml/SunD0W25"
       }
     ],
-    "short_title": "Diffusion Policy via Optimal Transport"
+    "short_title": "Diffusion Policy via Optimal Transport",
+    "summary": "OTPR formulates online fine-tuning of a diffusion policy as an optimal-transport problem with a value-based cost. It evaluates how this updates imitation policies on simulated manipulation tasks.",
+    "timeline_date": "2025-07"
   },
   {
     "id": "component-wise-transformation",
@@ -1032,7 +1117,9 @@
         "url": "https://arxiv.org/abs/2501.11901"
       }
     ],
-    "short_title": "Component-Wise Transformation"
+    "short_title": "Component-Wise Transformation",
+    "summary": "This work studies why adversarial examples transfer between image classifiers and compares transferability across model architectures.",
+    "timeline_date": "2025-01"
   },
   {
     "id": "cobra",
@@ -1053,7 +1140,8 @@
       }
     ],
     "short_title": "Cobra",
-    "summary": "Uses a Mamba architecture for efficient multimodal inference."
+    "summary": "Cobra pairs a visual encoder with a Mamba language model and compares ways to fuse their representations. Its sequence model reduces the cost of processing multimodal inputs.",
+    "timeline_date": "2025-02"
   },
   {
     "id": "rational-vla",
@@ -1064,13 +1152,14 @@
     "authors_html": "Wenxuan Song, Jiayi Chen, Wenxue Li, Xu He, Han Zhao, Can Cui, <u>Pengxiang Ding</u>, Shiyan Su, Feilong Tang, Xuelian Cheng, Donglin Wang, Zongyuan Ge, Xinhu Zheng, Zhe Liu, Hesheng Wang, Haoang Li",
     "selected": false,
     "theme": "spatial",
-    "summary": "Studies how robot policies can recognize infeasible instructions and carry out valid ones.",
+    "summary": "RationalVLA uses a reasoning system to judge whether a language command is feasible in the current scene. A separate action system executes the commands that pass the feasibility check.",
     "links": [
       {
-        "label": "paper",
-        "url": "https://arxiv.org/html/2506.10826v2"
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2506.10826v2"
       }
-    ]
+    ],
+    "timeline_date": "2025-06"
   },
   {
     "id": "quar-vla-vision-language-action-model-for-quadruped-robots",
@@ -1091,8 +1180,9 @@
     ],
     "theme": "embodiment",
     "short_title": "QUAR-VLA",
-    "summary": "Trains a four-legged robot to respond to visual scenes and language commands.",
-    "role": "First author"
+    "summary": "QUAR-VLA introduces QUART, a policy that maps camera observations and language instructions to quadruped actions. It also releases the QUARD dataset for navigation, terrain traversal, and manipulation.",
+    "role": "First author",
+    "timeline_date": "2024-09"
   },
   {
     "id": "pite-pixel-temporal-alignment-for-large-video-language-model",
@@ -1113,8 +1203,9 @@
     ],
     "theme": "spatial",
     "short_title": "PiTe",
-    "summary": "Aligns language with the locations and times of events in video.",
-    "role": "Project lead"
+    "summary": "PiTe aligns video and language with pixel-level object trajectories, grounding phrases in where and when objects move. PiTe-143K provides the trajectory annotations used to train it.",
+    "role": "Project lead",
+    "timeline_date": "2024-09"
   },
   {
     "id": "expressive-forecasting-of-3d-whole-body-human-motions",
@@ -1135,8 +1226,9 @@
     ],
     "theme": "motion",
     "short_title": "3D Motion Forecasting",
-    "summary": "Forecasts coordinated motions of the human body, hands, and face.",
-    "role": "First author"
+    "summary": "This work forecasts 3D human motion by modeling body movements and hand gestures together. It studies how their coordination affects the realism of predicted motion.",
+    "role": "First author",
+    "timeline_date": "2024-02"
   },
   {
     "id": "score-distribution-matching",
@@ -1153,7 +1245,8 @@
       }
     ],
     "short_title": "Matched Distillation",
-    "summary": "Distills a diffusion policy for faster action generation while matching its score and output distribution."
+    "summary": "SDM Policy distills an iterative visuomotor diffusion policy into a single-step action generator. It matches both local score information and the distribution of generated actions.",
+    "timeline_date": "2024-12"
   },
   {
     "id": "profd",
@@ -1173,11 +1266,13 @@
         "url": "https://doi.org/10.1145/3664647.3680958"
       }
     ],
-    "short_title": "ProFD"
+    "short_title": "ProFD",
+    "summary": "ProFD learns separate features for body parts using text prompts and spatial alignment. The part features help person re-identification when some of the body is occluded.",
+    "timeline_date": "2024-10"
   },
   {
     "id": "dhrnet",
-    "venue": "Knowl. Based Syst. 300",
+    "venue": "Knowledge-Based Systems",
     "year": 2024,
     "title": "DHRNet: A Dual-Path Hierarchical Relation Network for Multi-Person Pose Estimation",
     "authors_html": "Yonghao Dang, Jianqin Yin, Liyuan Liu, <u>Pengxiang Ding</u>, Yuan Sun, Yanzhu Hu",
@@ -1191,9 +1286,15 @@
       {
         "label": "DBLP",
         "url": "https://dblp.org/rec/journals/kbs/DangYLDSH24"
+      },
+      {
+        "label": "paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950705124008979"
       }
     ],
-    "short_title": "DHRNet"
+    "short_title": "DHRNet",
+    "summary": "DHRNet estimates multi-person poses by relating person instances to individual joints in both directions. The two pathways help assign joints to the correct person in crowded scenes.",
+    "timeline_date": "2024-09"
   },
   {
     "id": "germ",
@@ -1214,7 +1315,8 @@
       }
     ],
     "short_title": "GeRM",
-    "summary": "Applies a mixture of experts to a generalist model for quadruped tasks."
+    "summary": "GeRM uses a mixture-of-experts policy to learn several quadruped skills. Offline reinforcement learning lets it use automatically collected data of mixed quality alongside demonstrations.",
+    "timeline_date": "2024-10"
   },
   {
     "id": "incremental-scene-graph",
@@ -1234,7 +1336,9 @@
         "url": "https://doi.org/10.1109/TCSVT.2023.3289885"
       }
     ],
-    "short_title": "Incremental Scene Graphs"
+    "short_title": "Incremental Scene Graphs",
+    "summary": "A normalizing-flow model extends a scene graph built from a real point cloud with new object instances and their relationships. The generated graphs can be used to synthesize variations of indoor scenes.",
+    "timeline_date": "2024-02"
   },
   {
     "id": "dblp-lyulzzdw24",
@@ -1255,7 +1359,8 @@
       }
     ],
     "short_title": "RL2AC",
-    "summary": "Combines reinforcement learning with online adaptive control to help legged robots keep moving under disturbances."
+    "summary": "RL2AC combines a learned locomotion policy with rapid online adaptive control. It tests the combined controller on legged locomotion under changing dynamics and disturbances.",
+    "timeline_date": "2024-07"
   },
   {
     "id": "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
@@ -1272,12 +1377,17 @@
       {
         "label": "code",
         "url": "https://github.com/Dingpx/Motion-Coordination"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/TCSVT.2022.3163782"
       }
     ],
     "theme": "motion",
     "short_title": "Motion Coordination",
-    "summary": "Models how body joints move together to forecast more realistic human motion.",
-    "role": "First author"
+    "summary": "A learned coordination attractor captures how the full skeleton moves together. The model combines this global coordination with local joint interactions to predict human motion.",
+    "role": "First author",
+    "timeline_date": "2022-09"
   },
   {
     "id": "dblp-wanglyd22",
@@ -1291,8 +1401,14 @@
       {
         "label": "DBLP",
         "url": "https://dblp.org/rec/journals/bspc/WangLYD22"
+      },
+      {
+        "label": "paper",
+        "url": "https://doi.org/10.1016/j.bspc.2022.103870"
       }
-    ]
+    ],
+    "summary": "DC-net segments the left atrium in 3D MRI scans using a small set of labeled images and additional unlabeled scans. It trains the model to make consistent predictions under model and structural perturbations.",
+    "timeline_date": "2022-09"
   },
   {
     "id": "uncertainty-human-motion",
@@ -1309,8 +1425,9 @@
       }
     ],
     "short_title": "Uncertainty-Aware Motion",
-    "summary": "Estimates uncertainty in the future poses of different joints.",
-    "role": "First author"
+    "summary": "UA-HMP predicts future joint positions along with Gaussian uncertainty estimates. It uses the uncertainty estimates during training to reduce the influence of noisy examples.",
+    "role": "First author",
+    "timeline_date": "2021-07"
   },
   {
     "id": "attractor-guided",
@@ -1327,8 +1444,9 @@
       }
     ],
     "short_title": "Attractor-Guided Motion",
-    "summary": "Studies skeleton motion prediction through learned motion attractors.",
-    "role": "First author"
+    "summary": "A learned balance attractor connects the joints of a human skeleton to model whole-body coordination. The predictor combines this global signal with local joint dynamics to forecast human motion.",
+    "role": "First author",
+    "timeline_date": "2021-05"
   },
   {
     "id": "trajectorycnn",
@@ -1353,6 +1471,56 @@
       }
     ],
     "short_title": "TrajectoryCNN",
-    "summary": "Learns how joint trajectories evolve in space and time to predict future human poses."
+    "summary": "TrajectoryCNN applies spatiotemporal convolutions to sequences of skeleton-joint positions to predict future human poses.",
+    "timeline_date": "2021-06"
+  },
+  {
+    "id": "wam-step",
+    "venue": "CoRL",
+    "year": 2026,
+    "title": "WAM-STEP: Self-Improving World-Action Models Through Efficient Post-Training",
+    "authors_html": "Hengtao Li, Yifan Chang, Xiaofeng Wang, Xinyu Zhou, Guosheng Zhao, MingMing Yu, Angyuan Ma, Haodong Yan, Chaojun Ni, Weihua Su, Xingang Wang, <u>Pengxiang Ding</u>, Haoang Li, Zheng Zhu",
+    "links": [
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=1u6oriJJcU"
+      }
+    ],
+    "short_title": "WAM-STEP",
+    "summary": "WAM-STEP calibrates a world-action model to predict the outcomes of policy rollouts. During post-training, it scores those imagined outcomes to improve the action policy, which runs on its own at deployment.",
+    "timeline_date": "2026-11"
+  },
+  {
+    "id": "physically-grounded-reward-evolution",
+    "venue": "IEEE TEVC",
+    "year": 2026,
+    "title": "Integrating Analytical Physics with LLM-Guided Reward Evolution in Reinforcement Learning",
+    "authors_html": "Mingyang Sun, <u>Pengxiang Ding</u>, Donglin Wang, Jianhua Sun, Hua Yu",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://ieeexplore.ieee.org/document/11612919"
+      }
+    ],
+    "short_title": "PGRE",
+    "summary": "PGRE uses analytical physics to check the feasibility of reinforcement learning rewards proposed by a language model. The physics checks provide feedback to refine the reward candidates.",
+    "timeline_date": "2026"
+  },
+  {
+    "id": "unicorn",
+    "venue": "arXiv",
+    "year": 2025,
+    "title": "Unicorn: Text-Only Data Synthesis for Vision Language Model Training",
+    "authors_html": "Xiaomin Yu, <u>Pengxiang Ding</u>, Wenjie Zhang, Siteng Huang, Songyang Gao, Chengwei Qin, Kejian Wu, Zhaoxin Fan, Ziyue Qiao, Donglin Wang",
+    "links": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2503.22655v1"
+      }
+    ],
+    "short_title": "Unicorn",
+    "catalog_note": "arXiv v1 author list",
+    "summary": "Unicorn creates training examples for vision-language models from text. It expands caption seeds, builds multi-turn instructions, and translates captions into visual representations.",
+    "timeline_date": "2025-03"
   }
 ]

@@ -1,0 +1,35 @@
+{% assign standalone_projects = site.data.home_projects | where: 'id', 'project-dpc' %}
+{% assign works = site.data.home_publications | concat: standalone_projects | sort: 'timeline_date' %}
+{% assign work_years = works | group_by: 'year' %}
+<section class="page-section" id="all-publications" aria-labelledby="all-work-title">
+  <div class="section-heading">
+    <div>
+      <h2 id="all-work-title">All research work</h2>
+      <p>From earliest to latest. Dates follow public venue records, or the first release for preprints and projects.</p>
+    </div>
+  </div>
+  <div class="publication-archive">
+    <div class="archive-toolbar">
+      <nav class="archive-years" aria-label="Jump to year">
+        {% for year in work_years %}
+          <a href="#work-{{ year.name }}">{{ year.name }}</a>
+        {% endfor %}
+      </nav>
+      <label class="archive-search" hidden>Search work
+        <input type="search" name="q" data-paper-query placeholder="Title, author, topic, or venue" autocomplete="off">
+      </label>
+      <p class="archive-count" data-paper-count role="status">{{ works.size }} works</p>
+    </div>
+    {% for year in work_years %}
+      <section class="archive-year" id="work-{{ year.name }}" aria-labelledby="work-{{ year.name }}-title" data-work-year>
+        <h3 id="work-{{ year.name }}-title">{{ year.name }}</h3>
+        {% for work in year.items %}
+          {% include home-publication.html paper=work variant='archive' %}
+        {% endfor %}
+      </section>
+    {% endfor %}
+    <p class="archive-empty" data-paper-empty hidden>No matching works. Try a different search.</p>
+    <p class="archive-note">* Equal contribution · † Project leader</p>
+    <p class="archive-indexes">Public records on <a href="https://scholar.google.com/citations?user=QyBSTzEAAAAJ">Google Scholar ↗</a>, <a href="https://dblp.org/pid/293/7538.html">DBLP ↗</a>, and <a href="https://orcid.org/0000-0002-4049-7467">ORCID ↗</a>.</p>
+  </div>
+</section>
