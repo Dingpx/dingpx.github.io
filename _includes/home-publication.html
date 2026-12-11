@@ -16,12 +16,17 @@
 {% else %}
 {% assign item_id = paper.catalog_id | default: paper.id %}
 {% assign date_label = paper.timeline_date %}
+{% assign release = site.data.home_releases[paper.id] %}
+{% assign release_month = release.date | slice: 0, 7 %}
 {% if date_label.size == 7 %}{% assign date_label = date_label | append: '-01' | date: '%b %Y' %}{% endif %}
 <article class="publication archive-paper" id="{{ item_id }}" data-paper data-short-title="{{ paper.short_title | escape }}">
   <div class="archive-venue">
     <strong>{% if paper.venue == 'arXiv' %}arXiv preprint{% else %}{{ paper.venue | escape }}{% endif %}</strong>
     <time datetime="{{ paper.timeline_date }}">{{ date_label }}</time>
     {% if paper.catalog_note %}<span>{{ paper.catalog_note | escape }}</span>{% endif %}
+    {% if release and release_month != paper.timeline_date %}
+      <a class="archive-source" href="{{ release.url | escape }}" aria-label="Public record for {{ paper.title | escape }}, {{ release_month }}">Early record {{ release_month }}</a>
+    {% endif %}
   </div>
   <div class="archive-paper-copy">
     <h4>{{ paper.title | escape }}</h4>

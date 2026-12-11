@@ -1,0 +1,134 @@
+[
+  {
+    "id": "motion",
+    "title": "Motion prediction",
+    "question": "How do joints and hands move together?",
+    "works": [
+      "trajectorycnn",
+      "attractor-guided",
+      "uncertainty-human-motion",
+      "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
+      "expressive-forecasting-of-3d-whole-body-human-motions"
+    ]
+  },
+  {
+    "id": "quadrupeds",
+    "title": "Quadruped learning",
+    "question": "How can one policy guide a quadruped across tasks?",
+    "works": [
+      "quar-vla-vision-language-action-model-for-quadruped-robots",
+      "germ",
+      "dblp-lyulzzdw24",
+      "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
+      "more"
+    ]
+  },
+  {
+    "id": "grounding",
+    "title": "Perception and instruction",
+    "question": "How does an instruction identify where and how to act?",
+    "works": [
+      "incremental-scene-graph",
+      "pite-pixel-temporal-alignment-for-large-video-language-model",
+      "vlas-vision-language-action-model-with-speech-instructions-for-customized-robot-manipulation",
+      "open-ended-vla-instructions",
+      "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning",
+      "rational-vla",
+      "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver",
+      "vcot-grasp",
+      "spatial-forcing-implicit-spatial-representation-alignment-for-vision-language-action-model",
+      "vla-2",
+      "sage-3d"
+    ]
+  },
+  {
+    "id": "skills",
+    "title": "Skill sequencing and prediction",
+    "question": "How can a policy anticipate outcomes and sustain a skill?",
+    "works": [
+      "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
+      "gevrm-goal-expressive-video-generation-model-for-robust-visual-manipulation",
+      "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
+      "unified-diffusion-vla-vision-language-action-model-via-joint-discrete-denoising-diffusion-process",
+      "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
+      "mmada-vla",
+      "robomemarena",
+      "cubic-coordinated-unified-bimanual-perception-and-control-framework",
+      "embodied-cot",
+      "odeaction",
+      "predictive-mind",
+      "continuous-action"
+    ]
+  },
+  {
+    "id": "efficiency",
+    "title": "Control frequency and model size",
+    "question": "What makes a learned policy practical to run?",
+    "works": [
+      "cobra",
+      "filter-correlate-compress-training-free-token-reduction-for-mllm-acceleration",
+      "score-distribution-matching",
+      "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding",
+      "openhelix",
+      "efficient-decoding",
+      "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
+      "fast-dvla"
+    ]
+  },
+  {
+    "id": "post-training",
+    "title": "Policy improvement",
+    "question": "What can policies learn from failures, rewards, and imagined outcomes?",
+    "works": [
+      "rethinking-latent-representations-in-behavior-cloning-an-information-bottleneck-approach-for-robot-manipulation",
+      "diffusion-policy-optimal-transport",
+      "reinbot",
+      "robust-online-residual-refinement-via-koopman-guided-dynamics-modeling",
+      "vla-rft",
+      "flow-policy-refinement",
+      "physically-grounded-reward-evolution",
+      "vampo",
+      "capvector",
+      "dyn-vpp",
+      "wam-step"
+    ]
+  },
+  {
+    "id": "transfer",
+    "title": "Across robot bodies",
+    "question": "Which parts of a demonstration survive a change of embodiment?",
+    "works": [
+      "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
+      "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
+      "project-dpc",
+      "huge"
+    ]
+  },
+  {
+    "id": "evaluation",
+    "title": "Data and evaluation",
+    "question": "How do we measure and reproduce generalization?",
+    "works": [
+      "physics-cognition-survey",
+      "robot-manipulation-survey",
+      "foundation-model-manipulation-survey",
+      "rethinking-the-practicality-of-vision-language-action-model-a-comprehensive-benchmark-and-an-improved-baseline",
+      "xpolicylab",
+      "embodiedsmith",
+      "humano"
+    ]
+  },
+  {
+    "id": "related",
+    "title": "Related vision and learning",
+    "question": "How do learning systems handle incomplete data and distribution shifts?",
+    "works": [
+      "dblp-wanglyd22",
+      "dhrnet",
+      "profd",
+      "component-wise-transformation",
+      "unicorn",
+      "rethinking-target-label-conditioning-in-adversarial-attacks-a-2d-tensor-guided-generative-approach"
+    ]
+  }
+]
