@@ -2,37 +2,18 @@
   "areas": [
     {
       "id": "digital-humans",
-      "role": "foundation",
-      "theme": "motion",
       "title": "Digital humans",
-      "problem": "Represent coordinated motion",
-      "summary": "I began by studying how human joints move together. TrajectoryCNN learned from joint trajectories. EAI then formulated the task of jointly forecasting future body and hand motion.",
-      "illustration": "whole-body-motion",
-      "illustration_label": "EAI · body and hand motion",
-      "works": [
-        "trajectorycnn",
-        "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
-        "expressive-forecasting-of-3d-whole-body-human-motions"
-      ],
+      "theme": "motion",
+      "figure_text": "Human motion learning for virtual characters",
       "threads": [
         "motion"
       ]
     },
     {
       "id": "robot-arms",
-      "role": "foundation",
-      "theme": "spatial",
       "title": "Robot arms",
-      "problem": "Turn perception into manipulation",
-      "summary": "Working with robot arms taught me to connect perception, action, and feedback. I studied how to locate a goal from a multimodal instruction, string together a long task, and make a learned policy fast enough to run.",
-      "illustration": "hif-vla",
-      "illustration_label": "HiF-VLA · real-robot manipulation",
-      "works": [
-        "sage-3d",
-        "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
-        "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding",
-        "vla-rft"
-      ],
+      "theme": "spatial",
+      "figure_text": "Foundation models for robot manipulation",
       "threads": [
         "grounding",
         "skills",
@@ -42,89 +23,47 @@
     },
     {
       "id": "quadrupeds",
-      "role": "foundation",
-      "theme": "efficiency",
       "title": "Quadrupeds",
-      "problem": "Put policies on real robots",
-      "summary": "Quadrupeds gave me an early platform for testing policies on hardware. QUAR-VLA covered navigation, complex terrain, and interaction. RL2AC and QUART-Online turned my attention to disturbances and control timing.",
-      "illustration": "quar-vla-real",
-      "illustration_label": "QUAR-VLA · real-robot navigation",
-      "works": [
-        "quar-vla-vision-language-action-model-for-quadruped-robots",
-        "dblp-lyulzzdw24",
-        "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning"
-      ],
+      "theme": "efficiency",
+      "figure_text": "Experiments and control on real robots",
       "threads": [
         "quadrupeds"
       ]
     },
     {
       "id": "humanoids",
-      "role": "direction",
-      "theme": "embodiment",
       "title": "Bipedal humanoids",
-      "problem": "Learn whole-body skills across embodiments",
-      "summary": "I chose to work on bipeds because they have to move, balance, and manipulate in the same task. I now study how human and robot demonstrations can train a policy that issues executable whole-body commands on the target robot.",
-      "works": [
-        "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
-        "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
-        "huge"
-      ],
       "threads": [
         "transfer"
       ]
     },
     {
       "id": "evaluation",
-      "role": "support",
       "title": "Data, benchmarks, and reproducibility",
       "threads": [
         "evaluation"
       ]
     }
   ],
-  "focus": [
-    {
-      "id": "roadmap-dpc",
-      "project": "project-dpc",
-      "name": "DPC",
-      "label": "Control",
-      "title": "Learn and execute whole-body control",
-      "illustration": "dpc-kart"
-    },
-    {
-      "id": "roadmap-humano",
-      "project": "project-humano",
-      "name": "HUMANO",
-      "label": "Evaluation",
-      "title": "Evaluate whole-body generalization",
-      "illustration": "humano"
-    }
-  ],
-  "themes": [
-    {
-      "id": "motion",
-      "title": "Motion & foresight"
-    },
-    {
-      "id": "spatial",
-      "title": "Spatial grounding"
-    },
-    {
-      "id": "embodiment",
-      "title": "Across robot bodies"
-    },
-    {
-      "id": "efficiency",
-      "title": "Efficient policies"
-    }
-  ],
-  "featured": [
-    "predictive-mind",
-    "sage-3d",
-    "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
-    "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
-    "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
-    "quar-vla-vision-language-action-model-for-quadruped-robots"
-  ]
+  "goal": {
+    "title": "Bipedal humanoid foundation models",
+    "detail": "For the real world"
+  },
+  "work_anchors": {
+    "project-dpc": [
+      "roadmap-dpc",
+      "project-dpc"
+    ],
+    "humano": [
+      "roadmap-humano",
+      "project-humano",
+      "featured-humano"
+    ],
+    "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning": [
+      "trajbooster-transfer"
+    ],
+    "openhelix": [
+      "project-openhelix"
+    ]
+  }
 }

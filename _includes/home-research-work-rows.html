@@ -4,6 +4,9 @@
     {% assign release = site.data.home_releases[key] %}
     {% assign paper_link = work.links | where: 'label', 'paper' | first %}
     <li class="roadmap-work-row" data-research-work="{{ key }}">
+      {% for anchor in site.data.home_research.work_anchors[key] %}
+        <span id="{{ anchor }}" class="anchor-alias" aria-hidden="true"></span>
+      {% endfor %}
       <div class="roadmap-work-date">
         <time datetime="{{ release.date }}">{{ release.date }}</time>
         <span>{{ work.venue | escape }}{% unless work.venue == 'arXiv' %} {{ work.year }}{% endunless %}</span>

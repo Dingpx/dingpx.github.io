@@ -1,19 +1,6 @@
 {% assign paper = include.paper %}
 {% assign visual = site.data.home_publication_media | where: 'paper_id', paper.id | first %}
 {% assign summary = paper.summary | default: visual.summary %}
-{% if include.variant == 'feature' %}
-<article class="feature-card theme-{{ paper.theme }}" aria-labelledby="featured-{{ paper.id }}">
-  {% if visual %}
-    {% include home-work-visual.html visual=visual title=paper.title %}
-  {% endif %}
-  <div class="feature-copy">
-    <p class="work-meta"><span>{{ paper.venue | escape }} {{ paper.year }}</span>{% if paper.role %}<span>{{ paper.role | escape }}</span>{% endif %}</p>
-    <h3 id="featured-{{ paper.id }}"><a href="#{{ paper.id }}">{{ paper.short_title | default: paper.title | escape }}</a></h3>
-    {% if summary %}<p class="feature-summary">{{ summary | escape }}</p>{% endif %}
-    {% include home-work-links.html work=paper %}
-  </div>
-</article>
-{% else %}
 {% assign item_id = paper.catalog_id | default: paper.id %}
 {% assign date_label = paper.timeline_date %}
 {% assign release = site.data.home_releases[paper.id] %}
@@ -38,4 +25,3 @@
     {% include home-work-visual.html visual=visual title=paper.title %}
   {% endif %}
 </article>
-{% endif %}

@@ -1,66 +1,21 @@
 {% assign research = site.data.home_research %}
-{% assign papers = site.data.home_publications %}
-{% assign foundations = research.areas | where: 'role', 'foundation' %}
-{% assign direction = research.areas | where: 'role', 'direction' | first %}
-<section class="page-section research-section" id="research" aria-labelledby="research-title">
-  <div class="section-heading">
-    <div>
-      <h2 id="research-title">Why I chose bipedal humanoids</h2>
-      <p>Learning human motion, working with robot arms, and testing on quadrupeds led me to a shared question. How can experience from different bodies become whole-body action on a biped?</p>
-    </div>
-    <a class="text-link" href="#research-threads">Browse the research catalog <span aria-hidden="true">↓</span></a>
-  </div>
-
-  <div class="roadmap" data-roadmap>
-    <ul class="roadmap-stages" aria-label="Research experiences">
-      {% for stage in foundations %}
-      <li class="roadmap-stage theme-{{ stage.theme }}" id="roadmap-{{ stage.id }}">
-        {% include home-roadmap-stage.html stage=stage %}
-      </li>
-      {% endfor %}
-    </ul>
-    <div class="roadmap-convergence" aria-hidden="true"><span></span><span></span><span></span></div>
-    <div class="roadmap-stage roadmap-destination theme-{{ direction.theme }}" id="roadmap-{{ direction.id }}">
-      {% include home-roadmap-stage.html stage=direction %}
-    </div>
-
-    {% include home-trajbooster-transfer.html %}
-
-    <div class="roadmap-focus" id="roadmap-focus" aria-labelledby="roadmap-focus-title">
-      <div class="roadmap-focus-heading">
-        <h3 id="roadmap-focus-title">A foundation model for whole-body skills</h3>
-        <p>Trajectory transfer showed what can be reused from another body. DPC applies that question to a larger collection of human and robot data. HUMANO benchmarks how whole-body policies generalize.</p>
-      </div>
-      <div class="roadmap-branches">
-        {% for branch in research.focus %}
-          {% assign project = site.data.home_projects | where: 'id', branch.project | first %}
-          {% assign visual = site.data.home_publication_media | where: 'slug', branch.illustration | first %}
-          <article class="roadmap-branch" id="{{ branch.id }}">
-            {% if visual %}
-              {% include home-work-visual.html visual=visual title=project.title %}
-            {% endif %}
-            <div class="roadmap-branch-copy">
-              <p class="roadmap-branch-label">{{ branch.label | escape }}</p>
-              <h4>{{ branch.name | escape }} <span>{{ branch.title | escape }}</span></h4>
-              <p>{{ project.summary | escape }}</p>
-              {% include home-work-links.html work=project %}
-            </div>
-          </article>
-        {% endfor %}
-      </div>
-    </div>
-
-    {% include home-research-threads.html %}
-
-    {% for stage in research.areas %}
-      {% for key in stage.works %}
-        {% assign work = papers | where: 'id', key | first %}
-        {% if work %}
-        <template id="map-detail-{{ work.id }}">
-          {% include home-map-detail.html work=work %}
-        </template>
+<section class="research-section" id="research" aria-labelledby="intro-title">
+  <figure class="research-map">
+    <ul class="research-inputs" aria-label="Three foundations for real-world bipedal humanoid models">
+      {% for area in research.areas %}
+        {% if area.figure_text %}
+          <li class="research-input theme-{{ area.theme }}" id="roadmap-{{ area.id }}">
+            <strong>{{ area.title | escape }}</strong>
+            <p>{{ area.figure_text | escape }}</p>
+          </li>
         {% endif %}
       {% endfor %}
-    {% endfor %}
-  </div>
+    </ul>
+    <div class="research-connectors" aria-hidden="true"><span></span><span></span><span></span></div>
+    <figcaption class="research-goal" id="roadmap-humanoids">
+      <span id="roadmap-focus" class="anchor-alias" aria-hidden="true"></span>
+      <h1 id="intro-title">{{ research.goal.title | escape }}</h1>
+      <p>{{ research.goal.detail | escape }}</p>
+    </figcaption>
+  </figure>
 </section>
