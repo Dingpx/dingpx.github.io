@@ -128,7 +128,7 @@
 
   let printState = [];
   window.addEventListener('beforeprint', () => {
-    const collapsible = [...document.querySelectorAll('.full-work-archive, .profile-disclosure, .news-archive')];
+    const collapsible = [...document.querySelectorAll('.full-work-archive, .news-archive')];
     printState = collapsible.map(details => [details, details.open]);
     for (const [details] of printState) details.open = true;
     for (const paper of papers) paper.hidden = false;
