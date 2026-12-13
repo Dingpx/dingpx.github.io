@@ -57,33 +57,6 @@
   revealLinkedItem();
   window.addEventListener('hashchange', revealLinkedItem);
 
-  const roadmap = document.querySelector('[data-roadmap]');
-
-  for (const stage of roadmap.querySelectorAll('.roadmap-stage')) {
-    const detail = stage.querySelector('.roadmap-detail');
-    const links = [...stage.querySelectorAll('[data-map-node]')];
-
-    for (const link of links) {
-      const template = document.getElementById('map-detail-' + link.dataset.mapNode);
-      if (!template) continue;
-      link.setAttribute('aria-controls', detail.id);
-      link.setAttribute('aria-expanded', 'false');
-
-      link.addEventListener('click', event => {
-        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-
-        const open = link.getAttribute('aria-expanded') !== 'true';
-        for (const other of links) other.setAttribute('aria-expanded', String(other === link && open));
-        detail.hidden = !open;
-        detail.replaceChildren(...(open ? [template.content.cloneNode(true)] : []));
-        if (open && detail.getBoundingClientRect().bottom > window.innerHeight) {
-          detail.scrollIntoView({ block: 'nearest' });
-        }
-      });
-    }
-  }
-
   const navLinks = [...document.querySelectorAll('.site-nav a')];
   const navSections = navLinks.map(link => document.getElementById(link.hash.slice(1)));
   const header = document.querySelector('.site-header');
@@ -155,7 +128,7 @@
 
   let printState = [];
   window.addEventListener('beforeprint', () => {
-    const collapsible = [...document.querySelectorAll('.news-archive')];
+    const collapsible = [...document.querySelectorAll('.full-work-archive, .profile-disclosure, .news-archive')];
     printState = collapsible.map(details => [details, details.open]);
     for (const [details] of printState) details.open = true;
     for (const paper of papers) paper.hidden = false;
