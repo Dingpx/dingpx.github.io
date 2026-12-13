@@ -1,0 +1,18 @@
+<ul class="roadmap-work-rows">
+  {% for key in include.thread.works %}
+    {% assign work = include.works | where: 'id', key | first %}
+    {% assign release = site.data.home_releases[key] %}
+    {% assign paper_link = work.links | where: 'label', 'paper' | first %}
+    <li class="roadmap-work-row" data-research-work="{{ key }}">
+      <div class="roadmap-work-date">
+        <time datetime="{{ release.date }}">{{ release.date }}</time>
+        <span>{{ work.venue | escape }}{% unless work.venue == 'arXiv' %} {{ work.year }}{% endunless %}</span>
+      </div>
+      <div>
+        <a class="roadmap-work-title" href="#{{ work.catalog_id | default: work.id }}">{{ work.short_title | default: work.title | escape }}</a>
+        <p>{{ work.summary | escape }}</p>
+        <a class="roadmap-work-source" href="{{ paper_link.url | default: release.url | escape }}">{% if work.type == 'project' %}Project report{% else %}Paper{% endif %} <span aria-hidden="true">↗</span></a>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,46 +1,85 @@
 {
-  "stages": [
+  "areas": [
     {
-      "id": "quadrupeds",
-      "theme": "spatial",
-      "start": "2023-12",
-      "title": "Quadrupeds",
-      "problem": "Turn instructions into actions",
-      "summary": "QUAR-VLA defined a multi-task quadruped learning problem with images, instructions, and commands for speed, posture, and gait. GeRM learned from mixed-quality trajectories, and QUART-Online brought action prediction into the controller’s timing.",
-      "illustration": "quar-vla-real",
+      "id": "digital-humans",
+      "role": "foundation",
+      "theme": "motion",
+      "title": "Digital humans",
+      "problem": "Represent coordinated motion",
+      "summary": "I began by studying how human joints move together. TrajectoryCNN learned from joint trajectories. EAI then formulated the task of jointly forecasting future body and hand motion.",
+      "illustration": "whole-body-motion",
+      "illustration_label": "EAI · body and hand motion",
       "works": [
-        "quar-vla-vision-language-action-model-for-quadruped-robots",
-        "germ",
-        "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning"
+        "trajectorycnn",
+        "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
+        "expressive-forecasting-of-3d-whole-body-human-motions"
+      ],
+      "threads": [
+        "motion"
       ]
     },
     {
       "id": "robot-arms",
-      "theme": "motion",
-      "start": "2024-12",
+      "role": "foundation",
+      "theme": "spatial",
       "title": "Robot arms",
-      "problem": "Learn skills that unfold over time",
-      "summary": "CARP generates a complete trajectory from coarse to fine. Long-VLA models when to move and when to interact. HiF-VLA and PredMind use motion and predicted visual consequences to help a policy choose its next action.",
+      "problem": "Turn perception into manipulation",
+      "summary": "Working with robot arms taught me to connect perception, action, and feedback. I studied how to locate a goal from a multimodal instruction, string together a long task, and make a learned policy fast enough to run.",
       "illustration": "hif-vla",
+      "illustration_label": "HiF-VLA · real-robot manipulation",
       "works": [
-        "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
+        "sage-3d",
         "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
-        "hif-vla-hindsight-insight-and-foresight-through-motion-representation-for-vision-language-action-models",
-        "predictive-mind"
+        "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding",
+        "vla-rft"
+      ],
+      "threads": [
+        "grounding",
+        "skills",
+        "efficiency",
+        "post-training"
+      ]
+    },
+    {
+      "id": "quadrupeds",
+      "role": "foundation",
+      "theme": "efficiency",
+      "title": "Quadrupeds",
+      "problem": "Put policies on real robots",
+      "summary": "Quadrupeds gave me an early platform for testing policies on hardware. QUAR-VLA covered navigation, complex terrain, and interaction. RL2AC and QUART-Online turned my attention to disturbances and control timing.",
+      "illustration": "quar-vla-real",
+      "illustration_label": "QUAR-VLA · real-robot navigation",
+      "works": [
+        "quar-vla-vision-language-action-model-for-quadruped-robots",
+        "dblp-lyulzzdw24",
+        "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning"
+      ],
+      "threads": [
+        "quadrupeds"
       ]
     },
     {
       "id": "humanoids",
+      "role": "direction",
       "theme": "embodiment",
-      "start": "2025-02",
-      "title": "Humanoids",
-      "problem": "Reuse a skill on a different body",
-      "summary": "Humanoid-VLA trained from human motion and validated visually guided behavior on the G1. TrajBooster turned wheeled humanoid demonstrations into biped training data, and HuGe scaled learning from egocentric experience.",
-      "illustration": "trajbooster-wide",
+      "title": "Bipedal humanoids",
+      "problem": "Learn whole-body skills across embodiments",
+      "summary": "I chose to work on bipeds because they have to move, balance, and manipulate in the same task. I now study how human and robot demonstrations can train a policy that issues executable whole-body commands on the target robot.",
       "works": [
         "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
         "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
         "huge"
+      ],
+      "threads": [
+        "transfer"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "role": "support",
+      "title": "Data, benchmarks, and reproducibility",
+      "threads": [
+        "evaluation"
       ]
     }
   ],
@@ -50,7 +89,7 @@
       "project": "project-dpc",
       "name": "DPC",
       "label": "Control",
-      "title": "Act directly on the robot",
+      "title": "Learn and execute whole-body control",
       "illustration": "dpc-kart"
     },
     {
@@ -58,7 +97,7 @@
       "project": "project-humano",
       "name": "HUMANO",
       "label": "Evaluation",
-      "title": "Measure what generalizes",
+      "title": "Evaluate whole-body generalization",
       "illustration": "humano"
     }
   ],

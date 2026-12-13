@@ -2,7 +2,7 @@
 layout: home
 permalink: /
 title: "Pengxiang Ding 丁鹏翔"
-excerpt: "Pengxiang Ding works on robot foundation models across embodiments, from quadruped locomotion and robot-arm manipulation to humanoid whole-body control."
+excerpt: "Pengxiang Ding builds robot foundation models for bipedal whole-body control, drawing on human motion, robot-arm manipulation, and real-world quadruped learning."
 redirect_from:
   - /about/
   - /about.html
@@ -14,12 +14,12 @@ redirect_from:
     <h1 id="intro-title">Robot foundation models <span>that learn across bodies</span></h1>
   </div>
   <div class="hero-copy">
-    <p class="hero-bio">I study how experience collected on one body can train a policy for another. My work spans quadrupeds, robot arms, and humanoids, with DPC for whole-body control and HUMANO for evaluating generalization.</p>
+    <p class="hero-bio">I build robot foundation models that learn from people and different robots. With DPC, I study how to turn that experience into whole-body actions a biped can execute on real hardware.</p>
     <p class="hero-affiliation">Founder and CEO of <a href="https://symbiosis-robotics.com/">Symbiosis Robotics <span lang="zh">(共生知行)</span></a>. Joint Ph.D. student at <a href="https://www.zju.edu.cn/">Zhejiang University</a> and <a href="https://www.westlake.edu.cn/">Westlake University</a>, advised by <a href="https://en.westlake.edu.cn/about/faculty/201912/t20191206_2513.shtml">Donglin Wang</a>.</p>
     <div class="hero-focus-links" aria-label="Explore my research">
       <a class="hero-focus-primary" href="#roadmap-focus">DPC &amp; HUMANO <span aria-hidden="true">↓</span></a>
-      <a href="#research">Research roadmap <span aria-hidden="true">↓</span></a>
-      <a href="#all-publications">All research work <span aria-hidden="true">↓</span></a>
+      <a href="#research">Why bipeds <span aria-hidden="true">↓</span></a>
+      <a href="#research-threads">Research catalog <span aria-hidden="true">↓</span></a>
     </div>
     <div class="contact-links" aria-label="Contact and profiles">
       <a href="mailto:dingpx2015@gmail.com">Email <span aria-hidden="true">↗</span></a>
@@ -30,16 +30,16 @@ redirect_from:
     </div>
     {% include home-metrics.html %}
   </div>
-  <ul class="hero-embodiments" aria-label="Research by robot body">
-    {% for stage in site.data.home_research.stages %}
+  {% assign foundations = site.data.home_research.areas | where: 'role', 'foundation' %}
+  <ul class="hero-embodiments" aria-label="Research experiences">
+    {% for stage in foundations %}
       {% assign scene = site.data.home_publication_media | where: 'slug', stage.illustration | first %}
-      {% assign scene_work = site.data.home_publications | where: 'id', scene.paper_id | first %}
       <li class="theme-{{ stage.theme }}">
         <a class="hero-embodiment" href="#roadmap-{{ stage.id }}">
-          <img src="{{ scene.thumbnail | default: scene.image | relative_url }}" alt="{{ scene.alt | escape }}" width="{{ scene.width }}" height="{{ scene.height }}" decoding="async">
+          <img{% if scene.source_label != 'Project demo' %} class="hero-diagram"{% endif %} src="{{ scene.thumbnail | default: scene.image | relative_url }}" alt="{{ scene.alt | escape }}" width="{{ scene.width }}" height="{{ scene.height }}" decoding="async"{% if scene.position %} style="--hero-image-position:{{ scene.position }}"{% endif %}>
           <span class="hero-embodiment-label">
             <strong>{{ stage.title | escape }}</strong>
-            <span>{{ scene_work.short_title | escape }}</span>
+            <span>{{ stage.illustration_label | escape }}</span>
             <span class="hero-embodiment-arrow" aria-hidden="true">↓</span>
           </span>
         </a>

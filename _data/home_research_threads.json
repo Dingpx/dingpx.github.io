@@ -1,34 +1,22 @@
 [
   {
     "id": "motion",
-    "title": "Motion prediction",
+    "title": "Human pose and motion",
     "question": "How do joints and hands move together?",
     "works": [
       "trajectorycnn",
       "attractor-guided",
       "uncertainty-human-motion",
       "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
-      "expressive-forecasting-of-3d-whole-body-human-motions"
-    ]
-  },
-  {
-    "id": "quadrupeds",
-    "title": "Quadruped learning",
-    "question": "How can one policy guide a quadruped across tasks?",
-    "works": [
-      "quar-vla-vision-language-action-model-for-quadruped-robots",
-      "germ",
-      "dblp-lyulzzdw24",
-      "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
-      "more"
+      "expressive-forecasting-of-3d-whole-body-human-motions",
+      "dhrnet"
     ]
   },
   {
     "id": "grounding",
-    "title": "Perception and instruction",
+    "title": "Perception and instruction grounding",
     "question": "How does an instruction identify where and how to act?",
     "works": [
-      "incremental-scene-graph",
       "pite-pixel-temporal-alignment-for-large-video-language-model",
       "vlas-vision-language-action-model-with-speech-instructions-for-customized-robot-manipulation",
       "open-ended-vla-instructions",
@@ -43,7 +31,7 @@
   },
   {
     "id": "skills",
-    "title": "Skill sequencing and prediction",
+    "title": "Long-horizon skills and action prediction",
     "question": "How can a policy anticipate outcomes and sustain a skill?",
     "works": [
       "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
@@ -62,11 +50,9 @@
   },
   {
     "id": "efficiency",
-    "title": "Control frequency and model size",
+    "title": "Low-latency policies and deployment",
     "question": "What makes a learned policy practical to run?",
     "works": [
-      "cobra",
-      "filter-correlate-compress-training-free-token-reduction-for-mllm-acceleration",
       "score-distribution-matching",
       "accelerating-vision-language-action-model-integrated-with-action-chunking-via-parallel-decoding",
       "openhelix",
@@ -77,7 +63,7 @@
   },
   {
     "id": "post-training",
-    "title": "Policy improvement",
+    "title": "Policy learning from rewards and feedback",
     "question": "What can policies learn from failures, rewards, and imagined outcomes?",
     "works": [
       "rethinking-latent-representations-in-behavior-cloning-an-information-bottleneck-approach-for-robot-manipulation",
@@ -86,16 +72,28 @@
       "robust-online-residual-refinement-via-koopman-guided-dynamics-modeling",
       "vla-rft",
       "flow-policy-refinement",
-      "physically-grounded-reward-evolution",
       "vampo",
       "capvector",
       "dyn-vpp",
-      "wam-step"
+      "wam-step",
+      "physically-grounded-reward-evolution"
+    ]
+  },
+  {
+    "id": "quadrupeds",
+    "title": "Real-robot quadruped learning",
+    "question": "How can one policy guide a quadruped across tasks?",
+    "works": [
+      "quar-vla-vision-language-action-model-for-quadruped-robots",
+      "germ",
+      "dblp-lyulzzdw24",
+      "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
+      "more"
     ]
   },
   {
     "id": "transfer",
-    "title": "Across robot bodies",
+    "title": "Cross-embodiment whole-body learning",
     "question": "Which parts of a demonstration survive a change of embodiment?",
     "works": [
       "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
@@ -106,7 +104,7 @@
   },
   {
     "id": "evaluation",
-    "title": "Data and evaluation",
+    "title": "Data, benchmarks, and reproducibility",
     "question": "How do we measure and reproduce generalization?",
     "works": [
       "physics-cognition-survey",
@@ -116,19 +114,6 @@
       "xpolicylab",
       "embodiedsmith",
       "humano"
-    ]
-  },
-  {
-    "id": "related",
-    "title": "Related vision and learning",
-    "question": "How do learning systems handle incomplete data and distribution shifts?",
-    "works": [
-      "dblp-wanglyd22",
-      "dhrnet",
-      "profd",
-      "component-wise-transformation",
-      "unicorn",
-      "rethinking-target-label-conditioning-in-adversarial-attacks-a-2d-tensor-guided-generative-approach"
     ]
   }
 ]
