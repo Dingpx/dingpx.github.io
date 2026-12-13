@@ -43,9 +43,9 @@
       needsScroll = true;
     }
 
-    const parentArchive = target.closest('details');
-    if (parentArchive && !parentArchive.open) {
-      parentArchive.open = true;
+    for (let panel = target.closest('details'); panel; panel = panel.parentElement.closest('details')) {
+      if (panel.open) continue;
+      panel.open = true;
       needsScroll = true;
     }
 

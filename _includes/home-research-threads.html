@@ -1,27 +1,49 @@
 {% assign projects = site.data.home_projects | where: 'id', 'project-dpc' %}
 {% assign thread_works = site.data.home_publications | concat: projects %}
+{% assign threads = site.data.home_research_threads %}
+{% assign work_count = 0 %}
+{% for thread in threads %}
+  {% assign work_count = work_count | plus: thread.works.size %}
+{% endfor %}
 <section class="roadmap-threads" id="research-threads" aria-labelledby="research-threads-title">
   <div class="roadmap-threads-heading">
-    <h3 id="research-threads-title">Research threads</h3>
-    <a class="text-link" href="#all-publications">All work by publication date <span aria-hidden="true">↓</span></a>
+    <div>
+      <h3 id="research-threads-title">Research catalog</h3>
+      <p>{{ work_count }} works · Ordered by first public record within each topic</p>
+    </div>
+    <a class="text-link" href="#all-publications">Full publication archive <span aria-hidden="true">↓</span></a>
   </div>
-  <div class="roadmap-thread-grid">
-    {% for thread in site.data.home_research_threads %}
-      <details class="roadmap-thread">
+  <div class="roadmap-catalog">
+    {% for area in site.data.home_research.areas %}
+      {% assign area_count = 0 %}
+      {% for id in area.threads %}
+        {% assign thread = threads | where: 'id', id | first %}
+        {% assign area_count = area_count | plus: thread.works.size %}
+      {% endfor %}
+      <details class="roadmap-thread" id="research-area-{{ area.id }}">
         <summary>
-          <span><strong>{{ thread.title | escape }}</strong><span>{{ thread.question | escape }}</span></span>
-          <span class="disclosure" aria-hidden="true"></span>
+          <span class="roadmap-thread-title">
+            <strong>{{ area.title | escape }}</strong>
+            {% if area.problem %}<span>{{ area.problem | escape }}</span>{% endif %}
+          </span>
+          <span class="roadmap-thread-meta">{{ area_count }} works <span class="disclosure" aria-hidden="true"></span></span>
         </summary>
-        <ul>
-          {% for key in thread.works %}
-            {% assign work = thread_works | where: 'id', key | first %}
-            {% assign release = site.data.home_releases[key] %}
-            <li>
-              <a href="#{{ work.catalog_id | default: work.id }}">{{ work.short_title | default: work.title | escape }}</a>
-              <time datetime="{{ release.date }}">{{ release.date | slice: 0, 4 }}</time>
-            </li>
+        {% if area.threads.size == 1 %}
+          {% include home-research-work-rows.html thread=thread works=thread_works %}
+        {% else %}
+          <div class="roadmap-subthreads">
+          {% for id in area.threads %}
+            {% assign topic = threads | where: 'id', id | first %}
+            <details class="roadmap-thread" id="research-topic-{{ topic.id }}">
+              <summary>
+                <span class="roadmap-thread-title"><strong>{{ topic.title | escape }}</strong><span>{{ topic.question | escape }}</span></span>
+                <span class="roadmap-thread-meta">{{ topic.works.size }} works <span class="disclosure" aria-hidden="true"></span></span>
+              </summary>
+              {% include home-research-work-rows.html thread=topic works=thread_works %}
+            </details>
           {% endfor %}
-        </ul>
+          </div>
+        {% endif %}
       </details>
     {% endfor %}
   </div>
