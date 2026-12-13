@@ -4,7 +4,8 @@
       "id": "digital-humans",
       "title": "Digital humans",
       "theme": "motion",
-      "figure_text": "Human motion learning for virtual characters",
+      "figure_text": "Learning human motion",
+      "illustration": "whole-body-motion",
       "threads": [
         "motion"
       ]
@@ -13,7 +14,8 @@
       "id": "robot-arms",
       "title": "Robot arms",
       "theme": "spatial",
-      "figure_text": "Foundation models for robot manipulation",
+      "figure_text": "Foundation models for manipulation",
+      "illustration": "hif-vla",
       "threads": [
         "grounding",
         "skills",
@@ -25,7 +27,8 @@
       "id": "quadrupeds",
       "title": "Quadrupeds",
       "theme": "efficiency",
-      "figure_text": "Experiments and control on real robots",
+      "figure_text": "Control on real robots",
+      "illustration": "quar-vla-real",
       "threads": [
         "quadrupeds"
       ]
@@ -47,7 +50,8 @@
   ],
   "goal": {
     "title": "Bipedal humanoid foundation models",
-    "detail": "For the real world"
+    "detail": "DPC for real-world whole-body control",
+    "illustration": "dpc-kart"
   },
   "work_anchors": {
     "project-dpc": [

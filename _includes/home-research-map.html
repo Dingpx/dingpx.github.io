@@ -1,12 +1,20 @@
 {% assign research = site.data.home_research %}
+{% assign visuals = site.data.home_publication_media %}
+{% assign goal_visual = visuals | where: 'slug', research.goal.illustration | first %}
 <section class="research-section" id="research" aria-labelledby="intro-title">
   <figure class="research-map">
     <ul class="research-inputs" aria-label="Three foundations for real-world bipedal humanoid models">
       {% for area in research.areas %}
         {% if area.figure_text %}
+          {% assign visual = visuals | where: 'slug', area.illustration | first %}
           <li class="research-input theme-{{ area.theme }}" id="roadmap-{{ area.id }}">
-            <strong>{{ area.title | escape }}</strong>
-            <p>{{ area.figure_text | escape }}</p>
+            {% if visual %}
+              {% include home-work-visual.html visual=visual title=area.title preview=visual.image %}
+            {% endif %}
+            <div class="research-input-copy">
+              <strong>{{ area.title | escape }}</strong>
+              <p>{{ area.figure_text | escape }}</p>
+            </div>
           </li>
         {% endif %}
       {% endfor %}
@@ -14,8 +22,15 @@
     <div class="research-connectors" aria-hidden="true"><span></span><span></span><span></span></div>
     <figcaption class="research-goal" id="roadmap-humanoids">
       <span id="roadmap-focus" class="anchor-alias" aria-hidden="true"></span>
-      <h2 id="intro-title">{{ research.goal.title | escape }}</h2>
-      <p>{{ research.goal.detail | escape }}</p>
+      <div class="research-goal-card">
+        <div class="research-goal-copy">
+          <h2 id="intro-title">{{ research.goal.title | escape }}</h2>
+          <p>{{ research.goal.detail | escape }}</p>
+        </div>
+        {% if goal_visual %}
+          {% include home-work-visual.html visual=goal_visual title="DPC real-world demonstration" %}
+        {% endif %}
+      </div>
     </figcaption>
   </figure>
 </section>
