@@ -46,7 +46,7 @@
 
     function placePanel() {
       if (!selected) return;
-      if (smallScreen.matches) selected.after(panel);
+      if (smallScreen.matches) selected.closest('.stage-papers').after(panel);
       else timeline.append(panel);
     }
 
@@ -75,8 +75,11 @@
         toggle.setAttribute('aria-expanded', 'true');
         button.setAttribute('aria-expanded', 'true');
         placePanel();
+        const context = document.createElement('p');
+        context.className = 'milestone-connection';
+        context.textContent = button.closest('.research-milestone').dataset.connection;
         const parts = details.querySelectorAll('h4, .publication-summary, .work-links');
-        copy.replaceChildren(...Array.from(parts, part => part.cloneNode(true)));
+        copy.replaceChildren(context, ...Array.from(parts, part => part.cloneNode(true)));
         panel.hidden = false;
       });
     }

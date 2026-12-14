@@ -5,20 +5,34 @@
       "title": "Human motion understanding",
       "theme": "motion",
       "illustration": "whole-body-motion",
-      "milestones": [
+      "arc": "Joints › Poses › Body and hands",
+      "stages": [
         {
-          "work": "trajectorycnn",
-          "topic": "Joint trajectories"
+          "focus": "Predict where each joint will move",
+          "connection": "A wrist trajectory tells us where the hand is going. To predict a reach, we also need to know how the shoulder and torso move with it.",
+          "works": [
+            "trajectorycnn"
+          ]
         },
         {
-          "work": "attractor-guided",
-          "topic": "Whole-body coordination"
+          "focus": "Model coordination across joints",
+          "connection": "Whole-body coordination helps predict the wrist. The same wrist position can still correspond to an open hand or a closed fist, so the next step was to model the fingers too.",
+          "works": [
+            "attractor-guided"
+          ]
         },
         {
-          "work": "expressive-forecasting-of-3d-whole-body-human-motions",
-          "topic": "Body and hand motion"
+          "focus": "Predict hand and body motion together",
+          "connection": "How can a robot with different joints reproduce the coordination of a human hand, arm and torso? For DPC, we translate demonstrations into trajectories the G1 humanoid can execute.",
+          "works": [
+            "expressive-forecasting-of-3d-whole-body-human-motions"
+          ]
         }
       ],
+      "dpc": {
+        "role": "Motion",
+        "contribution": "We turn human and robot motion into joint targets for the G1."
+      },
       "threads": [
         "motion"
       ]
@@ -28,28 +42,36 @@
       "title": "Foundation model design",
       "theme": "model",
       "illustration": "predictive-mind",
-      "milestones": [
+      "arc": "Actions › Longer tasks › Outcomes",
+      "stages": [
         {
-          "work": "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
-          "topic": "Coarse-to-fine actions"
+          "focus": "Generate actions in fewer steps",
+          "connection": "CARP refines actions across scales. Matched Distillation generates them in one step. Once a policy can act quickly, how can it keep a sequence of actions on track?",
+          "works": [
+            "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
+            "score-distribution-matching"
+          ]
         },
         {
-          "work": "score-distribution-matching",
-          "topic": "One-step generation"
+          "focus": "Chain skills and build smaller policies",
+          "connection": "Long-VLA chains skills into longer tasks. VLA-Adapter makes policies smaller. To plan several moves ahead, a policy also needs to anticipate how each action will change the scene.",
+          "works": [
+            "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
+            "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model"
+          ]
         },
         {
-          "work": "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
-          "topic": "Long-horizon tasks"
-        },
-        {
-          "work": "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
-          "topic": "Compact policies"
-        },
-        {
-          "work": "predictive-mind",
-          "topic": "Action effects"
+          "focus": "Predict how actions change the scene",
+          "connection": "How should vision guide a policy? Predictive Mind asks what the robot will see after an action. DPC tackles the complementary problem of turning what the robot sees and feels into its next joint targets.",
+          "works": [
+            "predictive-mind"
+          ]
         }
       ],
+      "dpc": {
+        "role": "Policy",
+        "contribution": "One policy learns to predict them from vision and language."
+      },
       "threads": [
         "grounding",
         "skills",
@@ -62,24 +84,35 @@
       "title": "Floating-base control learning",
       "theme": "control",
       "illustration": "quar-vla-real",
-      "milestones": [
+      "arc": "Commands › Adaptation › Six skills",
+      "stages": [
         {
-          "work": "quar-vla-vision-language-action-model-for-quadruped-robots",
-          "topic": "Language-guided motion"
+          "focus": "Follow commands on a real quadruped",
+          "connection": "A command tells the robot where to go. If the ground changes underfoot, can the controller respond quickly enough to keep the robot moving?",
+          "works": [
+            "quar-vla-vision-language-action-model-for-quadruped-robots"
+          ]
         },
         {
-          "work": "dblp-lyulzzdw24",
-          "topic": "Online adaptation"
+          "focus": "Adapt to disturbances in real time",
+          "connection": "RL2AC adapts to changes in dynamics. QUART-Online reduces the delay between sensing and acting. Can one policy handle these demands across different skills?",
+          "works": [
+            "dblp-lyulzzdw24",
+            "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning"
+          ]
         },
         {
-          "work": "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
-          "topic": "Low-latency control"
-        },
-        {
-          "work": "more",
-          "topic": "Multiple skills"
+          "focus": "Share one policy across six skills",
+          "connection": "The challenge on a humanoid is to coordinate several limbs at once. In DPC, the policy uses live feedback from the body to update joint and hand targets even between camera frames.",
+          "works": [
+            "more"
+          ]
         }
       ],
+      "dpc": {
+        "role": "Feedback",
+        "contribution": "It uses body feedback to adjust joint and hand targets in real time."
+      },
       "threads": [
         "quadrupeds"
       ]
@@ -103,9 +136,9 @@
     "work": "project-dpc",
     "title": "Foundation models for bipedal humanoids",
     "contribution": "DPC · Direct Perception Control",
-    "detail": "DPC uses vision, language and feedback from the robot’s body to predict coordinated joint and hand targets for whole-body control.",
+    "detail": "As the kart exits a bend, the robot watches the track, steers with both hands and controls the throttle with its right foot.",
     "illustration": "dpc-kart",
-    "question": "How can a humanoid learn from people and other robots to walk, reach and grasp while keeping its balance?"
+    "question": "How can a humanoid learn from people and other robots, then adapt its movements in real time?"
   },
   "work_anchors": {
     "project-dpc": [
