@@ -8,11 +8,15 @@
 <section class="page-section" id="research-threads" aria-labelledby="research-threads-title">
   <span id="publications" class="anchor-alias" aria-hidden="true"></span>
   <span id="projects" class="anchor-alias" aria-hidden="true"></span>
-  <div class="section-heading">
-    <div>
-      <h2 id="research-threads-title">Work</h2>
-      <p>{{ work_count }} works · First public release within each topic</p>
+  <div class="section-heading work-heading">
+    <div class="work-title">
+      <h2 id="research-threads-title">Publications &amp; projects</h2>
+      <span class="work-count" role="status" data-selected-count>{{ work_count }} selected</span>
     </div>
+    <label class="release-filter" hidden>First release
+      <select data-release-year><option value="">All years</option></select>
+    </label>
+    <a href="#all-publications" class="archive-jump" hidden>Full archive ({{ thread_works.size }}) <span aria-hidden="true">↓</span></a>
   </div>
   <div class="roadmap-catalog">
     {% for area in site.data.home_research.areas %}
@@ -24,7 +28,7 @@
       <details class="roadmap-thread" id="research-area-{{ area.id }}">
         <summary>
           <strong class="roadmap-thread-title">{{ area.title | escape }}</strong>
-          <span class="roadmap-thread-meta">{{ area_count }} works <span class="disclosure" aria-hidden="true"></span></span>
+          <span class="roadmap-thread-meta"><span data-thread-count>{{ area_count }} works</span> <span class="disclosure" aria-hidden="true"></span></span>
         </summary>
         {% if area.threads.size == 1 %}
           {% include home-research-work-rows.html thread=thread works=thread_works %}
@@ -35,7 +39,7 @@
             <details class="roadmap-thread" id="research-topic-{{ topic.id }}">
               <summary>
                 <strong class="roadmap-thread-title">{{ topic.title | escape }}</strong>
-                <span class="roadmap-thread-meta">{{ topic.works.size }} works <span class="disclosure" aria-hidden="true"></span></span>
+                <span class="roadmap-thread-meta"><span data-thread-count>{{ topic.works.size }} works</span> <span class="disclosure" aria-hidden="true"></span></span>
               </summary>
               {% include home-research-work-rows.html thread=topic works=thread_works %}
             </details>

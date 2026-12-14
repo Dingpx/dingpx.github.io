@@ -26,6 +26,100 @@
   query.closest('label').hidden = false;
   query.addEventListener('input', filterPapers);
 
+  // Use the archive as the source for all paper details. Without JS, the
+  // milestone links still point to the original, shareable article IDs.
+  const smallScreen = window.matchMedia('(max-width: 525px)');
+  function enableTimeline(row) {
+    const toggle = row.querySelector('.track-toggle');
+    const timeline = row.querySelector('.research-lineage');
+    const panel = row.querySelector('.milestone-panel');
+    const copy = panel.querySelector('.milestone-copy');
+    let selected;
+
+    function closePanel(restoreFocus = false) {
+      if (!selected) return;
+      selected.setAttribute('aria-expanded', 'false');
+      panel.hidden = true;
+      if (restoreFocus) selected.focus({ preventScroll: true });
+      selected = null;
+    }
+
+    function placePanel() {
+      if (!selected) return;
+      if (smallScreen.matches) selected.after(panel);
+      else timeline.append(panel);
+    }
+
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      if (expanded) closePanel();
+      toggle.setAttribute('aria-expanded', String(!expanded));
+    });
+    for (const link of row.querySelectorAll('a.milestone-work')) {
+      const article = document.getElementById(link.hash.slice(1));
+      const details = article?.querySelector('.archive-paper-copy');
+      if (!details) continue;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = link.className;
+      button.append(...link.childNodes);
+      button.setAttribute('aria-expanded', 'false');
+      button.setAttribute('aria-controls', panel.id);
+      link.replaceWith(button);
+      button.addEventListener('click', () => {
+        const collapse = selected === button;
+        closePanel();
+        if (collapse) return;
+        selected = button;
+        toggle.setAttribute('aria-expanded', 'true');
+        button.setAttribute('aria-expanded', 'true');
+        placePanel();
+        const parts = details.querySelectorAll('h4, .publication-summary, .work-links');
+        copy.replaceChildren(...Array.from(parts, part => part.cloneNode(true)));
+        panel.hidden = false;
+      });
+    }
+    panel.querySelector('.milestone-close').addEventListener('click', () => closePanel(true));
+    row.addEventListener('keydown', event => {
+      if (event.key === 'Escape') closePanel(true);
+    });
+    smallScreen.addEventListener('change', placePanel);
+  }
+  document.querySelectorAll('.research-row').forEach(enableTimeline);
+
+  // Filter the curated catalog by first release. The full archive retains
+  // its venue dates and independent text search.
+  const releaseYear = document.querySelector('[data-release-year]');
+  const selectedCount = document.querySelector('[data-selected-count]');
+  const curated = [...document.querySelectorAll('[data-research-work]')];
+  const groups = [...document.querySelectorAll('.roadmap-thread')].map(group => ({
+    group,
+    count: group.querySelector('[data-thread-count]'),
+    rows: [...group.querySelectorAll('[data-research-work]')]
+  }));
+  const firstYear = row => row.querySelector('time').dateTime.slice(0, 4);
+  for (const year of [...new Set(curated.map(firstYear))].sort().reverse()) {
+    releaseYear.add(new Option(year, year));
+  }
+  releaseYear.closest('label').hidden = false;
+  document.querySelector('.archive-jump').hidden = false;
+
+  function filterByRelease(year) {
+    releaseYear.value = year;
+    for (const row of curated) row.hidden = !!year && firstYear(row) !== year;
+    for (const item of groups) {
+      const count = item.rows.filter(row => !row.hidden).length;
+      if (year && item.wasOpen === undefined) item.wasOpen = item.group.open;
+      item.group.hidden = count === 0;
+      item.group.open = year ? count > 0 : item.wasOpen;
+      if (!year) delete item.wasOpen;
+      item.count.textContent = count + (count === 1 ? ' work' : ' works');
+    }
+    selectedCount.textContent = curated.filter(row => !row.hidden).length + ' selected';
+  }
+  releaseYear.addEventListener('change', () => filterByRelease(releaseYear.value));
+
   function revealLinkedItem() {
     let id;
     try {
@@ -37,6 +131,10 @@
     if (!target) return;
 
     let needsScroll = false;
+    if (releaseYear.value && target.closest('.roadmap-catalog')) {
+      filterByRelease('');
+      needsScroll = true;
+    }
     if (query.value && (target.matches('[data-work-year]') || (target.matches('[data-paper]') && target.hidden))) {
       query.value = '';
       filterPapers();

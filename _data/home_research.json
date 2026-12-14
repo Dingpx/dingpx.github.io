@@ -4,21 +4,19 @@
       "id": "digital-humans",
       "title": "Human motion understanding",
       "theme": "motion",
-      "contribution": "Kinematic motion priors",
-      "figure_text": "Use 3D pose sequences to learn how the body and hands coordinate in the digital world.",
       "illustration": "whole-body-motion",
       "milestones": [
         {
           "work": "trajectorycnn",
-          "detail": "Forecast future poses from skeletal joint trajectories."
+          "topic": "Joint trajectories"
         },
         {
           "work": "attractor-guided",
-          "detail": "Use whole-body coordination to guide local joint predictions."
+          "topic": "Whole-body coordination"
         },
         {
           "work": "expressive-forecasting-of-3d-whole-body-human-motions",
-          "detail": "Predict body motion and hand gestures together."
+          "topic": "Body and hand motion"
         }
       ],
       "threads": [
@@ -29,29 +27,27 @@
       "id": "robot-arms",
       "title": "Foundation model design",
       "theme": "model",
-      "contribution": "Perception-to-action policies",
-      "figure_text": "Map vision and language to action sequences that fit each robot’s kinematics and control interface.",
-      "illustration": "vla-adapter",
+      "illustration": "predictive-mind",
       "milestones": [
         {
           "work": "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
-          "detail": "Generate action trajectories from coarse plans to fine details."
+          "topic": "Coarse-to-fine actions"
         },
         {
           "work": "score-distribution-matching",
-          "detail": "Distill diffusion policies into single-step action generators."
+          "topic": "One-step generation"
         },
         {
           "work": "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
-          "detail": "Chain movement and interaction phases for long tasks."
+          "topic": "Long-horizon tasks"
         },
         {
           "work": "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
-          "detail": "Connect a compact vision-language backbone to an action head."
+          "topic": "Compact policies"
         },
         {
           "work": "predictive-mind",
-          "detail": "Train visual features to anticipate the effects of actions."
+          "topic": "Action effects"
         }
       ],
       "threads": [
@@ -65,25 +61,23 @@
       "id": "quadrupeds",
       "title": "Floating-base control learning",
       "theme": "control",
-      "contribution": "Closed-loop execution",
-      "figure_text": "Learn control for a moving base, with balance, changing contacts, and feedback tested on real hardware.",
       "illustration": "quar-vla-real",
       "milestones": [
         {
           "work": "quar-vla-vision-language-action-model-for-quadruped-robots",
-          "detail": "Turn camera observations and language into behaviors on a real robot."
+          "topic": "Language-guided motion"
         },
         {
           "work": "dblp-lyulzzdw24",
-          "detail": "Adapt legged locomotion online as dynamics change."
+          "topic": "Online adaptation"
         },
         {
           "work": "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
-          "detail": "Decode action chunks fast enough for the robot’s control loop."
+          "topic": "Low-latency control"
         },
         {
           "work": "more",
-          "detail": "Scale multi-skill learning with reinforcement fine-tuning."
+          "topic": "Multiple skills"
         }
       ],
       "threads": [
@@ -107,10 +101,11 @@
   ],
   "goal": {
     "work": "project-dpc",
-    "title": "Bipedal humanoid foundation model",
+    "title": "Foundation models for bipedal humanoids",
     "contribution": "DPC · Direct Perception Control",
-    "detail": "These foundations inform a model that maps vision, language, and live robot state directly to joint and hand targets for real-world whole-body control.",
-    "illustration": "dpc-kart"
+    "detail": "DPC uses vision, language and feedback from the robot’s body to predict coordinated joint and hand targets for whole-body control.",
+    "illustration": "dpc-kart",
+    "question": "How can a humanoid learn from people and other robots to walk, reach and grasp while keeping its balance?"
   },
   "work_anchors": {
     "project-dpc": [
