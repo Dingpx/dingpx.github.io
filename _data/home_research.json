@@ -2,9 +2,10 @@
   "areas": [
     {
       "id": "digital-humans",
-      "title": "Digital humans",
+      "title": "Human motion understanding",
       "theme": "motion",
-      "figure_text": "Learning human motion",
+      "contribution": "Kinematic motion priors",
+      "figure_text": "Use 3D pose sequences to learn how the body and hands coordinate in the digital world.",
       "illustration": "whole-body-motion",
       "threads": [
         "motion"
@@ -12,10 +13,11 @@
     },
     {
       "id": "robot-arms",
-      "title": "Robot arms",
-      "theme": "spatial",
-      "figure_text": "Foundation models for manipulation",
-      "illustration": "hif-vla",
+      "title": "Foundation model design",
+      "theme": "model",
+      "contribution": "Perception-to-action policies",
+      "figure_text": "Map vision and language to action sequences that fit each robot’s kinematics and control interface.",
+      "illustration": "vla-adapter",
       "threads": [
         "grounding",
         "skills",
@@ -25,9 +27,10 @@
     },
     {
       "id": "quadrupeds",
-      "title": "Quadrupeds",
-      "theme": "efficiency",
-      "figure_text": "Control on real robots",
+      "title": "Floating-base control learning",
+      "theme": "control",
+      "contribution": "Closed-loop execution",
+      "figure_text": "Learn control for a moving base, with balance, changing contacts, and feedback tested on real hardware.",
       "illustration": "quar-vla-real",
       "threads": [
         "quadrupeds"
@@ -49,8 +52,9 @@
     }
   ],
   "goal": {
-    "title": "Bipedal humanoid foundation models",
-    "detail": "DPC for real-world whole-body control",
+    "title": "Bipedal humanoid foundation model",
+    "contribution": "DPC · Direct Perception Control",
+    "detail": "These foundations inform a model that maps vision, language, and live robot state directly to joint and hand targets for real-world whole-body control.",
     "illustration": "dpc-kart"
   },
   "work_anchors": {
