@@ -1,20 +1,40 @@
 {% assign research = site.data.home_research %}
 {% assign visuals = site.data.home_publication_media %}
 {% assign goal_visual = visuals | where: 'slug', research.goal.illustration | first %}
+{% assign goal_release = site.data.home_releases[research.goal.work] %}
 <section class="research-section" id="research" aria-labelledby="intro-title">
   <figure class="research-map">
+    <div class="research-map-heading">
+      <strong>Representative works</strong>
+      <span>Years mark first public release</span>
+    </div>
     <ul class="research-inputs" aria-label="Foundations for bipedal humanoid control">
       {% for area in research.areas %}
-        {% if area.figure_text %}
+        {% if area.milestones %}
           {% assign visual = visuals | where: 'slug', area.illustration | first %}
           <li class="research-row research-input theme-{{ area.theme }}" id="roadmap-{{ area.id }}">
-            <strong class="research-row-title">{{ area.title | escape }}</strong>
-            {% if visual %}
-              {% include home-work-visual.html visual=visual title=area.title preview=visual.image %}
-            {% endif %}
-            <div class="research-contribution">
-              <strong>{{ area.contribution | escape }}</strong>
-              <p>{{ area.figure_text | escape }}</p>
+            <div class="research-track">
+              <strong class="research-row-title">{{ area.title | escape }}</strong>
+              {% if visual %}
+                {% include home-work-visual.html visual=visual title=area.title %}
+              {% endif %}
+            </div>
+            <div class="research-lineage">
+              <div class="research-contribution">
+                <strong>{{ area.contribution | escape }}</strong>
+                <p>{{ area.figure_text | escape }}</p>
+              </div>
+              <ol class="research-milestones" role="list" aria-label="Representative works in release order">
+                {% for milestone in area.milestones %}
+                  {% assign work = site.data.home_publications | where: 'id', milestone.work | first %}
+                  {% assign release = site.data.home_releases[milestone.work] %}
+                  <li class="research-milestone">
+                    <time datetime="{{ release.date }}">{{ release.date | slice: 0, 4 }}</time>
+                    <a href="#{{ work.catalog_id | default: work.id }}">{{ work.short_title | default: work.title | escape }}</a>
+                    <p>{{ milestone.detail | escape }}</p>
+                  </li>
+                {% endfor %}
+              </ol>
             </div>
           </li>
         {% endif %}
@@ -22,12 +42,15 @@
     </ul>
     <figcaption class="research-row research-goal" id="roadmap-humanoids">
       <span id="roadmap-focus" class="anchor-alias" aria-hidden="true"></span>
-      <h2 class="research-row-title" id="intro-title">{{ research.goal.title | escape }}</h2>
       {% if goal_visual %}
         {% include home-work-visual.html visual=goal_visual title="DPC real-world demonstration" %}
       {% endif %}
-      <div class="research-contribution">
-        <strong>{{ research.goal.contribution | escape }}</strong>
+      <div class="research-goal-copy">
+        <p class="research-goal-project">
+          <time datetime="{{ goal_release.date }}">{{ goal_release.date | slice: 0, 4 }}</time>
+          <a href="#{{ research.goal.work }}">{{ research.goal.contribution | escape }}</a>
+        </p>
+        <h2 id="intro-title">{{ research.goal.title | escape }}</h2>
         <p>{{ research.goal.detail | escape }}</p>
       </div>
     </figcaption>

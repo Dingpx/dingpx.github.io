@@ -7,6 +7,20 @@
       "contribution": "Kinematic motion priors",
       "figure_text": "Use 3D pose sequences to learn how the body and hands coordinate in the digital world.",
       "illustration": "whole-body-motion",
+      "milestones": [
+        {
+          "work": "trajectorycnn",
+          "detail": "Forecast future poses from skeletal joint trajectories."
+        },
+        {
+          "work": "attractor-guided",
+          "detail": "Use whole-body coordination to guide local joint predictions."
+        },
+        {
+          "work": "expressive-forecasting-of-3d-whole-body-human-motions",
+          "detail": "Predict body motion and hand gestures together."
+        }
+      ],
       "threads": [
         "motion"
       ]
@@ -18,6 +32,28 @@
       "contribution": "Perception-to-action policies",
       "figure_text": "Map vision and language to action sequences that fit each robot’s kinematics and control interface.",
       "illustration": "vla-adapter",
+      "milestones": [
+        {
+          "work": "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
+          "detail": "Generate action trajectories from coarse plans to fine details."
+        },
+        {
+          "work": "score-distribution-matching",
+          "detail": "Distill diffusion policies into single-step action generators."
+        },
+        {
+          "work": "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
+          "detail": "Chain movement and interaction phases for long tasks."
+        },
+        {
+          "work": "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
+          "detail": "Connect a compact vision-language backbone to an action head."
+        },
+        {
+          "work": "predictive-mind",
+          "detail": "Train visual features to anticipate the effects of actions."
+        }
+      ],
       "threads": [
         "grounding",
         "skills",
@@ -32,6 +68,24 @@
       "contribution": "Closed-loop execution",
       "figure_text": "Learn control for a moving base, with balance, changing contacts, and feedback tested on real hardware.",
       "illustration": "quar-vla-real",
+      "milestones": [
+        {
+          "work": "quar-vla-vision-language-action-model-for-quadruped-robots",
+          "detail": "Turn camera observations and language into behaviors on a real robot."
+        },
+        {
+          "work": "dblp-lyulzzdw24",
+          "detail": "Adapt legged locomotion online as dynamics change."
+        },
+        {
+          "work": "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
+          "detail": "Decode action chunks fast enough for the robot’s control loop."
+        },
+        {
+          "work": "more",
+          "detail": "Scale multi-skill learning with reinforcement fine-tuning."
+        }
+      ],
       "threads": [
         "quadrupeds"
       ]
@@ -52,6 +106,7 @@
     }
   ],
   "goal": {
+    "work": "project-dpc",
     "title": "Bipedal humanoid foundation model",
     "contribution": "DPC · Direct Perception Control",
     "detail": "These foundations inform a model that maps vision, language, and live robot state directly to joint and hand targets for real-world whole-body control.",
