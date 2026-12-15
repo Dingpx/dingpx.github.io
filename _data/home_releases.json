@@ -247,14 +247,6 @@
     "date": "2022-09",
     "url": "https://doi.org/10.1016/j.bspc.2022.103870"
   },
-  "uncertainty-human-motion": {
-    "date": "2021-07-08",
-    "url": "https://arxiv.org/abs/2107.03575v1"
-  },
-  "attractor-guided": {
-    "date": "2021-05-20",
-    "url": "https://arxiv.org/abs/2105.09711v1"
-  },
   "trajectorycnn": {
     "date": "2019-10-15",
     "url": "https://arxiv.org/abs/1910.06583v1"

@@ -5,8 +5,6 @@
     "question": "How do joints and hands move together?",
     "works": [
       "trajectorycnn",
-      "attractor-guided",
-      "uncertainty-human-motion",
       "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
       "expressive-forecasting-of-3d-whole-body-human-motions",
       "dhrnet"

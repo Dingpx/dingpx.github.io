@@ -18,7 +18,7 @@
           "focus": "Model coordination across joints",
           "connection": "Whole-body coordination helps predict the wrist. The same wrist position can still correspond to an open hand or a closed fist, so the next step was to model the fingers too.",
           "works": [
-            "attractor-guided"
+            "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination"
           ]
         },
         {

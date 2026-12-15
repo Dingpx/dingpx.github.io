@@ -1884,44 +1884,6 @@
     "timeline_date": "2022-09"
   },
   {
-    "id": "uncertainty-human-motion",
-    "venue": "arXiv",
-    "year": 2021,
-    "title": "Uncertainty-aware Human Motion Prediction",
-    "authors_html": "<u>Pengxiang Ding</u>, Jianqin Yin",
-    "selected": false,
-    "theme": "motion",
-    "links": [
-      {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2107.03575"
-      }
-    ],
-    "short_title": "Uncertainty-Aware Motion",
-    "summary": "UA-HMP predicts future joint positions along with Gaussian uncertainty estimates. It uses the uncertainty estimates during training to reduce the influence of noisy examples.",
-    "role": "First author",
-    "timeline_date": "2021-07"
-  },
-  {
-    "id": "attractor-guided",
-    "venue": "arXiv",
-    "year": 2021,
-    "title": "An Attractor-Guided Neural Networks for Skeleton-Based Human Motion Prediction",
-    "authors_html": "<u>Pengxiang Ding</u>, Junying Wang, Jianqin Yin",
-    "selected": false,
-    "theme": "motion",
-    "links": [
-      {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2105.09711"
-      }
-    ],
-    "short_title": "Attractor-Guided Motion",
-    "summary": "A learned balance attractor connects the joints of a human skeleton to model whole-body coordination. The predictor combines this global signal with local joint dynamics to forecast human motion.",
-    "role": "First author",
-    "timeline_date": "2021-05"
-  },
-  {
     "id": "trajectorycnn",
     "venue": "TCSVT",
     "year": 2021,
