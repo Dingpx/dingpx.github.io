@@ -42,7 +42,7 @@
       "title": "Foundation model design",
       "theme": "model",
       "illustration": "predictive-mind",
-      "arc": "Faster actions, longer tasks and predictive policies",
+      "arc": "Long-VLA pioneered end-to-end VLAs for long-horizon tasks. VLA-Adapter passed 2,000 GitHub stars.",
       "stages": [
         {
           "focus": "Diffusion-style refinement with autoregression",
@@ -53,8 +53,8 @@
           ]
         },
         {
-          "focus": "Longer tasks and smaller policies",
-          "connection": "A policy can complete the first few steps and still lose track of the task. Predicting what each action will change gives it another signal to learn from.",
+          "focus": "The first end-to-end VLA built for long-horizon tasks",
+          "connection": "Which visual cues matter for the next action? Long-VLA selects the camera view for each phase of a skill. VLA-Adapter learns which features of a small vision-language model to use for control.",
           "works": [
             "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
             "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model"

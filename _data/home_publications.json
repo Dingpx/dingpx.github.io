@@ -279,6 +279,10 @@
         "url": "https://github.com/OpenHelix-Team/VLA-Adapter"
       },
       {
+        "label": "star history",
+        "url": "https://www.star-history.com/?type=date&repos=OpenHelix-Team%2FVLA-Adapter"
+      },
+      {
         "label": "checkpoints",
         "url": "https://huggingface.co/VLA-Adapter"
       },
@@ -289,13 +293,14 @@
     ],
     "theme": "efficiency",
     "short_title": "VLA-Adapter",
-    "summary": "VLA-Adapter lets an action policy select useful features from a compact vision-language model through Bridge Attention. This made it possible to train a robot policy with a 0.5B-parameter backbone without first pretraining it on a large robot dataset.",
+    "summary": "By March 2026, VLA-Adapter had joined OpenVLA, openpi and NVIDIA’s Isaac GR00T in passing 2,000 GitHub stars. Bridge Attention lets our policy use a 0.5B vision-language backbone without pretraining on robot data. On LIBERO, it achieved 97.3% average success with 219.2 Hz action throughput. OpenVLA-OFT used a 7B backbone and achieved 97.1% at 71.4 Hz.",
     "role": "Co-first author",
     "timeline_date": "2026-01",
-    "impact": "enabled control with a 0.5B backbone and no pretraining on robot data.",
+    "impact_heading": "China’s first lightweight VLA to pass 2,000 GitHub stars",
+    "impact": "matched a 7B model on LIBERO with a 0.5B backbone and 3× the throughput.",
     "evidence": {
       "label": "Figure 1",
-      "url": "https://arxiv.org/pdf/2509.09372#page=2"
+      "url": "https://arxiv.org/pdf/2509.09372#page=1"
     }
   },
   {
@@ -926,13 +931,13 @@
     ],
     "theme": "motion",
     "short_title": "Long-VLA",
-    "summary": "A robot needs different visual cues as it approaches an object and as it makes contact. Long-VLA separates these phases within each skill. We introduced L-CALVIN to test whether a policy can sustain progress through ten consecutive tasks, twice the original sequence length.",
+    "summary": "Long-VLA is the first end-to-end VLA designed specifically for long-horizon robot manipulation. A single policy learns to use a wide view to approach an object and a gripper camera for precise contact. We doubled the length of CALVIN sequences from five tasks to ten. On the D → D split of L-CALVIN, Long-VLA completed all ten tasks in 20% of trials, compared with 4% for GR-1 and 3% for RoboVLMs.",
     "role": "Project lead",
     "timeline_date": "2025-09",
-    "impact": "extended CALVIN from five to ten consecutive tasks.",
+    "impact": "completed all 10 tasks on L‑CALVIN 5× as often as GR‑1 (20% vs. 4%).",
     "evidence": {
-      "label": "L-CALVIN protocol",
-      "url": "https://arxiv.org/pdf/2508.19958#page=14"
+      "label": "Table 2",
+      "url": "https://arxiv.org/pdf/2508.19958#page=7"
     }
   },
   {

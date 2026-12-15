@@ -45,6 +45,9 @@
                   <div class="stage-papers">
                     {% for key in stage.works %}
                       {% assign work = site.data.home_publications | where: 'id', key | first %}
+                      {% if work.impact_heading %}
+                        <strong class="stage-focus">{{ work.impact_heading | escape }}</strong>
+                      {% endif %}
                       <p class="stage-result">
                         <a class="milestone-work" href="#{{ work.catalog_id | default: work.id }}"><span>{{ work.short_title | default: work.title | escape }}</span></a>
                         {{ work.impact | escape }}
