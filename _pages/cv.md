@@ -11,10 +11,18 @@ redirect_from:
 
 ### Education
 
-* Joint Doctor of Philosophy Student (Joint Ph.D. Student) - Computer Science (2019-)
-  * Westlake University & Zhejiang University, China
-* Bachelors of Engineering (B.Eng) - Software Engineering (2015-2019)
-  * Wuhan University, China
+{% assign degrees = site.data.home_experience.timeline | where: "type", "education" | reverse %}
+<ul>
+{% for degree in degrees %}
+  <li>
+    {{ degree.role | escape }}{% if degree.group %} · {{ degree.group | escape }}{% endif %}{% if degree.date %} ({{ degree.date }}{% if degree.end %}–{{ degree.end }}{% endif %}){% endif %}<br>
+    {% for key in degree.organizations %}
+      {% assign school = site.data.home_experience.organizations[key] %}
+      {% unless forloop.first %} &amp; {% endunless %}<a href="{{ school.url }}">{{ school.name | escape }}</a>
+    {% endfor %}
+  </li>
+{% endfor %}
+</ul>
 
 ### Awards & Honors
 
