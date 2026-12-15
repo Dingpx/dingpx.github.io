@@ -322,12 +322,19 @@ h1, h2, h3, strong { color: var(--ink); }
 }
 .stage-papers {
   padding-right: clamp(12px, 1.6vw, 20px);
+}
+.stage-result {
   font-size: 13px;
   line-height: 1.48;
   color: var(--text);
   text-wrap: pretty;
 }
 .research-milestone:last-child :is(.stage-papers, .stage-focus) { padding-right: 0; }
+.stage-papers .stage-focus {
+  display: block;
+  padding-right: 0;
+  margin: 10px 0 5px;
+}
 .stage-result + .stage-result { margin-top: 5px; }
 .milestone-work, .milestone-close, .track-toggle {
   margin: 0;
