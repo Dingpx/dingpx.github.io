@@ -93,7 +93,6 @@
   },
   {
     "id": "transfer",
-    "anchor": "research-area-humanoids",
     "title": "Humanoid whole-body control and evaluation",
     "question": "Which parts of a demonstration survive a change of embodiment?",
     "works": [

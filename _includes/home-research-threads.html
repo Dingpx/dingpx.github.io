@@ -1,4 +1,6 @@
-{% assign projects = site.data.home_projects | where: 'id', 'project-dpc' %}
+{% assign research = site.data.home_research %}
+{% assign catalog_areas = research.areas | push: research.goal.catalog %}
+{% assign projects = site.data.home_projects | where: 'id', research.goal.work %}
 {% assign thread_works = site.data.home_publications | concat: projects %}
 {% assign threads = site.data.home_research_threads %}
 {% assign work_count = 0 %}
@@ -19,7 +21,7 @@
     <a href="#all-publications" class="archive-jump" hidden>Full archive ({{ thread_works.size }}) <span aria-hidden="true">↓</span></a>
   </div>
   <div class="roadmap-catalog">
-    {% for area in site.data.home_research.areas %}
+    {% for area in catalog_areas %}
       {% assign area_count = 0 %}
       {% for id in area.threads %}
         {% assign thread = threads | where: 'id', id | first %}
@@ -27,8 +29,14 @@
       {% endfor %}
       <details class="roadmap-thread theme-{{ area.theme }}" id="research-area-{{ area.id }}">
         <summary>
-          <span class="track-index" aria-hidden="true">0{{ forloop.index }}</span>
-          <strong class="roadmap-thread-title">{{ area.title | escape }}</strong>
+          {% if area.stages %}
+            <span class="track-index" aria-hidden="true">0{{ forloop.index }}</span>
+          {% else %}
+            <span class="catalog-goal-mark" aria-hidden="true">
+              {% for track in research.areas %}<span class="theme-{{ track.theme }}"></span>{% endfor %}
+            </span>
+          {% endif %}
+          <strong class="roadmap-thread-title"{% if area.threads.size == 1 %} id="research-topic-{{ area.threads.first }}"{% endif %}>{{ area.title | escape }}</strong>
           <span class="roadmap-thread-meta"><span data-thread-count>{{ area_count }} works</span> <span class="disclosure" aria-hidden="true"></span></span>
         </summary>
         {% if area.threads.size == 1 %}
