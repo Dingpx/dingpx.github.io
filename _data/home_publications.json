@@ -126,6 +126,10 @@
         "url": "https://huggingface.co/datasets/minnielin/libero_trajid_rlds"
       },
       {
+        "label": "supplement",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Lin_HiF-VLA_Hindsight_Insight_CVPR_2026_supplemental.pdf"
+      },
+      {
         "label": "proceedings",
         "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lin_HiF-VLA_Hindsight_Insight_and_Foresight_through_Motion_Representation_for_Vision-Language-Action_CVPR_2026_paper.html"
       }
@@ -151,6 +155,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.13452"
+      },
+      {
+        "label": "supplement",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Wang_CUBic_Coordinated_Unified_CVPR_2026_supplemental.pdf"
       },
       {
         "label": "proceedings",
@@ -272,6 +280,10 @@
       {
         "label": "checkpoints",
         "url": "https://huggingface.co/VLA-Adapter"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38931"
       }
     ],
     "theme": "efficiency",
@@ -330,6 +342,10 @@
       {
         "label": "OpenReview",
         "url": "https://openreview.net/forum?id=35LVVvPRaE"
+      },
+      {
+        "label": "conference",
+        "url": "https://icml.cc/virtual/2026/poster/66506"
       }
     ],
     "theme": "motion",
@@ -933,6 +949,10 @@
         "url": "https://huggingface.co/zhefeigong/carp"
       },
       {
+        "label": "supplement",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/supplemental/Gong_CARP_Visuomotor_Policy_ICCV_2025_supplemental.pdf"
+      },
+      {
         "label": "proceedings",
         "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Gong_CARP_Visuomotor_Policy_Learning_via_Coarse-to-Fine_Autoregressive_Prediction_ICCV_2025_paper.html"
       },
@@ -1509,6 +1529,10 @@
       {
         "label": "checkpoints",
         "url": "https://huggingface.co/han1997/cobra"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33131"
       }
     ],
     "short_title": "Cobra",
@@ -1801,6 +1825,10 @@
       {
         "label": "DBLP",
         "url": "https://dblp.org/rec/conf/rss/LyuLZZDW24"
+      },
+      {
+        "label": "conference",
+        "url": "https://roboticsconference.org/2024/program/papers/60/"
       }
     ],
     "short_title": "RL2AC",
