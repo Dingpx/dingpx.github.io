@@ -1,0 +1,119 @@
+organizations:
+  bupt:
+    name: Beijing University of Posts and Telecommunications
+    url: https://www.bupt.edu.cn/
+    logo: /bupt_logo.png
+  sensetime:
+    name: SenseTime
+    zh: 商汤科技
+    url: https://www.sensetime.com/
+    logo: /sensetime.png
+  redbook:
+    name: Xiaohongshu
+    zh: 小红书
+    url: https://www.xiaohongshu.com/
+    logo: /images/experience/xiaohongshu.jpg
+  zju:
+    name: Zhejiang University
+    url: https://www.zju.edu.cn/
+    logo: /images/experience/zju.png
+  westlake:
+    name: Westlake University
+    url: https://www.westlake.edu.cn/
+    logo: /images/experience/westlake.png
+  damo:
+    name: Alibaba DAMO Academy
+    zh: 阿里巴巴达摩院
+    url: https://damo.alibaba.com/
+    logo: /images/experience/damo.png
+  robbyant:
+    name: Ant Group · Robbyant
+    zh: 蚂蚁灵波
+    url: https://www.robbyant.com/
+    logo: /images/experience/robbyant.png
+  xiaomi:
+    name: Xiaomi
+    zh: 小米
+    url: https://www.mi.com/
+    logo: /images/experience/xiaomi.svg
+  symbiosis:
+    name: Symbiosis Robotics
+    zh: 共生知行
+    url: https://symbiosis-robotics.com/
+    logo: /images/experience/symbiosis.png
+
+# Completed degrees appear at graduation. Other entries appear when they began.
+timeline:
+  - type: education
+    organizations: [bupt]
+    date: "2019"
+    role: Bachelor’s degree
+
+  - type: internship
+    organizations: [sensetime]
+    date: "2021-09"
+    end: "2022-03"
+    context: During my master’s
+    role: Research Intern
+    group: Smart City Group
+    advisor: Dongliang Wang
+    advisor_url: https://scholar.google.com/citations?user=gurERzcAAAAJ
+
+  - type: education
+    organizations: [bupt]
+    date: "2022"
+    role: M.Sc.
+    group: School of Artificial Intelligence
+    advisor: Jianqin Yin
+    advisor_url: https://teacher.bupt.edu.cn/yinjianqin/zh_CN/index.htm
+
+  - type: internship
+    organizations: [redbook]
+    date: "2022-09"
+    end: "2023-03"
+    context: After my master’s
+    role: Research Intern
+    group: Intelligent Creation Group
+    advisor: Haofan Wang
+    advisor_url: https://scholar.google.com/citations?user=EaMsuB0AAAAJ
+
+  - type: education
+    organizations: [zju, westlake]
+    date: "2023"
+    end: present
+    role: Joint Ph.D. student
+    group: Machine Intelligence Laboratory
+    group_url: https://milab.westlake.edu.cn/
+    advisor: Donglin Wang
+    advisor_url: https://en.westlake.edu.cn/about/faculty/201912/t20191206_2513.shtml
+
+  - type: internship
+    organizations: [damo]
+    date: "2025-01"
+    end: "2025-06"
+    role: Research Intern
+    group: Machine Intelligence Laboratory
+    advisor: Xin Li
+    advisor_url: https://scholar.google.com/citations?user=syD9lxQAAAAJ&hl=zh-CN
+
+  - type: internship
+    organizations: [robbyant]
+    date: "2025-10"
+    end: "2026-02"
+    role: Intern
+    advisor: Ran Cheng
+    advisor_url: https://rancheng.github.io/
+
+  - type: internship
+    organizations: [xiaomi]
+    date: "2026-03"
+    end: "2026-06"
+    role: Intern
+    advisor: Tao Kong
+    advisor_url: https://www.taokong.org/
+
+  - type: founder
+    organizations: [symbiosis]
+    date: "2026-06"
+    end: present
+    role: Founder & CEO
