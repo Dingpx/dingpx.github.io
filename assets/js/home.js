@@ -79,7 +79,7 @@
         context.className = 'milestone-connection';
         context.textContent = button.closest('.research-milestone').dataset.connection;
         const parts = details.querySelectorAll('h4, .publication-summary, .work-links');
-        copy.replaceChildren(context, ...Array.from(parts, part => part.cloneNode(true)));
+        copy.replaceChildren(...Array.from(parts, part => part.cloneNode(true)), context);
         panel.hidden = false;
       });
     }

@@ -17,7 +17,12 @@
   </div>
   <div class="archive-paper-copy">
     <h4>{{ paper.title | escape }}</h4>
-    {% if summary %}<p class="publication-summary">{{ summary | escape }}</p>{% endif %}
+    {% if summary %}
+    <p class="publication-summary">
+      {{ summary | escape }}
+      {% if paper.evidence %}<a class="paper-evidence" href="{{ paper.evidence.url | escape }}">{{ paper.evidence.label | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
+    </p>
+    {% endif %}
     {% if paper.authors_html %}<p class="publication-authors">{{ paper.authors_html }}</p>{% endif %}
     {% include home-work-links.html work=paper %}
   </div>

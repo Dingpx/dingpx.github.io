@@ -34,16 +34,21 @@
             <ol class="research-milestones" role="list" aria-label="Research progression by first public release">
               {% for stage in area.stages %}
                 {% assign first_in_stage = stage.works.first %}
+                {% assign last_in_stage = stage.works.last %}
                 {% assign year = site.data.home_releases[first_in_stage].date | slice: 0, 4 %}
+                {% assign end_year = site.data.home_releases[last_in_stage].date | slice: 0, 4 %}
                 <li class="research-milestone" data-connection="{{ stage.connection | escape }}">
-                  <time datetime="{{ year }}" title="First public release">{{ year }}</time>
+                  <span class="stage-period" title="First public release">
+                    <span><time datetime="{{ year }}">{{ year }}</time>{% if end_year != year %}–<time datetime="{{ end_year }}">{{ end_year | slice: -2, 2 }}</time>{% endif %}</span>
+                  </span>
                   <strong class="stage-focus">{{ stage.focus | escape }}</strong>
                   <div class="stage-papers">
                     {% for key in stage.works %}
                       {% assign work = site.data.home_publications | where: 'id', key | first %}
-                      <a class="milestone-work" href="#{{ work.catalog_id | default: work.id }}">
-                        <span>{{ work.short_title | default: work.title | escape }}</span>
-                      </a>
+                      <p class="stage-result">
+                        <a class="milestone-work" href="#{{ work.catalog_id | default: work.id }}"><span>{{ work.short_title | default: work.title | escape }}</span></a>
+                        {{ work.impact | escape }}
+                      </p>
                     {% endfor %}
                   </div>
                 </li>
