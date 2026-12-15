@@ -1,0 +1,27 @@
+{% assign update = include.item %}
+{% unless update.body_html %}
+  {% assign accepted = site.data.home_publications | where: 'year', update.year | where: 'venue', update.venue %}
+{% endunless %}
+{% if update.body_html or accepted.size > 0 %}
+<li>
+  <time datetime="{{ update.date | default: update.year }}">{{ update.date_label | default: update.year }}</time>
+  <div class="news-event">
+    <strong>{{ update.venue | escape }}</strong>
+    {% unless update.body_html %}
+      <span>{{ accepted.size }} {% if accepted.size == 1 %}paper{% else %}papers{% endif %} accepted</span>
+    {% endunless %}
+  </div>
+  {% if update.body_html %}
+    <div class="news-body">{{ update.body_html }}</div>
+  {% else %}
+    <ul class="news-titles">
+      {% for entry in accepted %}
+      <li>
+        <a href="#{{ entry.catalog_id | default: entry.id | escape }}">{{ entry.title | escape }}</a>
+        {% if entry.catalog_note %}<span class="news-note">{{ entry.catalog_note | escape }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</li>
+{% endif %}

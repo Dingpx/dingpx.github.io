@@ -33,6 +33,18 @@
       {
         "label": "paper",
         "url": "https://arxiv.org/abs/2611.36815"
+      },
+      {
+        "label": "project",
+        "url": "https://sage3d-vla.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/SAGE-3D"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/anxuan10/SAGE-3D_Libero_finetuned_checkpoints"
       }
     ],
     "theme": "spatial",
@@ -54,16 +66,25 @@
         "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6779.pdf"
       },
       {
-        "label": "conference",
-        "url": "https://eccv.ecva.net/virtual/2026/poster/4634"
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2506.13725"
       },
       {
         "label": "project",
         "url": "https://irpn-eai.github.io/CEED-VLA/"
       },
       {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2506.13725"
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/CEED-VLA",
+        "scope": "OpenVLA inference"
+      },
+      {
+        "label": "OpenVLA checkpoint",
+        "url": "https://huggingface.co/chenpyyy/openvla-ac"
+      },
+      {
+        "label": "conference",
+        "url": "https://eccv.ecva.net/virtual/2026/poster/4634"
       }
     ],
     "theme": "efficiency",
@@ -85,6 +106,10 @@
         "url": "https://openreview.net/forum?id=emmEaXXDxV"
       },
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2512.09928"
+      },
+      {
         "label": "project",
         "url": "https://hifvla.github.io/"
       },
@@ -93,8 +118,16 @@
         "url": "https://github.com/OpenHelix-Team/HiF-VLA"
       },
       {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2512.09928"
+        "label": "checkpoints",
+        "url": "https://github.com/OpenHelix-Team/HiF-VLA#-inference"
+      },
+      {
+        "label": "dataset",
+        "url": "https://huggingface.co/datasets/minnielin/libero_trajid_rlds"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lin_HiF-VLA_Hindsight_Insight_and_Foresight_through_Motion_Representation_for_Vision-Language-Action_CVPR_2026_paper.html"
       }
     ],
     "theme": "motion",
@@ -118,6 +151,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.13452"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CUBic_Coordinated_Unified_Bimanual_Perception_and_Control_Framework_CVPR_2026_paper.html"
       }
     ],
     "theme": "embodiment",
@@ -139,6 +176,10 @@
         "url": "https://openreview.net/forum?id=UvQOcw2oCD"
       },
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2511.01718"
+      },
+      {
         "label": "project",
         "url": "https://irpn-eai.github.io/UD-VLA.github.io/"
       },
@@ -147,8 +188,8 @@
         "url": "https://github.com/OpenHelix-Team/Unified-Diffusion-VLA"
       },
       {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2511.01718"
+        "label": "CALVIN checkpoint",
+        "url": "https://huggingface.co/chenpyyy/UD-VLA_CALVIN_ABCD_D"
       },
       {
         "label": "DBLP",
@@ -174,6 +215,10 @@
         "url": "https://openreview.net/forum?id=tcrUFpNVno"
       },
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.11839"
+      },
+      {
         "label": "project",
         "url": "https://jiachengliu3.github.io/TrajBooster/"
       },
@@ -182,12 +227,16 @@
         "url": "https://github.com/OpenHelix-Team/OpenTrajBooster"
       },
       {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2509.11839"
-      },
-      {
         "label": "Teleoperation toolkit",
         "url": "https://github.com/jiachengliu3/OpenWBC"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/l2aggle/PPTmodel4UnitreeG1"
+      },
+      {
+        "label": "dataset",
+        "url": "https://huggingface.co/datasets/l2aggle/Agibot2UnitreeG1Retarget"
       }
     ],
     "theme": "embodiment",
@@ -209,6 +258,10 @@
         "url": "https://openreview.net/forum?id=VLg5oCyB24"
       },
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.09372"
+      },
+      {
         "label": "project",
         "url": "https://vla-adapter.github.io/"
       },
@@ -217,8 +270,8 @@
         "url": "https://github.com/OpenHelix-Team/VLA-Adapter"
       },
       {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2509.09372"
+        "label": "checkpoints",
+        "url": "https://huggingface.co/VLA-Adapter"
       }
     ],
     "theme": "efficiency",
@@ -240,12 +293,21 @@
         "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6807.pdf"
       },
       {
-        "label": "conference",
-        "url": "https://eccv.ecva.net/virtual/2026/poster/4640"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2603.25661"
+      },
+      {
+        "label": "project",
+        "url": "https://chris1220313648.github.io/Fast-dVLA/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/IRPN-EAI/Fast-dVLA",
+        "scope": "Dream-VLA and DD-OpenVLA"
+      },
+      {
+        "label": "conference",
+        "url": "https://eccv.ecva.net/virtual/2026/poster/4640"
       }
     ],
     "theme": "efficiency",
@@ -290,6 +352,14 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2602.22663"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/LLaVA-VLA"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/chenpyyy/LLaVA-VLA"
       }
     ],
     "theme": "efficiency",
@@ -312,6 +382,18 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2509.12562"
+      },
+      {
+        "label": "project",
+        "url": "https://zhefeigong.github.io/korr-robot/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/ZhefeiGong/korr"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/zhefeigong/korr"
       }
     ],
     "theme": "motion",
@@ -332,7 +414,11 @@
         "url": "https://openreview.net/forum?id=euMVC1DO4k"
       },
       {
-        "label": "webpage",
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.12276"
+      },
+      {
+        "label": "project",
         "url": "https://spatial-forcing.github.io/"
       },
       {
@@ -340,8 +426,8 @@
         "url": "https://github.com/OpenHelix-Team/Spatial-Forcing"
       },
       {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2510.12276"
+        "label": "checkpoints",
+        "url": "https://huggingface.co/collections/haofuly/spatial-forcing"
       }
     ],
     "theme": "spatial",
@@ -362,12 +448,24 @@
         "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38921"
       },
       {
-        "label": "interview (中文)",
-        "url": "https://finance.sina.com.cn/stock/t/2026-02-15/doc-inhmwwmk1072665.shtml"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2508.10333"
+      },
+      {
+        "label": "project",
+        "url": "https://zionchow.github.io/ReconVLA/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/ReconVLA"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/zzyzyzy/ReconVLA"
+      },
+      {
+        "label": "interview (中文)",
+        "url": "https://finance.sina.com.cn/stock/t/2026-02-15/doc-inhmwwmk1072665.shtml"
       }
     ],
     "theme": "spatial",
@@ -391,6 +489,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2411.17686"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/kawhiiiileo/FiCoCo"
       }
     ],
     "theme": "efficiency",
@@ -413,12 +515,17 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2504.14137"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/TemenosMistral/TGAF"
       }
     ],
     "theme": "related",
     "short_title": "Target Label Conditioning",
     "summary": "This study examines how the representation of target classes affects the transfer of adversarial examples between image classifiers.",
-    "timeline_date": "2026-01"
+    "timeline_date": "2026-01",
+    "catalog_note": "Oral"
   },
   {
     "id": "continuous-action",
@@ -432,6 +539,14 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2612.14443"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Wang-qishen/DSAL"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/shmooWang/DSAL"
       }
     ],
     "short_title": "Continuous Action Learning",
@@ -458,6 +573,26 @@
       {
         "label": "code",
         "url": "https://github.com/Symbiosis-Robotics/HUMANO"
+      },
+      {
+        "label": "leaderboard",
+        "url": "https://symbiosis-robotics.github.io/HUMANO/benchmark.html"
+      },
+      {
+        "label": "Hugging Face data",
+        "url": "https://huggingface.co/datasets/Symbiosis-Robotics/HUMANO"
+      },
+      {
+        "label": "ModelScope data",
+        "url": "https://www.modelscope.cn/datasets/SymbiosisRobotics/HUMANO"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/Symbiosis-Robotics/HUMANO-models"
+      },
+      {
+        "label": "HUMANO-Plus data",
+        "url": "https://huggingface.co/datasets/Symbiosis-Robotics/HUMANO/tree/main/plus"
       }
     ],
     "short_title": "HUMANO",
@@ -477,6 +612,18 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2611.09672"
+      },
+      {
+        "label": "project",
+        "url": "https://wang-qishen.github.io/odeaction-website/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/ODEAction"
+      },
+      {
+        "label": "video",
+        "url": "https://wang-qishen.github.io/odeaction-website/video/"
       }
     ],
     "short_title": "ODEAction",
@@ -495,6 +642,14 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2610.34186"
+      },
+      {
+        "label": "project",
+        "url": "https://yliu-cs.github.io/HuGe/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/yliu-cs/HuGe"
       }
     ],
     "short_title": "HuGe",
@@ -513,6 +668,14 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2610.07969"
+      },
+      {
+        "label": "project",
+        "url": "https://embodiedsmith.github.io/"
+      },
+      {
+        "label": "project repository",
+        "url": "https://github.com/EmbodiedSmith/embodiedsmith-project"
       }
     ],
     "short_title": "EmbodiedSmith",
@@ -531,6 +694,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2608.09892"
+      },
+      {
+        "label": "project",
+        "url": "https://xpolicylab.github.io/"
       },
       {
         "label": "code",
@@ -556,8 +723,24 @@
         "url": "https://arxiv.org/abs/2606.03784"
       },
       {
+        "label": "project",
+        "url": "https://taoshuaiz.github.io/ERVLA/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Oscar-Yang11/ERVLA"
+      },
+      {
         "label": "slides",
         "url": "https://neurips.cc/media/neurips-2026/Slides/156114.pdf"
+      },
+      {
+        "label": "models and data",
+        "url": "https://huggingface.co/ERVLA"
+      },
+      {
+        "label": "conference",
+        "url": "https://neurips.cc/virtual/2026/loc/sydney/poster/156114"
       }
     ],
     "short_title": "Revisiting Embodied Chain-of-Thought",
@@ -577,6 +760,22 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.10921"
+      },
+      {
+        "label": "project",
+        "url": "https://robomemarena.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/RoboMemArena"
+      },
+      {
+        "label": "dataset",
+        "url": "https://huggingface.co/datasets/RoboMemArenaBenchmark/RoboMemArena"
+      },
+      {
+        "label": "leaderboard",
+        "url": "https://robomemarena.github.io/leaderboard.html"
       }
     ],
     "short_title": "RoboMemArena",
@@ -595,6 +794,18 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.10903"
+      },
+      {
+        "label": "project",
+        "url": "https://capvector.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/CapVector"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/haofuly/capvector_models_collection"
       }
     ],
     "short_title": "CapVector",
@@ -615,13 +826,26 @@
         "url": "https://arxiv.org/abs/2603.25406"
       },
       {
+        "label": "project",
+        "url": "https://yliu-cs.github.io/MMaDA-VLA/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/yliu-cs/MMaDA-VLA"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/yliu-cs/MMaDA-VLA"
+      },
+      {
         "label": "DOI",
         "url": "https://doi.org/10.1145/3767308.3836069"
       }
     ],
     "short_title": "MMaDA-VLA",
     "summary": "MMaDA-VLA encodes future goal images and robot commands as discrete tokens. A shared diffusion model denoises the two streams together to produce an action chunk conditioned on the task.",
-    "timeline_date": "2026-11"
+    "timeline_date": "2026-11",
+    "catalog_note": "Oral"
   },
   {
     "id": "vampo",
@@ -635,6 +859,22 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2603.19370"
+      },
+      {
+        "label": "project",
+        "url": "https://vampo-robot.github.io/VAMPO/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/VAMPO"
+      },
+      {
+        "label": "policy checkpoint",
+        "url": "https://huggingface.co/williammmgezju/VAMPO_policy"
+      },
+      {
+        "label": "video checkpoint",
+        "url": "https://huggingface.co/williammmgezju/VAMPO_SVD"
       }
     ],
     "short_title": "VAMPO",
@@ -652,6 +892,14 @@
       {
         "label": "paper",
         "url": "https://arxiv.org/abs/2508.19958"
+      },
+      {
+        "label": "project",
+        "url": "https://long-vla.github.io/"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://proceedings.mlr.press/v305/fan25a.html"
       }
     ],
     "theme": "motion",
@@ -673,12 +921,20 @@
         "url": "https://arxiv.org/pdf/2412.06782"
       },
       {
-        "label": "webpage",
+        "label": "project",
         "url": "https://carp-robot.github.io/"
       },
       {
         "label": "code",
         "url": "https://github.com/ZhefeiGong/carp"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/zhefeigong/carp"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Gong_CARP_Visuomotor_Policy_Learning_via_Coarse-to-Fine_Autoregressive_Prediction_ICCV_2025_paper.html"
       },
       {
         "label": "article (中文)",
@@ -701,15 +957,23 @@
     "links": [
       {
         "label": "paper",
-        "url": "https://arxiv.org/pdf/2505.12448?"
+        "url": "https://arxiv.org/pdf/2505.12448"
       },
       {
-        "label": "webpage",
+        "label": "project",
         "url": "https://yliu-cs.github.io/SSR/"
       },
       {
         "label": "code",
         "url": "https://github.com/yliu-cs/SSR"
+      },
+      {
+        "label": "models and data",
+        "url": "https://huggingface.co/collections/yliu-cs/ssr"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b3732a13897c4cea145c3bdece80de64-Abstract-Conference.html"
       }
     ],
     "theme": "spatial",
@@ -773,12 +1037,16 @@
         "url": "https://arxiv.org/pdf/2502.02853"
       },
       {
-        "label": "webpage",
+        "label": "project",
         "url": "https://baishuanghao.github.io/BC-IB.github.io/"
       },
       {
         "label": "code",
         "url": "https://github.com/BaiShuanghao/BC-IB"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://proceedings.mlr.press/v267/bai25e.html"
       }
     ],
     "theme": "efficiency",
@@ -800,8 +1068,24 @@
         "url": "https://arxiv.org/abs/2412.15576"
       },
       {
-        "label": "webpage",
+        "label": "project",
         "url": "https://quart-online.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/yuan48/QUART-Online"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/Tong314/Quart-Online"
+      },
+      {
+        "label": "dataset",
+        "url": "https://huggingface.co/datasets/Tong314/QUARD"
+      },
+      {
+        "label": "processed data",
+        "url": "https://huggingface.co/datasets/Tong314/Quart-Online-preprocess"
       },
       {
         "label": "DBLP",
@@ -829,6 +1113,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2502.09268"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e538b85e58030aabb69945990b7f4139-Abstract-Conference.html"
       }
     ],
     "theme": "motion",
@@ -852,6 +1140,14 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2502.13508"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/whichwhichgone/VLAS"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/804a1a9de5787e3597b4bb64e1a48ec3-Abstract-Conference.html"
       }
     ],
     "theme": "spatial",
@@ -913,6 +1209,18 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2510.14902"
+      },
+      {
+        "label": "project",
+        "url": "https://vla-2.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/VLA-2"
+      },
+      {
+        "label": "LIBERO-ZERO",
+        "url": "https://github.com/zhangjiaxuan-Xuan/LIBERO_ZERO"
       }
     ],
     "short_title": "VLA²",
@@ -931,6 +1239,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2510.10903"
+      },
+      {
+        "label": "survey repository",
+        "url": "https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation"
       }
     ],
     "short_title": "Robot Manipulation Survey",
@@ -950,6 +1262,18 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2510.05827"
+      },
+      {
+        "label": "project",
+        "url": "https://zhanghr2001.github.io/VCoT-Grasp.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/zhanghr2001/VCoT-Grasp"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/zhanghr2001/VCoT-Grasp"
       }
     ],
     "short_title": "VCoT-Grasp",
@@ -968,6 +1292,14 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2510.00406"
+      },
+      {
+        "label": "project",
+        "url": "https://vla-rft.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/OpenHelix-Team/VLA-RFT"
       }
     ],
     "short_title": "VLA-RFT",
@@ -1006,8 +1338,16 @@
         "url": "https://arxiv.org/abs/2505.07395"
       },
       {
+        "label": "code",
+        "url": "https://github.com/COST-97/reinboT"
+      },
+      {
         "label": "DBLP",
         "url": "https://dblp.org/rec/conf/icml/ZhangZ0DLW25"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://proceedings.mlr.press/v267/zhang25dr.html"
       }
     ],
     "short_title": "ReinboT",
@@ -1034,6 +1374,14 @@
       {
         "label": "code",
         "url": "https://github.com/OpenHelix-Team/OpenHelix"
+      },
+      {
+        "label": "survey repository",
+        "url": "https://github.com/OpenHelix-robot/awesome-dual-system-vla/"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/OpenHelix/openhelix"
       }
     ],
     "short_title": "OpenHelix",
@@ -1053,6 +1401,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2503.21765"
+      },
+      {
+        "label": "survey repository",
+        "url": "https://github.com/minnie-lin/Awesome-Physics-Cognition-based-Video-Generation"
       }
     ],
     "short_title": "Physics in Video Generation",
@@ -1095,8 +1447,16 @@
         "url": "https://arxiv.org/abs/2502.12631"
       },
       {
+        "label": "code",
+        "url": "https://github.com/Sunmmyy/OTPR"
+      },
+      {
         "label": "DBLP",
         "url": "https://dblp.org/rec/conf/icml/SunD0W25"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://proceedings.mlr.press/v267/sun25c.html"
       }
     ],
     "short_title": "Diffusion Policy via Optimal Transport",
@@ -1115,6 +1475,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2501.11901"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/TemenosMistral/CWT"
       }
     ],
     "short_title": "Component-Wise Transformation",
@@ -1135,8 +1499,16 @@
         "url": "https://arxiv.org/abs/2403.14520"
       },
       {
+        "label": "project",
+        "url": "https://sites.google.com/view/cobravlm"
+      },
+      {
         "label": "code",
         "url": "https://github.com/OpenHelix-Team/cobra"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/han1997/cobra"
       }
     ],
     "short_title": "Cobra",
@@ -1157,6 +1529,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2506.10826v2"
+      },
+      {
+        "label": "project",
+        "url": "https://irpn-eai.github.io/RationalVLA/"
       }
     ],
     "timeline_date": "2025-06"
@@ -1174,8 +1550,24 @@
         "url": "https://arxiv.org/abs/2312.14457"
       },
       {
-        "label": "Project",
+        "label": "project",
         "url": "https://sites.google.com/view/quar-vla/quar-vla-eccv24"
+      },
+      {
+        "label": "QUART",
+        "url": "https://quart-robot.github.io/"
+      },
+      {
+        "label": "QUART-Online code",
+        "url": "https://github.com/yuan48/QUART-Online"
+      },
+      {
+        "label": "QUARD dataset",
+        "url": "https://huggingface.co/datasets/Tong314/QUARD"
+      },
+      {
+        "label": "dataset guide",
+        "url": "https://sites.google.com/view/quar-vla/quar-vla-eccv24/datasets"
       }
     ],
     "theme": "embodiment",
@@ -1199,13 +1591,26 @@
       {
         "label": "code",
         "url": "https://github.com/yliu-cs/pite"
+      },
+      {
+        "label": "PiTe-143k dataset",
+        "url": "https://yliu-cs.github.io/PiTe/"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://github.com/yliu-cs/PiTe#-checkpoint"
+      },
+      {
+        "label": "proceedings",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-72652-1_10"
       }
     ],
     "theme": "spatial",
     "short_title": "PiTe",
     "summary": "PiTe aligns video and language with pixel-level object trajectories, grounding phrases in where and when objects move. PiTe-143K provides the trajectory annotations used to train it.",
     "role": "Project lead",
-    "timeline_date": "2024-09"
+    "timeline_date": "2024-09",
+    "catalog_note": "Oral"
   },
   {
     "id": "expressive-forecasting-of-3d-whole-body-human-motions",
@@ -1222,6 +1627,10 @@
       {
         "label": "code",
         "url": "https://github.com/Dingpx/EAI"
+      },
+      {
+        "label": "dataset",
+        "url": "https://drive.google.com/drive/folders/1o5wfHCkCTwOJrXs8dhGoRFoE1y4q42CO?usp=drive_link"
       }
     ],
     "theme": "motion",
@@ -1242,6 +1651,18 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2412.09265"
+      },
+      {
+        "label": "project",
+        "url": "https://sdm-policy.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/BofangJia/SDM-Policy"
+      },
+      {
+        "label": "checkpoint guide",
+        "url": "https://github.com/BofangJia/SDM-Policy#-checkpoints"
       }
     ],
     "short_title": "Matched Distillation",
@@ -1262,6 +1683,14 @@
         "url": "https://arxiv.org/abs/2409.20081"
       },
       {
+        "label": "code",
+        "url": "https://github.com/Cuixxx/ProFD"
+      },
+      {
+        "label": "parsing labels",
+        "url": "https://drive.google.com/drive/folders/1IbCAbjj3XtV3_tFOsCuqBi79ZiDqNc1H?usp=sharing"
+      },
+      {
         "label": "DOI",
         "url": "https://doi.org/10.1145/3664647.3680958"
       }
@@ -1280,16 +1709,24 @@
     "theme": "related",
     "links": [
       {
+        "label": "paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950705124008979"
+      },
+      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2404.14025"
       },
       {
-        "label": "DBLP",
-        "url": "https://dblp.org/rec/journals/kbs/DangYLDSH24"
+        "label": "code",
+        "url": "https://github.com/YHDang/dhrnet-multi-pose-estimation"
       },
       {
-        "label": "paper",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0950705124008979"
+        "label": "checkpoints",
+        "url": "https://drive.google.com/drive/folders/1qK5VwJFHCqXYTZELWGXLX_xOUgLPsa-y?usp=drive_link"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/journals/kbs/DangYLDSH24"
       }
     ],
     "short_title": "DHRNet",
@@ -1312,6 +1749,10 @@
       {
         "label": "project",
         "url": "https://songwxuan.github.io/GeRM/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Songwxuan/GeRM"
       }
     ],
     "short_title": "GeRM",
@@ -1330,6 +1771,10 @@
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2302.10425"
+      },
+      {
+        "label": "GPL3D dataset",
+        "url": "https://github.com/chaoqi7/GPL3D"
       },
       {
         "label": "DOI",
@@ -1399,12 +1844,12 @@
     "theme": "related",
     "links": [
       {
-        "label": "DBLP",
-        "url": "https://dblp.org/rec/journals/bspc/WangLYD22"
-      },
-      {
         "label": "paper",
         "url": "https://doi.org/10.1016/j.bspc.2022.103870"
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/journals/bspc/WangLYD22"
       }
     ],
     "summary": "DC-net segments the left atrium in 3D MRI scans using a small set of labeled images and additional unlabeled scans. It trains the model to make consistent predictions under model and structural perturbations.",
@@ -1458,12 +1903,20 @@
     "theme": "motion",
     "links": [
       {
+        "label": "paper",
+        "url": "https://airlab.hku.hk/PaperPublications/35.pdf"
+      },
+      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/1910.06583"
       },
       {
-        "label": "paper",
-        "url": "https://airlab.hku.hk/PaperPublications/35.pdf"
+        "label": "code",
+        "url": "https://github.com/BUPT-COST-lab/TrajectoryCNN"
+      },
+      {
+        "label": "dataset guide",
+        "url": "https://github.com/BUPT-COST-lab/TrajectoryCNN#datasets"
       },
       {
         "label": "DBLP",
@@ -1516,6 +1969,14 @@
       {
         "label": "arXiv v1",
         "url": "https://arxiv.org/abs/2503.22655v1"
+      },
+      {
+        "label": "release notes",
+        "url": "https://github.com/Yu-xm/Modality_Gap_Theory#-news"
+      },
+      {
+        "label": "Unicorn dataset",
+        "url": "https://huggingface.co/datasets/Yu2020/Unicorn"
       }
     ],
     "short_title": "Unicorn",
