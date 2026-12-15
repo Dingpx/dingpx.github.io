@@ -76,7 +76,8 @@
         "grounding",
         "skills",
         "efficiency",
-        "post-training"
+        "post-training",
+        "evaluation"
       ]
     },
     {
@@ -114,21 +115,8 @@
         "contribution": "It uses body feedback to adjust joint and hand targets in real time."
       },
       "threads": [
-        "quadrupeds"
-      ]
-    },
-    {
-      "id": "humanoids",
-      "title": "Bipedal humanoids",
-      "threads": [
+        "quadrupeds",
         "transfer"
-      ]
-    },
-    {
-      "id": "evaluation",
-      "title": "Data, benchmarks, and reproducibility",
-      "threads": [
-        "evaluation"
       ]
     }
   ],

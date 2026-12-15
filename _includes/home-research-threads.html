@@ -25,8 +25,9 @@
         {% assign thread = threads | where: 'id', id | first %}
         {% assign area_count = area_count | plus: thread.works.size %}
       {% endfor %}
-      <details class="roadmap-thread" id="research-area-{{ area.id }}">
+      <details class="roadmap-thread theme-{{ area.theme }}" id="research-area-{{ area.id }}">
         <summary>
+          <span class="track-index" aria-hidden="true">0{{ forloop.index }}</span>
           <strong class="roadmap-thread-title">{{ area.title | escape }}</strong>
           <span class="roadmap-thread-meta"><span data-thread-count>{{ area_count }} works</span> <span class="disclosure" aria-hidden="true"></span></span>
         </summary>
@@ -36,7 +37,8 @@
           <div class="roadmap-subthreads">
           {% for id in area.threads %}
             {% assign topic = threads | where: 'id', id | first %}
-            <details class="roadmap-thread" id="research-topic-{{ topic.id }}">
+            {% assign topic_id = 'research-topic-' | append: topic.id %}
+            <details class="roadmap-thread" id="{{ topic.anchor | default: topic_id | escape }}">
               <summary>
                 <strong class="roadmap-thread-title">{{ topic.title | escape }}</strong>
                 <span class="roadmap-thread-meta"><span data-thread-count>{{ topic.works.size }} works</span> <span class="disclosure" aria-hidden="true"></span></span>
