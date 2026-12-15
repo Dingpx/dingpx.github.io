@@ -6,14 +6,14 @@
   <div class="news-panel">
     <ul class="news-list">
     {% for item in site.data.home_news limit: 4 %}
-      <li><time datetime="{{ item.date | default: item.year }}">{{ item.date_label | default: item.year }}</time><strong>{{ item.venue }}</strong><span>{{ item.body_html }}</span></li>
+      {% include home-news-item.html item=item %}
     {% endfor %}
     </ul>
     <details class="news-archive">
       <summary>Earlier updates<span class="disclosure" aria-hidden="true"></span></summary>
       <ul class="news-list">
       {% for item in site.data.home_news offset: 4 %}
-        <li><time datetime="{{ item.date | default: item.year }}">{{ item.date_label | default: item.year }}</time><strong>{{ item.venue }}</strong><span>{{ item.body_html }}</span></li>
+        {% include home-news-item.html item=item %}
       {% endfor %}
       </ul>
     </details>

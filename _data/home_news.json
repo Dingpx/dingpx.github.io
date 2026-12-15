@@ -8,62 +8,94 @@
   },
   {
     "year": 2026,
-    "venue": "NeurIPS",
-    "body_html": "1 paper accepted: <a href=\"#predictive-mind\">Endowing Your Vision-Language-Action Model with a Predictive Mind</a>."
+    "venue": "NeurIPS"
   },
   {
     "year": 2026,
-    "venue": "CoRL",
-    "body_html": "1 paper accepted: <a href=\"#sage-3d\">SAGE-3D</a>."
+    "venue": "CoRL"
   },
   {
     "year": 2026,
-    "venue": "ECCV",
-    "body_html": "2 papers accepted: <a href=\"#fast-dvla\">Fast-dVLA</a> and <a href=\"#efficient-decoding\">Towards More Efficient Decoding for Autoregressive Vision-language-action Models</a>."
+    "venue": "ECCV"
   },
   {
     "year": 2026,
-    "venue": "ICML",
-    "body_html": "1 paper accepted: <a href=\"#dyn-vpp\">Dyn-VPP</a>."
+    "venue": "ACM MM"
   },
   {
     "year": 2026,
-    "venue": "CVPR",
-    "body_html": "2 papers accepted."
+    "venue": "IROS"
   },
   {
     "year": 2026,
-    "venue": "ICRA",
-    "body_html": "3 papers accepted."
+    "venue": "ICML"
   },
   {
     "year": 2026,
-    "venue": "ICLR",
-    "body_html": "2 papers accepted."
+    "venue": "CVPR"
   },
   {
     "year": 2026,
-    "venue": "AAAI",
-    "body_html": "4 papers accepted."
+    "venue": "ICRA"
+  },
+  {
+    "year": 2026,
+    "venue": "ICLR"
+  },
+  {
+    "year": 2026,
+    "venue": "AAAI"
   },
   {
     "year": 2025,
-    "venue": "NeurIPS",
-    "body_html": "1 paper accepted."
+    "venue": "NeurIPS"
   },
   {
     "year": 2025,
-    "venue": "CoRL",
-    "body_html": "1 paper accepted."
+    "venue": "CoRL"
   },
   {
     "year": 2025,
-    "venue": "ICCV",
-    "body_html": "1 paper accepted."
+    "venue": "ICCV"
   },
   {
     "year": 2025,
-    "venue": "ICML",
-    "body_html": "3 papers accepted."
+    "venue": "IROS"
+  },
+  {
+    "year": 2025,
+    "venue": "ICML"
+  },
+  {
+    "year": 2025,
+    "venue": "ICRA"
+  },
+  {
+    "year": 2025,
+    "venue": "ICLR"
+  },
+  {
+    "year": 2025,
+    "venue": "AAAI"
+  },
+  {
+    "year": 2024,
+    "venue": "ACM MM"
+  },
+  {
+    "year": 2024,
+    "venue": "IROS"
+  },
+  {
+    "year": 2024,
+    "venue": "ECCV"
+  },
+  {
+    "year": 2024,
+    "venue": "RSS"
+  },
+  {
+    "year": 2024,
+    "venue": "AAAI"
   }
 ]

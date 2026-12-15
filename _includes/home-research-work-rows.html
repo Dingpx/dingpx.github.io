@@ -2,7 +2,6 @@
   {% for key in include.thread.works %}
     {% assign work = include.works | where: 'id', key | first %}
     {% assign release = site.data.home_releases[key] %}
-    {% assign paper_link = work.links | where: 'label', 'paper' | first %}
     <li class="roadmap-work-row" data-research-work="{{ key }}">
       {% for anchor in site.data.home_research.work_anchors[key] %}
         <span id="{{ anchor }}" class="anchor-alias" aria-hidden="true"></span>
@@ -14,7 +13,7 @@
       <div>
         <a class="roadmap-work-title" href="#{{ work.catalog_id | default: work.id }}">{{ work.short_title | default: work.title | escape }}</a>
         <p>{{ work.summary | escape }}</p>
-        <a class="roadmap-work-source" href="{{ paper_link.url | default: release.url | escape }}">{% if work.type == 'project' %}Project report{% else %}Paper{% endif %} <span aria-hidden="true">↗</span></a>
+        {% include home-work-links.html work=work %}
       </div>
     </li>
   {% endfor %}
