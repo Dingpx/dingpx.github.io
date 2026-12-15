@@ -18,9 +18,10 @@
     ],
     "theme": "motion",
     "short_title": "Predictive Mind",
-    "summary": "PredMind trains a VLA backbone to predict future visual features conditioned on the robot’s actions. The prediction loss gives the backbone a way to represent how actions change the scene.",
+    "summary": "PredMind teaches a robot policy to anticipate the visual effects of its actions. It uses future frames as training targets, then drops the prediction heads at deployment. On LIBERO-Plus, average zero-shot success for Xiaomi-Robotics-0 rose from 73.6% to 82.3% with no extra computation at inference.",
     "role": "First author",
-    "timeline_date": "2026-12"
+    "timeline_date": "2026-12",
+    "impact": "raised LIBERO-Plus success from 73.6% to 82.3% with no extra inference steps."
   },
   {
     "id": "sage-3d",
@@ -288,9 +289,14 @@
     ],
     "theme": "efficiency",
     "short_title": "VLA-Adapter",
-    "summary": "VLA-Adapter uses Bridge Attention to select features from a compact vision-language backbone for an action policy. A 0.5B-parameter backbone can be adapted to robot control without first pretraining on robot data.",
+    "summary": "VLA-Adapter lets an action policy select useful features from a compact vision-language model through Bridge Attention. This made it possible to train a robot policy with a 0.5B-parameter backbone without first pretraining it on a large robot dataset.",
     "role": "Co-first author",
-    "timeline_date": "2026-01"
+    "timeline_date": "2026-01",
+    "impact": "enabled control with a 0.5B backbone and no pretraining on robot data.",
+    "evidence": {
+      "label": "Figure 1",
+      "url": "https://arxiv.org/pdf/2509.09372#page=2"
+    }
   },
   {
     "id": "fast-dvla",
@@ -920,9 +926,14 @@
     ],
     "theme": "motion",
     "short_title": "Long-VLA",
-    "summary": "Long-VLA separates moving and interacting phases so the policy can attend to different cues within each subtask. L-CALVIN measures how well it chains skills into longer manipulation tasks.",
+    "summary": "A robot needs different visual cues as it approaches an object and as it makes contact. Long-VLA separates these phases within each skill. We introduced L-CALVIN to test whether a policy can sustain progress through ten consecutive tasks, twice the original sequence length.",
     "role": "Project lead",
-    "timeline_date": "2025-09"
+    "timeline_date": "2025-09",
+    "impact": "extended CALVIN from five to ten consecutive tasks.",
+    "evidence": {
+      "label": "L-CALVIN protocol",
+      "url": "https://arxiv.org/pdf/2508.19958#page=14"
+    }
   },
   {
     "id": "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
@@ -963,9 +974,14 @@
     ],
     "theme": "motion",
     "short_title": "CARP",
-    "summary": "CARP represents a full robot action trajectory at several resolutions. An autoregressive policy predicts the coarse trajectory first and progressively refines it.",
+    "summary": "CARP introduced next-scale prediction for robot actions. It brings diffusion-style refinement to autoregression by adding detail to the whole trajectory at each scale. On one A100 GPU, CARP generated 400 actions in 6.92 s versus 112.39 s for Sparse Diffusion Policy. Mean success across eight simulated MimicGen tasks was 85% versus 78%.",
     "role": "Project lead",
-    "timeline_date": "2025-10"
+    "timeline_date": "2025-10",
+    "impact": "generated actions over 10× faster than two diffusion baselines on MimicGen.",
+    "evidence": {
+      "label": "Figure 6 and Table 4",
+      "url": "https://arxiv.org/pdf/2412.06782#page=7"
+    }
   },
   {
     "id": "ssr-enhancing-depth-perception-in-vision-language-models-via-rationale-guided-spatial-reasoning",
@@ -1114,9 +1130,14 @@
     ],
     "theme": "embodiment",
     "short_title": "QUART-Online",
-    "summary": "QUART-Online compresses sequences of continuous quadruped actions into discrete codes. The resulting policy predicts action chunks fast enough to synchronize with the robot controller.",
+    "summary": "QUART-Online encodes several future commands in a short sequence of tokens. Each model call supplies multiple control steps, raising the effective command rate from 2 Hz to 50 Hz. The large model can run less frequently than the controller.",
     "role": "Project lead",
-    "timeline_date": "2025-05"
+    "timeline_date": "2025-05",
+    "impact": "delivered commands at 50 Hz by predicting ten steps per model call.",
+    "evidence": {
+      "label": "Table II",
+      "url": "https://arxiv.org/pdf/2412.15576#page=5"
+    }
   },
   {
     "id": "gevrm-goal-expressive-video-generation-model-for-robust-visual-manipulation",
@@ -1450,8 +1471,13 @@
       }
     ],
     "short_title": "MoRE",
-    "summary": "MoRE combines sparsely activated low-rank experts with reinforcement fine-tuning of a quadruped VLA. It uses mixed-quality data to learn and generalize across six quadruped skills.",
-    "timeline_date": "2025-05"
+    "summary": "MoRE scaled reinforcement learning to a 9.82B-parameter quadruped VLA by freezing the backbone and training low-rank experts. Adding suboptimal trajectories raised mean success from 56% to 60% in the six-skill simulation study. The original QUART policy scored 44% on the same test.",
+    "timeline_date": "2025-05",
+    "impact": "averaged 60% success across six simulated skills, compared with QUART’s 44%.",
+    "evidence": {
+      "label": "Tables I and II",
+      "url": "https://arxiv.org/pdf/2503.08007#page=5"
+    }
   },
   {
     "id": "diffusion-policy-optimal-transport",
@@ -1596,9 +1622,14 @@
     ],
     "theme": "embodiment",
     "short_title": "QUAR-VLA",
-    "summary": "QUAR-VLA introduces QUART, a policy that maps camera observations and language instructions to quadruped actions. It also releases the QUARD dataset for navigation, terrain traversal, and manipulation.",
+    "summary": "We introduced the first multitask vision-language-action framework designed for quadrupeds. The QUART model maps camera images and instructions to commands for a moving base. Our QUARD dataset spans navigation, terrain traversal and manipulation, with 259,000 simulated episodes and 3,000 real ones.",
     "role": "First author",
-    "timeline_date": "2024-09"
+    "timeline_date": "2024-09",
+    "impact": "adapted an 8B vision-language foundation model to control gait, posture and speed.",
+    "evidence": {
+      "label": "Figure 2",
+      "url": "https://arxiv.org/pdf/2312.14457#page=3"
+    }
   },
   {
     "id": "pite-pixel-temporal-alignment-for-large-video-language-model",
@@ -1659,9 +1690,14 @@
     ],
     "theme": "motion",
     "short_title": "3D Motion Forecasting",
-    "summary": "This work forecasts 3D human motion by modeling body movements and hand gestures together. It studies how their coordination affects the realism of predicted motion.",
+    "summary": "We introduced the first 3D forecasting task that uses motion history to predict future body poses and both hands’ gestures together. Our EAI model tracks 25 body joints and 15 joints per hand. Measuring finger error relative to the wrist reveals mistakes that an accurate wrist trajectory can hide.",
     "role": "First author",
-    "timeline_date": "2024-02"
+    "timeline_date": "2024-02",
+    "impact": "captures both the reach of an arm and the fingers closing around an object.",
+    "evidence": {
+      "label": "Table 1",
+      "url": "https://arxiv.org/pdf/2312.11972#page=6"
+    }
   },
   {
     "id": "score-distribution-matching",
@@ -1690,8 +1726,13 @@
       }
     ],
     "short_title": "Matched Distillation",
-    "summary": "SDM Policy distills an iterative visuomotor diffusion policy into a single-step action generator. It matches both local score information and the distribution of generated actions.",
-    "timeline_date": "2024-12"
+    "summary": "SDM Policy learns to produce a complete action sequence in one pass by matching the teacher’s score and action distribution. Across 57 simulated tasks, it averaged 61.75 Hz compared with 10.39 Hz for the reproduced 3D Diffusion Policy.",
+    "timeline_date": "2024-12",
+    "impact": "reduced a diffusion policy to one generation step.",
+    "evidence": {
+      "label": "Table 3",
+      "url": "https://arxiv.org/pdf/2412.09265#page=8"
+    }
   },
   {
     "id": "profd",
@@ -1780,8 +1821,13 @@
       }
     ],
     "short_title": "GeRM",
-    "summary": "GeRM uses a mixture-of-experts policy to learn several quadruped skills. Offline reinforcement learning lets it use automatically collected data of mixed quality alongside demonstrations.",
-    "timeline_date": "2024-10"
+    "summary": "GeRM introduced a mixture of experts for offline reinforcement learning in a quadruped VLA. The robot’s failed attempts became training data alongside successful demonstrations. We tested the policy on 99 subtasks across five skills.",
+    "timeline_date": "2024-10",
+    "impact": "pioneered offline RL for quadruped VLAs, turning failed trials into training data.",
+    "evidence": {
+      "label": "Method and contributions",
+      "url": "https://arxiv.org/pdf/2403.13358#page=2"
+    }
   },
   {
     "id": "incremental-scene-graph",
@@ -1832,8 +1878,13 @@
       }
     ],
     "short_title": "RL2AC",
-    "summary": "RL2AC combines a learned locomotion policy with rapid online adaptive control. It tests the combined controller on legged locomotion under changing dynamics and disturbances.",
-    "timeline_date": "2024-07"
+    "summary": "RL2AC combines a learned walking policy with an adaptive controller that adjusts motor torques 1,000 times per second. On a Unitree A1, the controller compensated for a 3 kg load placed off-center, a quarter of the robot’s own weight.",
+    "timeline_date": "2024-07",
+    "impact": "corrected for unexpected loads at 1 kHz.",
+    "evidence": {
+      "label": "Figure 15",
+      "url": "https://www.roboticsproceedings.org/rss20/p060.pdf#page=10"
+    }
   },
   {
     "id": "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
@@ -1858,9 +1909,14 @@
     ],
     "theme": "motion",
     "short_title": "Motion Coordination",
-    "summary": "A learned coordination attractor captures how the full skeleton moves together. The model combines this global coordination with local joint interactions to predict human motion.",
+    "summary": "A hand and a foot can each follow a plausible path yet look wrong together. A shared representation of the whole skeleton lets each joint respond to the movement of all the others. On Human3.6M, mean joint error one second ahead fell from 110.6 mm with TrajectoryCNN to 109.0 mm under the same protocol with eight clips per action.",
     "role": "First author",
-    "timeline_date": "2022-09"
+    "timeline_date": "2022-09",
+    "impact": "linked all joints at once to keep predicted arm and leg movements in sync.",
+    "evidence": {
+      "label": "Table II",
+      "url": "https://arxiv.org/pdf/2404.03584#page=8"
+    }
   },
   {
     "id": "dblp-wanglyd22",
@@ -1914,8 +1970,13 @@
       }
     ],
     "short_title": "TrajectoryCNN",
-    "summary": "TrajectoryCNN applies spatiotemporal convolutions to sequences of skeleton-joint positions to predict future human poses.",
-    "timeline_date": "2021-06"
+    "summary": "TrajectoryCNN treats each joint’s path over time as the input to a convolutional network. It predicts all future poses together. The journal study tested it on five datasets, and later work used it as a baseline for both short and long forecasts.",
+    "timeline_date": "2021-06",
+    "impact": "forecasts all future poses in one pass, avoiding the error buildup of frame-by-frame prediction.",
+    "evidence": {
+      "label": "Baseline in Table II",
+      "url": "https://arxiv.org/pdf/2404.03584#page=8"
+    }
   },
   {
     "id": "wam-step",
