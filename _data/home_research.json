@@ -115,13 +115,18 @@
         "contribution": "It uses body feedback to adjust joint and hand targets in real time."
       },
       "threads": [
-        "quadrupeds",
-        "transfer"
+        "quadrupeds"
       ]
     }
   ],
   "goal": {
     "work": "project-dpc",
+    "catalog": {
+      "id": "humanoids",
+      "title": "DPC & humanoid robotics",
+      "theme": "humanoids",
+      "threads": ["transfer"]
+    },
     "title": "Foundation models for bipedal humanoids",
     "contribution": "DPC · Direct Perception Control",
     "detail": "As the kart exits a bend, the robot watches the track, steers with both hands and controls the throttle with its right foot.",
