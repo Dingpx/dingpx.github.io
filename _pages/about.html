@@ -9,11 +9,9 @@ redirect_from:
 ---
 
 <section class="profile-intro" id="about" aria-labelledby="profile-title">
-  <div>
+  <div class="profile-summary">
     <h1 id="profile-title">Pengxiang Ding <span lang="zh">丁鹏翔</span></h1>
     <p class="profile-interest">Robot foundation models that learn across bodies</p>
-  </div>
-  <div>
     <p class="profile-bio">I build robot foundation models that learn from people and different robots. With DPC, I study how to turn that experience into whole-body actions a biped can execute on real hardware.</p>
     <p class="profile-affiliation">Founder and CEO of <a href="https://symbiosis-robotics.com/">Symbiosis Robotics <span lang="zh">(共生知行)</span></a>. Joint Ph.D. student at <a href="https://www.zju.edu.cn/">Zhejiang University</a> and <a href="https://www.westlake.edu.cn/">Westlake University</a>, advised by <a href="https://en.westlake.edu.cn/about/faculty/201912/t20191206_2513.shtml">Donglin Wang</a>.</p>
     <div class="contact-links" aria-label="Contact and profiles">
@@ -25,6 +23,23 @@ redirect_from:
     </div>
     {% include home-metrics.html %}
   </div>
+  <section class="profile-honors" id="honors" aria-labelledby="honors-title">
+    <h2 id="honors-title">Selected honors</h2>
+    <ul>
+      {% for honor in site.data.home_honors %}
+        <li>
+          <a href="{{ honor.url | escape }}">
+            <time datetime="{{ honor.year }}">{{ honor.year }}</time>
+            <span>
+              <strong>{{ honor.title | escape }}</strong>
+              <span class="honor-detail" lang="zh">{{ honor.detail | escape }}</span>
+            </span>
+            <span class="honor-link" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
 </section>
 
 {% include home-research-map.html %}
