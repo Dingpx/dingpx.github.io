@@ -93,18 +93,21 @@
   },
   {
     "id": "transfer",
-    "title": "Cross-embodiment whole-body learning",
+    "anchor": "research-area-humanoids",
+    "title": "Humanoid whole-body control and evaluation",
     "question": "Which parts of a demonstration survive a change of embodiment?",
     "works": [
       "humanoid-vla-towards-universal-humanoid-control-with-visual-integration",
       "trajbooster-boosting-humanoid-whole-body-manipulation-via-trajectory-centric-learning",
       "project-dpc",
-      "huge"
+      "huge",
+      "humano"
     ]
   },
   {
     "id": "evaluation",
-    "title": "Data, benchmarks, and reproducibility",
+    "anchor": "research-area-evaluation",
+    "title": "Surveys, benchmarks and evaluation tools",
     "question": "How do we measure and reproduce generalization?",
     "works": [
       "physics-cognition-survey",
@@ -112,8 +115,7 @@
       "foundation-model-manipulation-survey",
       "rethinking-the-practicality-of-vision-language-action-model-a-comprehensive-benchmark-and-an-improved-baseline",
       "xpolicylab",
-      "embodiedsmith",
-      "humano"
+      "embodiedsmith"
     ]
   }
 ]

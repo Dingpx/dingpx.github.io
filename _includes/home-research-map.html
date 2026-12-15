@@ -4,7 +4,7 @@
 {% assign goal_release = site.data.home_releases[research.goal.work] %}
 {% assign project = site.data.home_projects | where: 'id', research.goal.work | first %}
 {% assign project_link = project.links | where: 'label', 'research' | first %}
-{% assign tracks = research.areas | where_exp: 'area', 'area.stages' %}
+{% assign tracks = research.areas %}
 <section class="research-section" id="research" aria-labelledby="intro-title">
   <div class="research-map-heading">
     <h2 id="intro-title">{{ research.goal.title | escape }}</h2>
