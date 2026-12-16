@@ -21,7 +21,7 @@
     "summary": "PredMind teaches a robot policy to anticipate the visual effects of its actions. It uses future frames as training targets, then drops the prediction heads at deployment. On LIBERO-Plus, average zero-shot success for Xiaomi-Robotics-0 rose from 73.6% to 82.3% with no extra computation at inference.",
     "role": "First author",
     "timeline_date": "2026-12",
-    "impact": "raised LIBERO-Plus success from 73.6% to 82.3% with no extra inference steps."
+    "impact": "raised LIBERO-Plus success from 73.6% to 82.3%."
   },
   {
     "id": "sage-3d",
@@ -296,8 +296,7 @@
     "summary": "By March 2026, VLA-Adapter had joined OpenVLA, openpi and NVIDIA’s Isaac GR00T in passing 2,000 GitHub stars. Bridge Attention lets our policy use a 0.5B vision-language backbone without pretraining on robot data. On LIBERO, it achieved 97.3% average success with 219.2 Hz action throughput. OpenVLA-OFT used a 7B backbone and achieved 97.1% at 71.4 Hz.",
     "role": "Co-first author",
     "timeline_date": "2026-01",
-    "impact_heading": "China’s first lightweight VLA to pass 2,000 GitHub stars",
-    "impact": "matched a 7B model on LIBERO with a 0.5B backbone and 3× the throughput.",
+    "impact": "has earned over 2,300 GitHub stars.",
     "evidence": {
       "label": "Figure 1",
       "url": "https://arxiv.org/pdf/2509.09372#page=1"
@@ -934,7 +933,7 @@
     "summary": "Long-VLA is the first end-to-end VLA designed specifically for long-horizon robot manipulation. A single policy learns to use a wide view to approach an object and a gripper camera for precise contact. We doubled the length of CALVIN sequences from five tasks to ten. On the D → D split of L-CALVIN, Long-VLA completed all ten tasks in 20% of trials, compared with 4% for GR-1 and 3% for RoboVLMs.",
     "role": "Project lead",
     "timeline_date": "2025-09",
-    "impact": "completed all 10 tasks on L‑CALVIN 5× as often as GR‑1 (20% vs. 4%).",
+    "impact": "was the first end-to-end VLA designed for long-horizon manipulation.",
     "evidence": {
       "label": "Table 2",
       "url": "https://arxiv.org/pdf/2508.19958#page=7"
@@ -1138,7 +1137,7 @@
     "summary": "QUART-Online encodes several future commands in a short sequence of tokens. Each model call supplies multiple control steps, raising the effective command rate from 2 Hz to 50 Hz. The large model can run less frequently than the controller.",
     "role": "Project lead",
     "timeline_date": "2025-05",
-    "impact": "delivered commands at 50 Hz by predicting ten steps per model call.",
+    "impact": "raised the command rate from 2 Hz to 50 Hz.",
     "evidence": {
       "label": "Table II",
       "url": "https://arxiv.org/pdf/2412.15576#page=5"
@@ -1478,7 +1477,7 @@
     "short_title": "MoRE",
     "summary": "MoRE scaled reinforcement learning to a 9.82B-parameter quadruped VLA by freezing the backbone and training low-rank experts. Adding suboptimal trajectories raised mean success from 56% to 60% in the six-skill simulation study. The original QUART policy scored 44% on the same test.",
     "timeline_date": "2025-05",
-    "impact": "averaged 60% success across six simulated skills, compared with QUART’s 44%.",
+    "impact": "averaged 60% success on six simulated skills, up from QUART’s 44%.",
     "evidence": {
       "label": "Tables I and II",
       "url": "https://arxiv.org/pdf/2503.08007#page=5"
@@ -1630,7 +1629,7 @@
     "summary": "We introduced the first multitask vision-language-action framework designed for quadrupeds. The QUART model maps camera images and instructions to commands for a moving base. Our QUARD dataset spans navigation, terrain traversal and manipulation, with 259,000 simulated episodes and 3,000 real ones.",
     "role": "First author",
     "timeline_date": "2024-09",
-    "impact": "adapted an 8B vision-language foundation model to control gait, posture and speed.",
+    "impact": "introduced the first multitask VLA framework for quadrupeds.",
     "evidence": {
       "label": "Figure 2",
       "url": "https://arxiv.org/pdf/2312.14457#page=3"
@@ -1698,7 +1697,7 @@
     "summary": "We introduced the first 3D forecasting task that uses motion history to predict future body poses and both hands’ gestures together. Our EAI model tracks 25 body joints and 15 joints per hand. Measuring finger error relative to the wrist reveals mistakes that an accurate wrist trajectory can hide.",
     "role": "First author",
     "timeline_date": "2024-02",
-    "impact": "captures both the reach of an arm and the fingers closing around an object.",
+    "impact": "was the first to predict body and hand poses together.",
     "evidence": {
       "label": "Table 1",
       "url": "https://arxiv.org/pdf/2312.11972#page=6"
@@ -1733,7 +1732,7 @@
     "short_title": "Matched Distillation",
     "summary": "SDM Policy learns to produce a complete action sequence in one pass by matching the teacher’s score and action distribution. Across 57 simulated tasks, it averaged 61.75 Hz compared with 10.39 Hz for the reproduced 3D Diffusion Policy.",
     "timeline_date": "2024-12",
-    "impact": "reduced a diffusion policy to one generation step.",
+    "impact": "reduced diffusion sampling to one step.",
     "evidence": {
       "label": "Table 3",
       "url": "https://arxiv.org/pdf/2412.09265#page=8"
@@ -1828,7 +1827,7 @@
     "short_title": "GeRM",
     "summary": "GeRM introduced a mixture of experts for offline reinforcement learning in a quadruped VLA. The robot’s failed attempts became training data alongside successful demonstrations. We tested the policy on 99 subtasks across five skills.",
     "timeline_date": "2024-10",
-    "impact": "pioneered offline RL for quadruped VLAs, turning failed trials into training data.",
+    "impact": "learned quadruped control from successes and failures.",
     "evidence": {
       "label": "Method and contributions",
       "url": "https://arxiv.org/pdf/2403.13358#page=2"
@@ -1885,7 +1884,7 @@
     "short_title": "RL2AC",
     "summary": "RL2AC combines a learned walking policy with an adaptive controller that adjusts motor torques 1,000 times per second. On a Unitree A1, the controller compensated for a 3 kg load placed off-center, a quarter of the robot’s own weight.",
     "timeline_date": "2024-07",
-    "impact": "corrected for unexpected loads at 1 kHz.",
+    "impact": "stabilized a quadruped carrying 25% of its body weight.",
     "evidence": {
       "label": "Figure 15",
       "url": "https://www.roboticsproceedings.org/rss20/p060.pdf#page=10"
@@ -1917,7 +1916,7 @@
     "summary": "A hand and a foot can each follow a plausible path yet look wrong together. A shared representation of the whole skeleton lets each joint respond to the movement of all the others. On Human3.6M, mean joint error one second ahead fell from 110.6 mm with TrajectoryCNN to 109.0 mm under the same protocol with eight clips per action.",
     "role": "First author",
     "timeline_date": "2022-09",
-    "impact": "linked all joints at once to keep predicted arm and leg movements in sync.",
+    "impact": "models how all joints move together.",
     "evidence": {
       "label": "Table II",
       "url": "https://arxiv.org/pdf/2404.03584#page=8"
@@ -1977,7 +1976,7 @@
     "short_title": "TrajectoryCNN",
     "summary": "TrajectoryCNN treats each joint’s path over time as the input to a convolutional network. It predicts all future poses together. The journal study tested it on five datasets, and later work used it as a baseline for both short and long forecasts.",
     "timeline_date": "2021-06",
-    "impact": "forecasts all future poses in one pass, avoiding the error buildup of frame-by-frame prediction.",
+    "impact": "predicts a full motion sequence in one pass.",
     "evidence": {
       "label": "Baseline in Table II",
       "url": "https://arxiv.org/pdf/2404.03584#page=8"

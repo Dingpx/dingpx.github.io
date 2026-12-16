@@ -5,29 +5,10 @@
       "title": "Human motion understanding",
       "theme": "motion",
       "illustration": "whole-body-motion",
-      "arc": "From joint trajectories to 3D forecasts of body and hands",
-      "stages": [
-        {
-          "focus": "A motion prediction baseline across five benchmarks",
-          "connection": "Predicting each joint’s path gave us a way to measure accuracy. Our next question was whether all those paths added up to a coordinated movement.",
-          "works": [
-            "trajectorycnn"
-          ]
-        },
-        {
-          "focus": "Coordination beyond pairs of joints",
-          "connection": "Even a well-predicted wrist can belong to an open hand or a closed fist. That ambiguity led us to include the fingers in the forecast.",
-          "works": [
-            "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination"
-          ]
-        },
-        {
-          "focus": "First to forecast body and hands together in 3D",
-          "connection": "For a humanoid learning from people, the timing matters. The hand must close as the arm reaches the object.",
-          "works": [
-            "expressive-forecasting-of-3d-whole-body-human-motions"
-          ]
-        }
+      "works": [
+        "trajectorycnn",
+        "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
+        "expressive-forecasting-of-3d-whole-body-human-motions"
       ],
       "dpc": {
         "role": "Motion",
@@ -42,31 +23,12 @@
       "title": "Foundation model design",
       "theme": "model",
       "illustration": "predictive-mind",
-      "arc": "Long-VLA pioneered end-to-end VLAs for long-horizon tasks. VLA-Adapter passed 2,000 GitHub stars.",
-      "stages": [
-        {
-          "focus": "Diffusion-style refinement with autoregression",
-          "connection": "Both approaches give the robot a complete plan sooner. CARP refines the whole motion across scales. Matched Distillation learns to produce it in one pass.",
-          "works": [
-            "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
-            "score-distribution-matching"
-          ]
-        },
-        {
-          "focus": "The first end-to-end VLA built for long-horizon tasks",
-          "connection": "Which visual cues matter for the next action? Long-VLA selects the camera view for each phase of a skill. VLA-Adapter learns which features of a small vision-language model to use for control.",
-          "works": [
-            "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
-            "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model"
-          ]
-        },
-        {
-          "focus": "Anticipating the effects of an action",
-          "connection": "When a gripper closes, the next frame shows whether the object moved with it. The policy can learn from that feedback without having to render video as it acts.",
-          "works": [
-            "predictive-mind"
-          ]
-        }
+      "works": [
+        "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
+        "score-distribution-matching",
+        "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
+        "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
+        "predictive-mind"
       ],
       "dpc": {
         "role": "Policy",
@@ -85,31 +47,12 @@
       "title": "Floating-base control learning",
       "theme": "control",
       "illustration": "quar-vla-real",
-      "arc": "From the first multitask quadruped VLA to learning from failures",
-      "stages": [
-        {
-          "focus": "The first multitask VLA framework for quadrupeds",
-          "connection": "A command like “crawl under the bar” requires the robot to see the obstacle, lower its body and keep moving. A destination alone leaves the posture unspecified.",
-          "works": [
-            "quar-vla-vision-language-action-model-for-quadruped-robots"
-          ]
-        },
-        {
-          "focus": "Feedback fast enough for a moving robot",
-          "connection": "The two studies target different delays. QUART-Online keeps the controller supplied with commands. RL2AC corrects disturbances between commands.",
-          "works": [
-            "dblp-lyulzzdw24",
-            "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning"
-          ]
-        },
-        {
-          "focus": "Reinforcement learning for a 9.8B quadruped VLA",
-          "connection": "When gathering more expert demonstrations is costly, a robot’s own failed attempts can teach the policy which actions to avoid.",
-          "works": [
-            "germ",
-            "more"
-          ]
-        }
+      "works": [
+        "quar-vla-vision-language-action-model-for-quadruped-robots",
+        "germ",
+        "dblp-lyulzzdw24",
+        "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
+        "more"
       ],
       "dpc": {
         "role": "Feedback",
@@ -131,8 +74,7 @@
     "title": "Foundation models for bipedal humanoids",
     "contribution": "DPC · Direct Perception Control",
     "detail": "As the kart exits a bend, the robot watches the track, steers with both hands and controls the throttle with its right foot.",
-    "illustration": "dpc-kart",
-    "question": "How can a humanoid learn from people and other robots, then adapt its movements in real time?"
+    "illustration": "dpc-kart"
   },
   "work_anchors": {
     "project-dpc": [
