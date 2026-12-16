@@ -25,8 +25,6 @@
       "illustration": "predictive-mind",
       "works": [
         "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
-        "score-distribution-matching",
-        "long-vla-unleashing-long-horizon-capability-of-vision-language-action-model-for-robot-manipulation",
         "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
         "predictive-mind"
       ],
@@ -49,8 +47,6 @@
       "illustration": "quar-vla-real",
       "works": [
         "quar-vla-vision-language-action-model-for-quadruped-robots",
-        "germ",
-        "dblp-lyulzzdw24",
         "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",
         "more"
       ],
