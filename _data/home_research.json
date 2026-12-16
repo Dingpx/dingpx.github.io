@@ -22,11 +22,21 @@
       "id": "robot-arms",
       "title": "Foundation model design",
       "theme": "model",
-      "illustration": "predictive-mind",
+      "illustration": "openhelix",
+      "year_topics": {
+        "2024": "VLMs for embodied AI",
+        "2025": "New VLA architectures",
+        "2026": "Evaluation & data"
+      },
       "works": [
-        "carp-visuomotor-policy-learning-via-coarse-to-fine-autoregressive-prediction",
+        "cobra",
+        "pite-pixel-temporal-alignment-for-large-video-language-model",
+        "openhelix",
         "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
-        "predictive-mind"
+        "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver",
+        "vla-rft",
+        "robomemarena",
+        "embodiedsmith"
       ],
       "dpc": {
         "role": "Policy",

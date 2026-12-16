@@ -220,10 +220,9 @@ h1, h2, h3, strong { color: var(--ink); }
 }
 .theme-motion .work-visual img { width: 383%; left: -56.8%; top: -23%; }
 .theme-model .work-visual img {
-  width: 235%;
-  left: -96%;
-  top: -14%;
-  clip-path: inset(5% 0 74% 41.9%);
+  width: 100%;
+  inset: 0;
+  margin: auto;
 }
 .theme-control .work-visual img { width: 202%; left: -87%; top: -82%; }
 .research-map .visual-zoom { opacity: 0; }
@@ -266,20 +265,26 @@ h1, h2, h3, strong { color: var(--ink); }
   line-height: 1.45;
 }
 .timeline-years { display: none; }
-.research-milestone > time, .milestone-year, .goal-heading time {
+.milestone-heading, .milestone-year, .goal-heading time {
   color: var(--muted);
   font: 500 12px/15px "SFMono-Regular", Consolas, monospace;
   letter-spacing: .02em;
 }
-.research-milestone > time, .milestone-year {
+.milestone-heading, .milestone-year {
   display: flex;
   align-items: center;
   margin-bottom: 8px;
   color: var(--tone);
   font-weight: 600;
 }
+.milestone-heading span {
+  margin-left: 8px;
+  font: 600 clamp(12px, 1.1vw, 13px)/1.25 var(--sans);
+  letter-spacing: -.015em;
+  color: var(--ink);
+}
 /* The connecting rule and arrow are decorative. Each year is read only once. */
-.research-milestone:not(:last-child) > time::before,
+.research-milestone:not(:last-child) .milestone-heading::before,
 .timeline-years button:not(:last-child)::before {
   content: "";
   order: 1;
@@ -289,7 +294,7 @@ h1, h2, h3, strong { color: var(--ink); }
   background: currentColor;
   opacity: .45;
 }
-.research-milestone:not(:last-child) > time::after,
+.research-milestone:not(:last-child) .milestone-heading::after,
 .timeline-years button:not(:last-child)::after {
   content: "";
   order: 2;
@@ -860,7 +865,11 @@ body.image-viewer-open { overflow: hidden; }
   .timeline-years button:last-child { flex: none; }
   .timeline-years time { padding: 6px 9px; color: var(--muted); border-radius: 6px; }
   .timeline-years button[aria-pressed="true"] time { color: var(--tone); background: var(--tint); }
-  .timeline-years + .research-milestones time { display: none; }
+  .timeline-years + .research-milestones .milestone-heading { margin: 0; }
+  .timeline-years + .research-milestones .milestone-heading span { margin: 0 0 6px; }
+  .timeline-years + .research-milestones time,
+  .timeline-years + .research-milestones .milestone-heading::before,
+  .timeline-years + .research-milestones .milestone-heading::after { display: none; }
   .research-milestones {
     position: relative;
     grid-auto-columns: 100%;
