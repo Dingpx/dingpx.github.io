@@ -496,6 +496,7 @@
     ],
     "theme": "spatial",
     "short_title": "ReconVLA",
+    "impact": "won an AAAI 2026 Outstanding Paper Award.",
     "summary": "ReconVLA learns to reconstruct the image region containing the object to be manipulated. The reconstruction objective encourages its visual representation to retain task-relevant details.",
     "role": "Co-author",
     "timeline_date": "2026-01"
@@ -705,6 +706,7 @@
       }
     ],
     "short_title": "EmbodiedSmith",
+    "impact": "generates training data by refining simulated scenes and tasks together.",
     "summary": "EmbodiedSmith generates simulation assets, scenes, and tasks together. An iterative loop revises the scene around task requirements and adapts tasks to the available objects and robot.",
     "timeline_date": "2026-10"
   },
@@ -805,6 +807,7 @@
       }
     ],
     "short_title": "RoboMemArena",
+    "impact": "tests robot memory across 26 long-horizon tasks.",
     "summary": "RoboMemArena tests robot memory across 26 long-horizon tasks with keyframe annotations and paired real-world tasks. Its PrediMem baseline maintains a memory of recent observations and relevant past events for planning.",
     "timeline_date": "2026-05"
   },
@@ -1348,6 +1351,7 @@
       }
     ],
     "short_title": "VLA-RFT",
+    "impact": "was among the first to fine-tune VLAs in a world model.",
     "summary": "VLA-RFT fine-tunes manipulation policies in a learned simulator that predicts visual outcomes conditioned on actions. It scores rollouts against goal-achieving reference trajectories to guide reinforcement learning.",
     "timeline_date": "2025-10"
   },
@@ -1430,6 +1434,7 @@
       }
     ],
     "short_title": "OpenHelix",
+    "impact": "links reasoning and control in a dual-system VLA.",
     "summary": "OpenHelix compares how dual-system VLA models divide semantic reasoning and motor control. The project releases a reference model to test these design choices in manipulation.",
     "role": "Co-author",
     "timeline_date": "2025-05"
@@ -1566,6 +1571,7 @@
       }
     ],
     "short_title": "Cobra",
+    "impact": "uses Mamba to speed up vision-language inference.",
     "summary": "Cobra pairs a visual encoder with a Mamba language model and compares ways to fuse their representations. Its sequence model reduces the cost of processing multimodal inputs.",
     "timeline_date": "2025-02"
   },
@@ -1666,6 +1672,7 @@
     ],
     "theme": "spatial",
     "short_title": "PiTe",
+    "impact": "links words to pixel-level object tracks in video.",
     "summary": "PiTe aligns video and language with pixel-level object trajectories, grounding phrases in where and when objects move. PiTe-143K provides the trajectory annotations used to train it.",
     "role": "Project lead",
     "timeline_date": "2024-09",
