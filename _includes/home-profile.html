@@ -3,24 +3,32 @@
     <span id="News" class="anchor-alias" aria-hidden="true"></span>
     <h2 id="news-title">News</h2>
   </div>
+  {% assign recent_count = 6 %}
   <div class="news-panel">
     <ul class="news-list">
-    {% for item in site.data.home_news limit: 4 %}
+    {% for item in site.data.home_news limit: recent_count %}
       {% include home-news-item.html item=item %}
     {% endfor %}
     </ul>
+    {% if site.data.home_news.size > recent_count %}
     <details class="news-archive">
       <summary>Earlier updates<span class="disclosure" aria-hidden="true"></span></summary>
       <ul class="news-list">
-      {% for item in site.data.home_news offset: 4 %}
+      {% for item in site.data.home_news offset: recent_count %}
         {% include home-news-item.html item=item %}
       {% endfor %}
       </ul>
     </details>
+    {% endif %}
   </div>
 </section>
 
-{% include home-experience.html %}
+<div id="experience">
+  {% assign education = site.data.home_experience.timeline | where: "type", "education" %}
+  {% assign industry = site.data.home_experience.timeline | where_exp: "event", "event.type != 'education'" %}
+  {% include home-experience.html id="education" heading="Education" events=education %}
+  {% include home-experience.html id="industry-experience" heading="Industry experience" events=industry %}
+</div>
 
 <section class="page-section compact-section" id="talks" aria-labelledby="talks-title">
   <div class="section-heading"><h2 id="talks-title">Talks</h2></div>

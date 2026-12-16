@@ -1,101 +1,146 @@
 [
   {
-    "year": 2026,
     "date": "2026-11-30",
-    "date_label": "Nov 2026",
-    "venue": "HUMANO",
-    "body_html": "We posted the <a href=\"#humano\">HUMANO benchmark paper</a> for generalist humanoid loco-manipulation."
+    "venue": "Benchmark",
+    "paper": "humano",
+    "message": "We introduced [HUMANO] to test humanoid locomotion and manipulation across 100 simulated tasks. [Code](https://github.com/Symbiosis-Robotics/HUMANO) · [Leaderboard](https://symbiosis-robotics.github.io/HUMANO/benchmark.html)"
   },
   {
+    "date": "2026-09",
+    "venue": "NeurIPS",
     "year": 2026,
-    "venue": "NeurIPS"
+    "message": "Two of our papers were accepted! [PredMind][Predictive Mind] teaches robots to anticipate the effects of their actions. In [ERVLA][Revisiting Embodied Chain-of-Thought] (**Spotlight**), we ask when reasoning about motion helps robots generalize."
   },
   {
+    "date": "2026-09",
+    "venue": "CoRL",
     "year": 2026,
-    "venue": "CoRL"
+    "message": "[SAGE-3D] for 3D robot manipulation and [WAM-STEP] for learning from imagined outcomes were both accepted!"
   },
   {
+    "date": "2026-07",
+    "venue": "ACM MM",
     "year": 2026,
-    "venue": "ECCV"
+    "message": "[MMaDA-VLA] (**Oral**) was accepted! We use one diffusion model to predict goal images and robot actions together."
   },
   {
+    "date": "2026-06",
+    "venue": "IROS",
     "year": 2026,
-    "venue": "ACM MM"
+    "message": "Our paper on [VCoT-Grasp] was accepted! It shows how a robot can reason about nearby objects before choosing a grasp in clutter."
   },
   {
+    "date": "2026-06",
+    "venue": "ECCV",
     "year": 2026,
-    "venue": "IROS"
+    "message": "Our two accepted papers speed up action decoding for autoregressive ([CEED-VLA]) and diffusion ([Fast-dVLA]) policies."
   },
   {
+    "date": "2026-04",
+    "venue": "ICML",
     "year": 2026,
-    "venue": "ICML"
+    "message": "In [Dyn-VPP], accepted at ICML, we reward video models for predicting how a scene changes as a robot acts."
   },
   {
+    "date": "2026-02",
+    "venue": "CVPR",
     "year": 2026,
-    "venue": "CVPR"
+    "message": "Two papers accepted! [HiF-VLA] uses past and predicted motion to guide manipulation. [CUBic] learns when two robot arms should move together or independently."
   },
   {
+    "date": "2026-01",
+    "venue": "ICRA",
     "year": 2026,
-    "venue": "ICRA"
+    "message": "Three papers accepted! [TrajBooster] transfers skills from wheeled humanoids to bipeds, [CEBench][CEBench / LLaVA-VLA] tests VLA policies across robots, and [KORR][Koopman Residual Refinement] corrects motions during assembly."
   },
   {
+    "date": "2026-01",
+    "venue": "ICLR",
     "year": 2026,
-    "venue": "ICLR"
+    "message": "Two of our papers were accepted! [Unified Diffusion VLA] predicts future observations and actions together. [Spatial Forcing] helps robots infer 3D geometry from RGB images."
   },
   {
+    "date": "2025-11",
+    "venue": "AAAI",
     "year": 2026,
-    "venue": "AAAI"
+    "message": "Four of our papers were accepted, including [VLA-Adapter] for compact robot policies, [ReconVLA] for locating target objects, [FiCoCo][Filter, Correlate, Compress] for faster inference, and our [study of target labels][Target Label Conditioning] (**Oral**)."
   },
   {
+    "date": "2025-09",
+    "venue": "NeurIPS",
     "year": 2025,
-    "venue": "NeurIPS"
+    "message": "[SSR], our work on teaching vision-language models spatial reasoning from depth maps, was accepted at NeurIPS!"
   },
   {
+    "date": "2025-08",
+    "venue": "CoRL",
     "year": 2025,
-    "venue": "CoRL"
+    "message": "[Long-VLA] was accepted! We extended CALVIN from five to ten consecutive tasks to test how long a single robot policy can stay on track."
   },
   {
+    "date": "2025-06",
+    "venue": "IROS",
     "year": 2025,
-    "venue": "ICCV"
+    "message": "[PD-VLA] was accepted at IROS! We speed up existing robot policies by decoding several actions in parallel without retraining."
   },
   {
+    "date": "2025-06",
+    "venue": "ICCV",
     "year": 2025,
-    "venue": "IROS"
+    "message": "In [CARP], accepted at ICCV, a robot first predicts a rough trajectory, then refines the entire motion at progressively finer scales."
   },
   {
+    "date": "2025-05",
+    "venue": "ICML",
     "year": 2025,
-    "venue": "ICML"
+    "message": "Three papers accepted! We studied [which visual features matter for imitation][Latent Redundancy in Behavior Cloning], learned from demonstrations of mixed quality with [ReinboT], and fine-tuned diffusion policies with [OTPR][Diffusion Policy via Optimal Transport]."
   },
   {
+    "date": "2025-01",
+    "venue": "ICRA",
     "year": 2025,
-    "venue": "ICRA"
+    "message": "Two papers on quadrupeds were accepted! [QUART-Online] raised the command rate from 2 Hz to 50 Hz. [MoRE] lets robots learn from imperfect demonstrations."
   },
   {
+    "date": "2025-01",
+    "venue": "ICLR",
     "year": 2025,
-    "venue": "ICLR"
+    "message": "Our papers on guiding robots with video predictions ([GEVRM]) and spoken instructions ([VLAS]) were accepted at ICLR!"
   },
   {
+    "date": "2024-12",
+    "venue": "AAAI",
     "year": 2025,
-    "venue": "AAAI"
+    "message": "Our [Cobra] paper was accepted! We paired a vision encoder with Mamba to make multimodal inference more efficient."
   },
   {
+    "date": "2024-07",
+    "venue": "ACM MM",
     "year": 2024,
-    "venue": "ACM MM"
+    "message": "[ProFD], our work on recognizing people when parts of their bodies are hidden from view, was accepted at ACM Multimedia!"
   },
   {
+    "date": "2024-07",
+    "venue": "ECCV",
     "year": 2024,
-    "venue": "IROS"
+    "message": "Two papers accepted! [QUAR-VLA] turns images and instructions into commands for quadrupeds. [PiTe] (**Oral**) connects words in a video description to the paths of moving objects."
   },
   {
+    "date": "2024-06",
+    "venue": "IROS",
     "year": 2024,
-    "venue": "ECCV"
+    "message": "In [GeRM], accepted at IROS, we trained a quadruped to learn from failed attempts as well as successful demonstrations."
   },
   {
+    "date": "2024-05",
+    "venue": "RSS",
     "year": 2024,
-    "venue": "RSS"
+    "message": "[RL2AC] was accepted! Our adaptive controller helped a Unitree A1 walk with a 3 kg load placed off center."
   },
   {
+    "date": "2023-12",
+    "venue": "AAAI",
     "year": 2024,
-    "venue": "AAAI"
+    "message": "Our [whole-body motion forecasting paper][3D Motion Forecasting] was accepted! We predict how the body and both hands will move together, down to individual finger joints."
   }
 ]
