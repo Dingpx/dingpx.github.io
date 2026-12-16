@@ -8,59 +8,35 @@
 <section class="research-section" id="research" aria-labelledby="intro-title">
   <div class="research-map-heading">
     <h2 id="intro-title">{{ research.goal.title | escape }}</h2>
-    <p>{{ research.goal.question | escape }}</p>
   </div>
   <figure class="research-map">
     <ul class="research-inputs" role="list" aria-label="Three research paths to direct perception control">
       {% for area in tracks %}
         {% assign visual = visuals | where: 'slug', area.illustration | first %}
-        {% assign first_work = area.stages.first.works.first %}
-        {% assign last_work = area.stages.last.works.last %}
         <li class="research-row theme-{{ area.theme }}" id="roadmap-{{ area.id }}">
           <div class="research-track">
             <span class="track-index" aria-hidden="true">0{{ forloop.index }}</span>
             {% if visual %}
               {% include home-work-visual.html visual=visual title=area.title full=true %}
             {% endif %}
-            <div class="track-title">
-              <h3>{{ area.title | escape }}</h3>
-              <span class="track-arc">{{ area.arc | escape }}</span>
-              <span class="track-years">{{ site.data.home_releases[first_work].date | slice: 0, 4 }} – {{ site.data.home_releases[last_work].date | slice: 0, 4 }}</span>
-              <button type="button" class="track-toggle" hidden aria-expanded="false"
-                      aria-label="{{ area.title | escape }} papers" aria-controls="timeline-{{ area.id }}"></button>
-            </div>
           </div>
-          <div class="research-lineage" id="timeline-{{ area.id }}">
-            <ol class="research-milestones" role="list" aria-label="Research progression by first public release">
-              {% for stage in area.stages %}
-                {% assign first_in_stage = stage.works.first %}
-                {% assign last_in_stage = stage.works.last %}
-                {% assign year = site.data.home_releases[first_in_stage].date | slice: 0, 4 %}
-                {% assign end_year = site.data.home_releases[last_in_stage].date | slice: 0, 4 %}
-                <li class="research-milestone" data-connection="{{ stage.connection | escape }}">
-                  <span class="stage-period" title="First public release">
-                    <span><time datetime="{{ year }}">{{ year }}</time>{% if end_year != year %}–<time datetime="{{ end_year }}">{{ end_year | slice: -2, 2 }}</time>{% endif %}</span>
-                  </span>
-                  <strong class="stage-focus">{{ stage.focus | escape }}</strong>
-                  <div class="stage-papers">
-                    {% for key in stage.works %}
-                      {% assign work = site.data.home_publications | where: 'id', key | first %}
-                      {% if work.impact_heading %}
-                        <strong class="stage-focus">{{ work.impact_heading | escape }}</strong>
-                      {% endif %}
-                      <p class="stage-result">
-                        <a class="milestone-work" href="#{{ work.catalog_id | default: work.id }}"><span>{{ work.short_title | default: work.title | escape }}</span></a>
-                        {{ work.impact | escape }}
-                      </p>
-                    {% endfor %}
-                  </div>
-                </li>
-              {% endfor %}
-            </ol>
-            <div class="milestone-panel" id="panel-{{ area.id }}" hidden>
-              <div class="milestone-copy" aria-live="polite"></div>
-              <button type="button" class="milestone-close" aria-label="Close paper details">×</button>
-            </div>
+          <h3 id="track-{{ area.id }}">{{ area.title | escape }}</h3>
+          <ol class="research-milestones" role="list" aria-labelledby="track-{{ area.id }}">
+            {% for key in area.works %}
+              {% assign work = site.data.home_publications | where: 'id', key | first %}
+              {% assign year = site.data.home_releases[key].date | slice: 0, 4 %}
+              <li class="research-milestone">
+                <time datetime="{{ year }}" title="First public release">{{ year }}</time>
+                <p>
+                  <a class="milestone-work" href="#{{ work.catalog_id | default: work.id }}"><span>{{ work.short_title | default: work.title | escape }}</span></a>
+                  {{ work.impact | escape }}
+                </p>
+              </li>
+            {% endfor %}
+          </ol>
+          <div class="milestone-panel" id="panel-{{ area.id }}" hidden>
+            <div class="milestone-copy" aria-live="polite"></div>
+            <button type="button" class="milestone-close" aria-label="Close paper details">×</button>
           </div>
         </li>
       {% endfor %}

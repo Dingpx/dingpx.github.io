@@ -28,10 +28,7 @@
 
   // Use the archive as the source for all paper details. Without JS, the
   // milestone links still point to the original, shareable article IDs.
-  const smallScreen = window.matchMedia('(max-width: 525px)');
   function enableTimeline(row) {
-    const toggle = row.querySelector('.track-toggle');
-    const timeline = row.querySelector('.research-lineage');
     const panel = row.querySelector('.milestone-panel');
     const copy = panel.querySelector('.milestone-copy');
     let selected;
@@ -44,18 +41,6 @@
       selected = null;
     }
 
-    function placePanel() {
-      if (!selected) return;
-      if (smallScreen.matches) selected.closest('.stage-papers').after(panel);
-      else timeline.append(panel);
-    }
-
-    toggle.hidden = false;
-    toggle.addEventListener('click', () => {
-      const expanded = toggle.getAttribute('aria-expanded') === 'true';
-      if (expanded) closePanel();
-      toggle.setAttribute('aria-expanded', String(!expanded));
-    });
     for (const link of row.querySelectorAll('a.milestone-work')) {
       const article = document.getElementById(link.hash.slice(1));
       const details = article?.querySelector('.archive-paper-copy');
@@ -72,14 +57,10 @@
         closePanel();
         if (collapse) return;
         selected = button;
-        toggle.setAttribute('aria-expanded', 'true');
         button.setAttribute('aria-expanded', 'true');
-        placePanel();
-        const context = document.createElement('p');
-        context.className = 'milestone-connection';
-        context.textContent = button.closest('.research-milestone').dataset.connection;
+        button.closest('.research-milestone').append(panel);
         const parts = details.querySelectorAll('h4, .publication-summary, .work-links');
-        copy.replaceChildren(...Array.from(parts, part => part.cloneNode(true)), context);
+        copy.replaceChildren(...Array.from(parts, part => part.cloneNode(true)));
         panel.hidden = false;
       });
     }
@@ -87,7 +68,6 @@
     row.addEventListener('keydown', event => {
       if (event.key === 'Escape') closePanel(true);
     });
-    smallScreen.addEventListener('change', placePanel);
   }
   document.querySelectorAll('.research-row').forEach(enableTimeline);
 
