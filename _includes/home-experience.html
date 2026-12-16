@@ -1,38 +1,38 @@
-<section class="page-section compact-section" id="{{ include.id }}" aria-labelledby="{{ include.id }}-title">
+<section class="experience-column" id="{{ include.id }}" aria-labelledby="{{ include.id }}-title">
   <div class="section-heading"><h2 id="{{ include.id }}-title">{{ include.heading }}</h2></div>
   <ol class="experience-list" role="list">
     {% for event in include.events reversed %}
     <li class="experience-item experience-{{ event.type }}">
-      <div class="experience-date">
-        <span>
-          <time datetime="{{ event.date }}">{% if event.date.size == 7 %}{{ event.date | append: '-01' | date: '%b %Y' }}{% else %}{{ event.date }}{% endif %}</time>
-          {%- if event.end == 'present' %} – Present
-          {%- elsif event.end %} – <time datetime="{{ event.end }}">{{ event.end | append: '-01' | date: '%b %Y' }}</time>
-          {%- endif %}
-        </span>
-        {% if event.context %}<span class="experience-context">{{ event.context }}</span>{% endif %}
+      <div class="org-marks{% if event.organizations.size > 1 %} joint-marks{% endif %}">
+        {% for key in event.organizations %}
+          {% assign org = site.data.home_experience.organizations[key] %}
+          <a class="org-logo org-{{ key }}" href="{{ org.url | escape }}" tabindex="-1">
+            <img src="{{ org.logo | relative_url }}" alt="{{ org.name | escape }}" width="56" height="56" loading="lazy" decoding="async">
+          </a>
+        {% endfor %}
       </div>
-      <span class="experience-rail" aria-hidden="true"></span>
       <div class="experience-body">
-        <div class="experience-detail">
+        <div class="experience-heading">
           <h3{% if event.organizations.size > 1 %} class="joint-program"{% endif %}>
             {% for key in event.organizations %}
               {% assign org = site.data.home_experience.organizations[key] %}
-              {% unless forloop.first %}<span class="joint-separator">&amp;</span>{% endunless %}
-              <a class="experience-org" href="{{ org.url | escape }}">
-                <span class="org-logo org-{{ key }}"><img src="{{ org.logo | relative_url }}" alt="" width="40" height="40" loading="lazy" decoding="async"></span>
-                <span>{{ org.name | escape }}{% if org.zh %} <span class="organization-zh" lang="zh">{{ org.zh }}</span>{% endif %}</span>
-              </a>
+              <a class="experience-org" href="{{ org.url | escape }}">{{ org.name | escape }}{% if org.zh %} <span class="organization-zh" lang="zh">{{ org.zh }}</span>{% endif %}</a>
             {% endfor %}
           </h3>
-          <p class="experience-role">
-            {{ event.role | escape }}
-            {%- if event.group_url %} · <a href="{{ event.group_url | escape }}">{{ event.group | escape }}</a>
-            {%- elsif event.group %} · {{ event.group | escape }}
+          <div class="experience-date">
+            <time datetime="{{ event.date }}">{% if event.date.size == 7 %}{{ event.date | append: '-01' | date: '%b %Y' }}{% else %}{{ event.date }}{% endif %}</time>
+            {%- if event.end == 'present' %} – Present
+            {%- elsif event.end %} – <time datetime="{{ event.end }}">{{ event.end | append: '-01' | date: '%b %Y' }}</time>
             {%- endif %}
-          </p>
+          </div>
         </div>
-        {% if event.advisor %}<p class="experience-advisor">Advisor: <a href="{{ event.advisor_url | escape }}">{{ event.advisor }}</a></p>{% endif %}
+        <p class="experience-role">
+          {{ event.role | escape }}
+          {%- if event.group_url %} · <a href="{{ event.group_url | escape }}">{{ event.group | escape }}</a>
+          {%- elsif event.group %} · {{ event.group | escape }}
+          {%- endif %}
+        </p>
+        {% if event.advisor %}<p class="experience-advisor">Advisor: <a href="{{ event.advisor_url | escape }}">{{ event.advisor }}</a>{% if event.context %}<span class="experience-context"> · {{ event.context }}</span>{% endif %}</p>{% endif %}
       </div>
     </li>
     {% endfor %}

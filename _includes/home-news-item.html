@@ -1,15 +1,23 @@
 {% assign update = include.item %}
-{% if update.paper %}
-  {% assign news_papers = site.data.home_publications | where: "id", update.paper %}
+{% if update.honor %}
+  {% assign news_kind = "honors" %}
+  {% assign honor = site.data.home_honors | where: "id", update.honor | first %}
+  {% assign news_papers = nil %}
+{% elsif update.paper %}
+  {% assign news_kind = "releases" %}
+  {% assign news_papers = site.data.home_publications | concat: site.data.home_projects | where: "id", update.paper %}
 {% else %}
+  {% assign news_kind = "papers" %}
   {% assign news_papers = site.data.home_publications | where: "year", update.year | where: "venue", update.venue %}
 {% endif %}
-{% comment %}Use the catalog's short titles as Markdown reference labels so links follow the paper IDs.{% endcomment %}
+{% comment %}Resolve Markdown references against the same sources as the honors and work lists.{% endcomment %}
 {% capture news_links %}
 
-{% for paper in news_papers %}[{{ paper.short_title }}]: #{{ paper.catalog_id | default: paper.id }} "{{ paper.title | escape }}"
-{% endfor %}{% endcapture %}
-<li>
+{% if update.honor %}[honor]: {{ honor.url }} "{{ honor.title | escape }}"
+{% endif %}{% for paper in news_papers %}[{{ paper.short_title }}]: #{{ paper.catalog_id | default: paper.id }} "{{ paper.title | escape }}"
+{% if update.paper %}{% for resource in paper.links %}[{{ resource.label }}]: {{ resource.url }}
+{% endfor %}{% endif %}{% endfor %}{% endcapture %}
+<li data-news-kind="{{ news_kind }}">
   <time datetime="{{ update.date }}">{{ update.date | slice: 0, 7 | replace: '-', '/' }}</time>
   <div class="news-body">
     <strong class="news-event">[{{ update.venue | escape }}{% if update.year %}’{{ update.year | append: '' | slice: -2, 2 }}{% endif %}]</strong>

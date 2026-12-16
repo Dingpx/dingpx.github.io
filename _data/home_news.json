@@ -1,9 +1,21 @@
 [
   {
-    "date": "2026-11-30",
-    "venue": "Benchmark",
+    "date": "2026-12",
+    "venue": "Award",
+    "honor": "yuncheng-rising-star",
+    "message": "I was selected for the [2026 Yuncheng Award][honor] in the Rising Star category (机器之心云程奖·年度新星)."
+  },
+  {
+    "date": "2026-12-12",
+    "venue": "Dataset",
     "paper": "humano",
-    "message": "We introduced [HUMANO] to test humanoid locomotion and manipulation across 100 simulated tasks. [Code](https://github.com/Symbiosis-Robotics/HUMANO) · [Leaderboard](https://symbiosis-robotics.github.io/HUMANO/benchmark.html)"
+    "message": "We released 30,000 [HUMANO-Plus training demonstrations][HUMANO-Plus data] across six out-of-distribution conditions."
+  },
+  {
+    "date": "2026-11-30",
+    "venue": "Open source",
+    "paper": "humano",
+    "message": "We open-sourced [HUMANO], a benchmark for humanoid locomotion and manipulation with 100 simulated tasks. [Code] · [Data][Hugging Face data] · [Leaderboard]"
   },
   {
     "date": "2026-09",
@@ -12,10 +24,22 @@
     "message": "Two of our papers were accepted! [PredMind][Predictive Mind] teaches robots to anticipate the effects of their actions. In [ERVLA][Revisiting Embodied Chain-of-Thought] (**Spotlight**), we ask when reasoning about motion helps robots generalize."
   },
   {
+    "date": "2026-09-12",
+    "venue": "Honor",
+    "honor": "ai-next-20",
+    "message": "I was named to the [AI NEXT 20][honor] list of emerging AI entrepreneurs at the 2026 Chongli Forum."
+  },
+  {
     "date": "2026-09",
     "venue": "CoRL",
     "year": 2026,
     "message": "[SAGE-3D] for 3D robot manipulation and [WAM-STEP] for learning from imagined outcomes were both accepted!"
+  },
+  {
+    "date": "2026-08",
+    "venue": "Research",
+    "paper": "project-dpc",
+    "message": "We introduced [Direct Perception Control (DPC)][research] for whole-body humanoid control. [Watch our robot drive a go-kart][watch demos]."
   },
   {
     "date": "2026-07",
@@ -42,6 +66,18 @@
     "message": "In [Dyn-VPP], accepted at ICML, we reward video models for predicting how a scene changes as a robot acts."
   },
   {
+    "date": "2026-03-22",
+    "venue": "EAI-100",
+    "honor": "eai-scholars",
+    "message": "I was named one of the [20 Rising Scholars in Embodied AI][honor] in the 2025 EAI-100 selection."
+  },
+  {
+    "date": "2026-03-22",
+    "venue": "EAI-100",
+    "honor": "eai-open-source",
+    "message": "Our [OpenHelix community](https://github.com/OpenHelix-Team) was recognized as one of the [Top 10 Open-Source Projects][honor] in the 2025 EAI-100."
+  },
+  {
     "date": "2026-02",
     "venue": "CVPR",
     "year": 2026,
@@ -64,6 +100,12 @@
     "venue": "AAAI",
     "year": 2026,
     "message": "Four of our papers were accepted, including [VLA-Adapter] for compact robot policies, [ReconVLA] for locating target objects, [FiCoCo][Filter, Correlate, Compress] for faster inference, and our [study of target labels][Target Label Conditioning] (**Oral**)."
+  },
+  {
+    "date": "2025-09-22",
+    "venue": "Open source",
+    "paper": "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
+    "message": "We released the [code] and [LIBERO checkpoints][checkpoints] for [VLA-Adapter], a robot policy built on a 0.5B vision-language model."
   },
   {
     "date": "2025-09",
@@ -94,6 +136,18 @@
     "venue": "ICML",
     "year": 2025,
     "message": "Three papers accepted! We studied [which visual features matter for imitation][Latent Redundancy in Behavior Cloning], learned from demonstrations of mixed quality with [ReinboT], and fine-tuned diffusion policies with [OTPR][Diffusion Policy via Optimal Transport]."
+  },
+  {
+    "date": "2025-04",
+    "venue": "Open source",
+    "paper": "openhelix",
+    "message": "We released the [code] for [OpenHelix], a dual-system model that separates task planning from robot control."
+  },
+  {
+    "date": "2025-03",
+    "venue": "Award",
+    "honor": "ceai-phd",
+    "message": "I received the [Outstanding PhD Student Award][honor] at CEAI 2025 (中国具身智能大会)."
   },
   {
     "date": "2025-01",
