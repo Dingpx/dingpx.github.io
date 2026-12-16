@@ -5,6 +5,11 @@
       "title": "Human motion understanding",
       "theme": "motion",
       "illustration": "whole-body-motion",
+      "year_topics": {
+        "2019": "Joint trajectories",
+        "2022": "Limb coordination",
+        "2023": "Body & hand motion"
+      },
       "works": [
         "trajectorycnn",
         "towards-more-realistic-human-motion-prediction-with-attention-to-motion-coordination",
@@ -22,7 +27,7 @@
       "id": "robot-arms",
       "title": "Foundation model design",
       "theme": "model",
-      "illustration": "openhelix",
+      "illustration": "vla-adapter",
       "year_topics": {
         "2024": "VLMs for embodied AI",
         "2025": "New VLA architectures",
@@ -31,10 +36,8 @@
       "works": [
         "cobra",
         "pite-pixel-temporal-alignment-for-large-video-language-model",
-        "openhelix",
         "vla-adapter-an-effective-paradigm-for-tiny-scale-vision-language-action-model",
         "reconvla-reconstructive-vision-language-action-model-as-effective-robot-perceiver",
-        "vla-rft",
         "robomemarena",
         "embodiedsmith"
       ],
@@ -55,6 +58,11 @@
       "title": "Floating-base control learning",
       "theme": "control",
       "illustration": "quar-vla-real",
+      "year_topics": {
+        "2023": "Multitask policies",
+        "2024": "Real-time control",
+        "2025": "Reinforcement learning"
+      },
       "works": [
         "quar-vla-vision-language-action-model-for-quadruped-robots",
         "quart-online-latency-free-large-multimodal-language-model-for-quadruped-robot-learning",

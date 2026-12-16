@@ -219,11 +219,8 @@ h1, h2, h3, strong { color: var(--ink); }
   padding: 0;
 }
 .theme-motion .work-visual img { width: 383%; left: -56.8%; top: -23%; }
-.theme-model .work-visual img {
-  width: 100%;
-  inset: 0;
-  margin: auto;
-}
+.theme-model .work-visual { aspect-ratio: 1.14; }
+.theme-model .work-visual img { width: 253%; left: 0; top: 0; }
 .theme-control .work-visual img { width: 202%; left: -87%; top: -82%; }
 .research-map .visual-zoom { opacity: 0; }
 .research-map .work-visual:is(:hover, :focus-visible) .visual-zoom { opacity: 1; }
