@@ -19,18 +19,20 @@
             {% if visual %}
               {% include home-work-visual.html visual=visual title=area.title full=true %}
             {% endif %}
+            <h3 id="track-{{ area.id }}">{{ area.title | escape }}</h3>
           </div>
-          <h3 id="track-{{ area.id }}">{{ area.title | escape }}</h3>
+          {% assign years = area.works | group_by_exp: 'key', 'site.data.home_releases[key].date | slice: 0, 4' | sort: 'name' %}
           <ol class="research-milestones" role="list" aria-labelledby="track-{{ area.id }}">
-            {% for key in area.works %}
-              {% assign work = site.data.home_publications | where: 'id', key | first %}
-              {% assign year = site.data.home_releases[key].date | slice: 0, 4 %}
-              <li class="research-milestone">
-                <time datetime="{{ year }}" title="First public release">{{ year }}</time>
-                <p>
-                  <a class="milestone-work" href="#{{ work.catalog_id | default: work.id }}"><span>{{ work.short_title | default: work.title | escape }}</span></a>
-                  {{ work.impact | escape }}
-                </p>
+            {% for year in years %}
+              <li class="research-milestone" id="timeline-{{ area.id }}-{{ year.name }}">
+                <time datetime="{{ year.name }}" title="First public release">{{ year.name }}</time>
+                {% for key in year.items %}
+                  {% assign work = site.data.home_publications | where: 'id', key | first %}
+                  <p>
+                    <a class="milestone-work" href="#{{ work.catalog_id | default: work.id }}"><span>{{ work.short_title | default: work.title | escape }}</span></a>
+                    {{ work.impact | escape }}
+                  </p>
+                {% endfor %}
               </li>
             {% endfor %}
           </ol>

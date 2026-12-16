@@ -182,21 +182,20 @@ h1, h2, h3, strong { color: var(--ink); }
 }
 .research-row {
   display: grid;
-  grid-template-columns: 21% minmax(0, 1fr);
-  column-gap: 3%;
+  grid-template-columns: 29% minmax(0, 1fr);
+  align-items: center;
+  column-gap: 2.5%;
   border-top: 1px solid var(--line);
   padding: 20px 0;
 }
 .research-track {
-  grid-row: 1 / 3;
-  align-self: center;
   display: flex;
   align-items: center;
-  gap: clamp(10px, 1.4vw, 18px);
+  gap: clamp(9px, 1.1vw, 14px);
 }
-.research-row h3 {
-  align-self: end;
-  font-size: clamp(19px, 2vw, 22px);
+.research-track h3 {
+  flex: 1;
+  font-size: clamp(17px, 1.77vw, 20px);
   font-weight: 640;
   line-height: 1.2;
   letter-spacing: -.035em;
@@ -206,7 +205,7 @@ h1, h2, h3, strong { color: var(--ink); }
 /* Show the relevant frames of the original figures. The lightbox retains
    each full figure, its caption, and the original source. */
 .research-track .work-visual {
-  flex: 1;
+  flex: 0 0 28%;
   min-width: 0;
   height: auto;
   aspect-ratio: 1.62;
@@ -258,23 +257,51 @@ h1, h2, h3, strong { color: var(--ink); }
 .research-track .track-index { box-shadow: 0 0 0 5px var(--paper); }
 .research-milestones {
   display: grid;
-  align-content: start;
-  row-gap: 5px;
-  margin-top: 9px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: clamp(16px, 2vw, 26px);
 }
 .research-milestone {
-  display: grid;
-  grid-template-columns: 3.15em minmax(0, 1fr);
-  align-items: baseline;
-  font-size: clamp(14px, 1.35vw, 15px);
+  font-size: 13.5px;
   line-height: 1.45;
 }
-.research-milestone > time, .goal-heading time {
+.timeline-years { display: none; }
+.research-milestone > time, .milestone-year, .goal-heading time {
   color: var(--muted);
   font: 500 12px/15px "SFMono-Regular", Consolas, monospace;
   letter-spacing: .02em;
 }
+.research-milestone > time, .milestone-year {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  color: var(--tone);
+  font-weight: 600;
+}
+/* The connecting rule and arrow are decorative. Each year is read only once. */
+.research-milestone:not(:last-child) > time::before,
+.timeline-years button:not(:last-child)::before {
+  content: "";
+  order: 1;
+  flex: 1;
+  margin-left: 10px;
+  height: 1px;
+  background: currentColor;
+  opacity: .45;
+}
+.research-milestone:not(:last-child) > time::after,
+.timeline-years button:not(:last-child)::after {
+  content: "";
+  order: 2;
+  width: 6px;
+  height: 6px;
+  margin-left: -7px;
+  border: solid currentColor;
+  border-width: 1px 1px 0 0;
+  transform: rotate(45deg);
+}
 .research-milestone > p { text-wrap: pretty; }
+.research-milestone > p + p { margin-top: 7px; }
 .milestone-work, .milestone-close {
   margin: 0;
   padding: 0;
@@ -302,8 +329,8 @@ h1, h2, h3, strong { color: var(--ink); }
 .paper-evidence { font-size: .93em; font-weight: 600; }
 .milestone-panel {
   position: relative;
-  grid-column: 1 / -1;
-  margin: 8px 0;
+  grid-column: 2;
+  margin-top: 12px;
   padding: 16px 52px 14px 20px;
   border-left: 2px solid var(--tone);
   background: var(--soft-blue);
@@ -778,7 +805,6 @@ body.image-viewer-open { overflow: hidden; }
   .research-map-heading { padding: 16px 0; }
   .research-map-heading h2 { font-size: clamp(36px, 4vw, 44px); }
   .research-row { padding: 13px 0; }
-  .research-milestones { margin-top: 7px; row-gap: 4px; }
   .research-goal-copy { padding-block: 15px 12px; }
   .goal-heading h3 { font-size: 29px; }
   .goal-roles { margin: 12px 0 8px; }
@@ -786,6 +812,11 @@ body.image-viewer-open { overflow: hidden; }
   .goal-roles li + li { margin-top: 4px; }
 }
 @media (max-width: 980px) {
+  .research-row { grid-template-columns: 1fr; row-gap: 12px; padding: 16px 0; }
+  .research-track .work-visual { flex-basis: 78px; }
+  .research-track h3 { font-size: 19px; }
+  .research-milestones, .timeline-years, .milestone-panel { margin: 0 0 0 42px; }
+  .milestone-panel { grid-column: 1; }
   .research-goal-copy { padding-left: 14px; }
   .goal-roles li { grid-template-columns: 26px 64px minmax(0, 1fr); gap: 8px; }
   .research-goal-copy a { margin-left: 34px; }
@@ -814,13 +845,36 @@ body.image-viewer-open { overflow: hidden; }
   .talk-list li, .media-item { grid-template-columns: 108px minmax(0, 1fr); gap: 9px; }
 }
 
-@media (max-width: 685px) {
+@media screen and (max-width: 685px) {
   .research-map-heading h2 { font-size: clamp(28px, 6.45vw, 39px); }
-  .research-row { grid-template-columns: auto minmax(0, 1fr); padding: 16px 0; column-gap: 12px; }
-  .research-track { grid-row: auto; }
-  .research-track .work-visual { width: 78px; flex: none; }
-  .research-row h3 { align-self: center; font-size: 18px; }
-  .research-milestones { grid-column: 1 / -1; margin: 12px 0 0 42px; row-gap: 8px; }
+  .research-track h3 { font-size: 18px; }
+  .timeline-years { display: flex; align-items: center; gap: 10px; margin-block: -6px; }
+  .timeline-years button {
+    flex: 1;
+    border: 0;
+    padding: 4px 0;
+    margin: 0;
+    background: none;
+    cursor: pointer;
+  }
+  .timeline-years button:last-child { flex: none; }
+  .timeline-years time { padding: 6px 9px; color: var(--muted); border-radius: 6px; }
+  .timeline-years button[aria-pressed="true"] time { color: var(--tone); background: var(--tint); }
+  .timeline-years + .research-milestones time { display: none; }
+  .research-milestones {
+    position: relative;
+    grid-auto-columns: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    padding-block: 4px;
+  }
+  .timeline-years + .research-milestones { scrollbar-width: none; }
+  .research-milestone { scroll-snap-align: start; font-size: 14px; }
+  .timeline-years + .research-milestones .research-milestone:not(.is-current) {
+    contain: size;
+    overflow: clip;
+  }
   .research-goal { grid-template-columns: 58% 42%; }
   .research-goal-copy { padding: 14px 0 12px 12px; }
   .goal-heading { display: block; }
@@ -846,11 +900,9 @@ body.image-viewer-open { overflow: hidden; }
   .roadmap-thread-title { font-size: 15px; line-height: 1.3; }
   .roadmap-thread-meta { gap: 8px; }
   .roadmap-subthreads { margin-left: 11px; padding-left: 17px; }
-  .research-track .work-visual { width: clamp(52px, 16vw, 74px); }
-  .research-row h3 { font-size: 17px; }
-  .research-milestones { margin-left: 30px; }
-  .research-milestone { grid-template-columns: 2.8em minmax(0, 1fr); }
-  .research-milestone > time { font-size: 11px; }
+  .research-track .work-visual { flex-basis: clamp(52px, 16vw, 74px); }
+  .research-track h3 { font-size: 17px; }
+  .research-milestones, .timeline-years, .milestone-panel { margin-left: 30px; }
   .milestone-panel { padding: 12px 38px 10px 13px; }
   .milestone-copy h4 { font-size: 15px; }
   .research-goal { display: block; }
