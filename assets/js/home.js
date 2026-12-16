@@ -158,6 +158,32 @@
   revealLinkedItem();
   window.addEventListener('hashchange', revealLinkedItem);
 
+  const newsFilters = document.querySelector('.news-filters');
+  const newsButtons = [...newsFilters.querySelectorAll('button')];
+  const recentNews = document.querySelector('.news-panel > ul');
+  const newsArchive = document.querySelector('.news-archive');
+  const earlierNews = newsArchive?.querySelector('ul');
+  const recentLimit = recentNews.children.length;
+  const newsItems = [...document.querySelectorAll('[data-news-kind]')];
+
+  // Keep the first screen of each category in date order, including older releases.
+  function showNews(kind) {
+    const matches = newsItems.filter(item => kind === 'all' || item.dataset.newsKind === kind);
+    recentNews.replaceChildren(...matches.slice(0, recentLimit));
+    if (newsArchive) {
+      earlierNews.replaceChildren(...matches.slice(recentLimit));
+      newsArchive.hidden = matches.length <= recentLimit;
+      newsArchive.open = false;
+    }
+    for (const button of newsButtons) {
+      button.setAttribute('aria-pressed', String(button.dataset.newsFilter === kind));
+    }
+  }
+  for (const button of newsButtons) {
+    button.addEventListener('click', () => showNews(button.dataset.newsFilter));
+  }
+  newsFilters.hidden = false;
+
   const navLinks = [...document.querySelectorAll('.site-nav a')];
   const navSections = navLinks.map(link => document.getElementById(link.hash.slice(1)));
   const header = document.querySelector('.site-header');
@@ -228,14 +254,18 @@
   });
 
   let printState = [];
+  let printNews;
   window.addEventListener('beforeprint', () => {
     const collapsible = [...document.querySelectorAll('.full-work-archive, .news-archive')];
     printState = collapsible.map(details => [details, details.open]);
+    printNews = newsFilters.querySelector('[aria-pressed="true"]').dataset.newsFilter;
+    showNews('all');
     for (const [details] of printState) details.open = true;
     for (const paper of papers) paper.hidden = false;
     for (const year of years) year.hidden = false;
   });
   window.addEventListener('afterprint', () => {
+    if (printNews) showNews(printNews);
     for (const [details, open] of printState) details.open = open;
     printState = [];
     filterPapers();
