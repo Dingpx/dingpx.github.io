@@ -1,7 +1,7 @@
-<section class="page-section compact-section" id="experience" aria-labelledby="experience-title">
-  <div class="section-heading"><h2 id="experience-title">Education &amp; experience</h2></div>
+<section class="page-section compact-section" id="{{ include.id }}" aria-labelledby="{{ include.id }}-title">
+  <div class="section-heading"><h2 id="{{ include.id }}-title">{{ include.heading }}</h2></div>
   <ol class="experience-list" role="list">
-    {% for event in site.data.home_experience.timeline %}
+    {% for event in include.events reversed %}
     <li class="experience-item experience-{{ event.type }}">
       <div class="experience-date">
         <span>
@@ -32,7 +32,7 @@
             {%- endif %}
           </p>
         </div>
-        {% if event.advisor %}<p class="experience-advisor">Advisor <a href="{{ event.advisor_url | escape }}">{{ event.advisor }}</a></p>{% endif %}
+        {% if event.advisor %}<p class="experience-advisor">Advisor: <a href="{{ event.advisor_url | escape }}">{{ event.advisor }}</a></p>{% endif %}
       </div>
     </li>
     {% endfor %}
