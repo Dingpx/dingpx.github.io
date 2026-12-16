@@ -41,6 +41,39 @@
       selected = null;
     }
 
+    // Keep all dates in view on phones while one year's work fills the width.
+    const timeline = row.querySelector('.research-milestones');
+    const steps = [...timeline.children];
+    const years = document.createElement('div');
+    years.className = 'timeline-years';
+    years.setAttribute('role', 'group');
+    years.setAttribute('aria-labelledby', timeline.getAttribute('aria-labelledby'));
+    const controls = steps.map(step => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'milestone-year';
+      button.setAttribute('aria-controls', step.id);
+      button.append(step.querySelector('time').cloneNode(true));
+      button.addEventListener('click', () => timeline.scrollTo({ left: step.offsetLeft }));
+      years.append(button);
+      return button;
+    });
+    timeline.before(years);
+    function showYear(current) {
+      if (!steps[current] || steps[current].classList.contains('is-current')) return;
+      controls.forEach((control, i) => {
+        steps[i].classList.toggle('is-current', i === current);
+        control.setAttribute('aria-pressed', String(i === current));
+      });
+      if (selected && !steps[current].contains(selected)) closePanel();
+    }
+    showYear(0);
+    timeline.addEventListener('scroll', () => {
+      const range = timeline.scrollWidth - timeline.clientWidth;
+      if (!range) return;
+      showYear(Math.round(timeline.scrollLeft / range * (steps.length - 1)));
+    });
+
     for (const link of row.querySelectorAll('a.milestone-work')) {
       const article = document.getElementById(link.hash.slice(1));
       const details = article?.querySelector('.archive-paper-copy');
@@ -58,7 +91,6 @@
         if (collapse) return;
         selected = button;
         button.setAttribute('aria-expanded', 'true');
-        button.closest('.research-milestone').append(panel);
         const parts = details.querySelectorAll('h4, .publication-summary, .work-links');
         copy.replaceChildren(...Array.from(parts, part => part.cloneNode(true)));
         panel.hidden = false;
