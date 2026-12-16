@@ -1571,7 +1571,7 @@
       }
     ],
     "short_title": "Cobra",
-    "impact": "uses Mamba to speed up vision-language inference.",
+    "impact": "was one of the first multimodal LLMs with a Mamba backbone.",
     "summary": "Cobra pairs a visual encoder with a Mamba language model and compares ways to fuse their representations. Its sequence model reduces the cost of processing multimodal inputs.",
     "timeline_date": "2025-02"
   },
@@ -1672,7 +1672,7 @@
     ],
     "theme": "spatial",
     "short_title": "PiTe",
-    "impact": "links words to pixel-level object tracks in video.",
+    "impact": "was selected for an oral presentation at ECCV 2024.",
     "summary": "PiTe aligns video and language with pixel-level object trajectories, grounding phrases in where and when objects move. PiTe-143K provides the trajectory annotations used to train it.",
     "role": "Project lead",
     "timeline_date": "2024-09",
