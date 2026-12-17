@@ -100,7 +100,8 @@ timeline:
     organizations: [robbyant]
     date: "2025-10"
     end: "2026-02"
-    role: Intern
+    role: Research Intern
+    group: Models & Data
     advisor: Ran Cheng
     advisor_url: https://rancheng.github.io/
 
@@ -108,7 +109,8 @@ timeline:
     organizations: [xiaomi]
     date: "2026-03"
     end: "2026-06"
-    role: Intern
+    role: Research Intern
+    group: Automotive Division · Talent Program
     advisor: Tao Kong
     advisor_url: https://www.taokong.org/
 
